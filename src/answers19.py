@@ -174,9 +174,9 @@ CSS = """  <style>
 .qtog{justify-self:start;display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:6px 12px 6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink)}
 .qa>summary:hover .qtog,.qa>summary:focus-visible .qtog{border-color:#3395BE;background:rgba(51,149,190,.18)}
 .qh{display:none}.qa[open] .qs{display:none}.qa[open] .qh{display:inline}
-.qchev{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.qchev{display:inline-block;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
 .qa[open] .qchev{transform:translateY(2px) rotate(-135deg)}.qbody{padding:0 18px 16px;display:grid;gap:8px;color:#C9DCE3;font-size:15px}
-.qbody ul{margin:0;padding-left:20px}.qev,.qsrc{margin:0;color:var(--muted)}.qevl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.qbody ul{margin:0;padding-left:20px}.qbody .qevl{padding:0;margin:0}.qev,.qsrc{margin:0;color:var(--muted)}.qevl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
 .need{margin:0;color:var(--muted)}.need b{color:var(--ink)}.qmore{color:var(--cold);font-weight:600}
 .ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px}
 .ast.fact{color:#7FD1AE}.ast.lean{color:var(--warm)}.ast.open{color:var(--cold)}.ast.none{color:var(--muted)}
