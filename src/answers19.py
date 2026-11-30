@@ -115,8 +115,8 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         see = f'<p class="qsrc"><a href="{a["see"][1]}">{esc(a["see"][0])}</a></p>' if a.get("see") else ""
         asof = f'<span class="qasof">{esc(a["asof"][:1].upper() + a["asof"][1:])}</span>' if a.get("asof") else ""
         evb = f'<p class="qev">The evidence, on Research:</p><ul class="qevl">{ev}</ul>' if ev else ""
-        return (f'<details class="qa" id="a-{a["id"]}"><summary><span class="qn">{n:02d}</span><span class="qq">{esc(a["q"])}</span>{_chip(a["status"], a["cls"])}'
-                f'<span class="qans">{a["a"]}</span>{asof}</summary>'
+        return (f'<details class="qa" id="a-{a["id"]}"><summary><span class="qhead"><span class="qn">{n:02d}</span>{_chip(a["status"], a["cls"])}</span><span class="qq">{esc(a["q"])}</span>'
+                f'<span class="qans">{a["a"]}</span>{asof}<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><i class="qchev"></i></span></summary>'
                 f'<div class="qbody">{"<ul>" + ul + "</ul>" if ul else ""}{evb}{see}{need(a.get("need"))}{where_extra}'
                 f'<p><a class="qmore" href="{url}">Full answer →</a></p></div></details>')
     def local_card(q, n, lang):
@@ -128,7 +128,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         ev = f'<p class="qev">The evidence, on Research:</p><ul class="qevl">{ev}</ul>' if ev else ""
         body = orig + ev + src + (need(q[5]) if q[2] != "yes" else "")
         say = q[3].format_map(VALUES).rstrip(".")
-        return (f'<details class="qa"><summary><span class="qn">{n:02d}</span><span class="qq">{esc(q[0])}</span>{_chip(*lab)}<span class="qans">{esc(say)}.{ptr}</span></summary>'
+        return (f'<details class="qa"><summary><span class="qhead"><span class="qn">{n:02d}</span>{_chip(*lab)}</span><span class="qq">{esc(q[0])}</span><span class="qans">{esc(say)}.{ptr}</span>' + ('<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><i class="qchev"></i></span>' if body else '') + '</summary>'
                 + (f'<div class="qbody">{body}</div>' if body else "") + "</details>")
     tier = lambda c: 0 if c in ("fact", "yes") else 2 if c in ("none", "no") else 1
     G = [a for a in A if not a.get("region")]
@@ -143,7 +143,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
     opts = "".join(f'<option value="{esc(w)}"{" selected" if w == "Australia" else ""}>{esc(w)}</option>' for w in DATA["local"])
     body = (CSS + '  <p class="lead">Answered with the evidence on this site. Each label shows how strong it is.</p>\n'
             '  <h2 id="global">Global</h2>\n  <p class="note">Asked in every country.</p>\n  <div class="qlist">' + glob + "</div>\n"
-            '  <h2 id="regional">Regional</h2>\n  <p class="qpick"><label for="qwhere">Asked in</label> <select id="qwhere">' + opts + "</select></p>\n  "
+            '  <h2 id="regional">Regional</h2>\n  <div class="qpick"><label for="qwhere">Asked in</label><select id="qwhere">' + opts + "</select></div>\n  "
             + "".join(regions) + "\n" + JS
             + '  <p class="note">General information only, not safety, medical or professional advice. Follow lifesavers, beach signs and local authorities. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
     written = [write("questions/index", page("questions/", "What are people asking about sharks online?", "Questions", body,
@@ -168,13 +168,20 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
 CSS = """  <style>
 .qlist{display:grid;gap:10px;margin:12px 0 28px}.qa{border:1px solid var(--rule);background:rgba(11,44,70,.45)}
 .qa>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;gap:8px}.qa>summary::-webkit-details-marker{display:none}
-.qn{font:500 12px var(--f-data);color:var(--muted)}.qq{font:700 19px/1.25 var(--f-display);color:var(--ink)}.qans{color:#C9DCE3}
-.qasof{font:500 12px/1.5 var(--f-data);color:var(--muted)}.qbody{padding:0 18px 16px;display:grid;gap:8px;color:#C9DCE3;font-size:15px}
+.qhead{display:flex;align-items:center;gap:12px}.qn{font:500 12px var(--f-data);color:var(--muted)}
+.qq{font:700 19px/1.25 var(--f-display);color:var(--ink)}.qans{color:#C9DCE3;line-height:1.55}
+.qasof{font-size:13px;line-height:1.5;color:var(--muted)}
+.qtog{justify-self:start;display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:6px 12px 6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink)}
+.qa>summary:hover .qtog,.qa>summary:focus-visible .qtog{border-color:#3395BE;background:rgba(51,149,190,.18)}
+.qh{display:none}.qa[open] .qs{display:none}.qa[open] .qh{display:inline}
+.qchev{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.qa[open] .qchev{transform:translateY(2px) rotate(-135deg)}.qbody{padding:0 18px 16px;display:grid;gap:8px;color:#C9DCE3;font-size:15px}
 .qbody ul{margin:0;padding-left:20px}.qev,.qsrc{margin:0;color:var(--muted)}.qevl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
 .need{margin:0;color:var(--muted)}.need b{color:var(--ink)}.qmore{color:var(--cold);font-weight:600}
-.ast{justify-self:start;font:500 11px var(--f-data);letter-spacing:.08em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:2px 9px}
+.ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px}
 .ast.fact{color:#7FD1AE}.ast.lean{color:var(--warm)}.ast.open{color:var(--cold)}.ast.none{color:var(--muted)}
-.qpick select{font:inherit;color:var(--ink);background:#041A2C;border:1px solid var(--rule);padding:8px 10px;min-height:44px}
+.qpick{display:flex;flex-direction:column;gap:6px;margin:8px 0 14px;max-width:360px}.qpick label{font-weight:700}
+.qpick select{min-height:48px;padding:0 40px 0 14px;border-radius:10px;border:1.5px solid var(--rule);background:#0B2C46 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23E8F1F2' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--ink);font:inherit;font-size:16px;appearance:none;-webkit-appearance:none}
   </style>
 """
 JS = """  <script>

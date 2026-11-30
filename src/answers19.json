@@ -113,17 +113,17 @@
    "also": [],
    "status": "Some evidence",
    "cls": "lean",
-   "a": "In warm coastal water and up rivers. In Australia, every one of 170 bull shark bites since 1900 happened where the sea was 19°C or warmer.",
+   "a": "In warm coastal water and far up rivers, on tropical and subtropical coasts worldwide. Off Mozambique and South Africa, and along the US Gulf and Atlantic coasts, they're found almost only in months when the sea is 19°C or warmer.",
    "detail": [
     "They swim far up rivers: public sightings reach about 35 km up the Brisbane River and at least 120 km inland in Northern Territory rivers (straight-line distances). Elsewhere they've been found about 4,000 km up the Amazon, at Iquitos in Peru, and they live in Lake Nicaragua."
    ],
    "claims": [
-    "c3",
-    "c1"
+    "c25",
+    "c22"
    ],
    "src": "GBIF; Wikipedia",
    "slug": "where-do-bull-sharks-live",
-   "grade_from": "c3",
+   "grade_from": "c25",
    "written_grade": "Leans yes",
    "fresh": {
     "auto": "claims"
@@ -186,28 +186,40 @@
    "id": "rising",
    "q": "Are shark attacks increasing?",
    "also": [
-    "Why are shark attacks on the rise?",
-    "Are shark attacks increasing in Australia?"
+    "Why are shark attacks on the rise?"
    ],
-   "status": "Some evidence",
-   "cls": "lean",
-   "a": "Not worldwide in recent years: 2025's 65 confirmed bites were in line with the 2020–2024 average of 61. Some places are rising, though. In southern NSW, bites have grown faster than the coastal population.",
-   "detail": [
-    "Worldwide, confirmed unprovoked bites were 69 in 2023, 47 in 2024 and 65 in 2025: no steady climb."
-   ],
+   "status": "Counted",
+   "cls": "fact",
+   "a": "Not in recent years. Confirmed unprovoked bites worldwide were 69 in 2023, 47 in 2024 and 65 in 2025, close to the 2020–2024 average of 61 a year.",
+   "detail": [],
+   "claims": [],
+   "src": "International Shark Attack File, 2023, 2024 and 2025 summaries",
+   "slug": "are-shark-attacks-increasing",
+   "fresh": {
+    "text": "worldwide figures for 2023 to 2025",
+    "next": "2027-02-28"
+   }
+  },
+  {
+   "id": "rising_au",
+   "region": "Australia",
+   "slug": "are-shark-attacks-increasing-in-australia",
+   "q": "Are shark attacks increasing in Australia?",
+   "also": [],
+   "a": "In southern NSW, yes, and faster than the number of people living on the coast. Across Australia as a whole there's no steady climb.",
+   "detail": [],
    "claims": [
     "c18",
     "c1"
    ],
-   "src": "International Shark Attack File, 2023, 2024 and 2025 summaries",
-   "slug": "are-shark-attacks-increasing",
+   "status": "Some evidence",
+   "cls": "lean",
+   "src": "",
    "grade_from": "c18",
    "written_grade": "Leans yes",
    "long": "are-shark-bites-increasing",
    "fresh": {
-    "auto": "claims",
-    "text": "worldwide figures for 2025",
-    "next": "2027-02-28"
+    "auto": "claims"
    }
   },
   {
@@ -239,11 +251,30 @@
    ],
    "status": "Counted",
    "cls": "fact",
-   "a": "Yes. Worldwide, about 8 people a year die from unprovoked shark bites. On Australia's coast, about 50 people drown for every shark death.",
+   "a": "Yes. Worldwide, about 8 people a year die from unprovoked shark bites, while about 300,000 drown.",
+   "detail": [
+    "Shark deaths: the 2020–2024 average, International Shark Attack File. Drownings: the World Health Organization's estimate for 2021, in all waters."
+   ],
+   "claims": [],
+   "src": "International Shark Attack File; World Health Organization (2024)",
+   "slug": "are-shark-attacks-rare",
+   "fresh": {
+    "text": "shark deaths 2020–2024; drownings 2021",
+    "next": "2027-02-28"
+   }
+  },
+  {
+   "id": "common_au",
+   "region": "Australia",
+   "slug": "are-shark-attacks-common-in-australia",
+   "q": "Are shark attacks common in Australia?",
+   "also": [],
+   "a": "No. On Australia's coast, about 50 people drown for every shark death.",
    "detail": [],
    "claims": [],
-   "src": "International Shark Attack File; Surf Life Saving Australia; Australian Shark-Incident Database",
-   "slug": "are-shark-attacks-rare",
+   "status": "Counted",
+   "cls": "fact",
+   "src": "Surf Life Saving Australia; Australian Shark-Incident Database",
    "see": [
     "Story: one shark death for every 50 drownings",
     "https://19-degrees.org/story#h-ratio"
@@ -664,7 +695,8 @@
   "GBIF": "2027-02-28",
   "OBIS": "2027-02-28",
   "IUCN": "2027-06-30",
-  "NOAA gray seal stock assessment": "2027-06-30"
+  "NOAA gray seal stock assessment": "2027-06-30",
+  "World Health Organization drowning report": "2027-12-31"
  },
  "values_fallback": {
   "hi_peak": "October",
