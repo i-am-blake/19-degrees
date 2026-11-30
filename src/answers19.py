@@ -116,7 +116,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         asof = f'<span class="qasof">{esc(a["asof"][:1].upper() + a["asof"][1:])}</span>' if a.get("asof") else ""
         evb = f'<p class="qev">The evidence, on Research:</p><ul class="qevl">{ev}</ul>' if ev else ""
         return (f'<details class="qa" id="a-{a["id"]}"><summary><span class="qhead"><span class="qn">{n:02d}</span>{_chip(a["status"], a["cls"])}</span><span class="qq">{esc(a["q"])}</span>'
-                f'<span class="qans">{a["a"]}</span>{asof}<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><i class="qchev"></i></span></summary>'
+                f'<span class="qans">{a["a"]}</span>{asof}<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><svg class="qchev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>'
                 f'<div class="qbody">{"<ul>" + ul + "</ul>" if ul else ""}{evb}{see}{need(a.get("need"))}{where_extra}'
                 f'<p><a class="qmore" href="{url}">Full answer →</a></p></div></details>')
     def local_card(q, n, lang):
@@ -128,7 +128,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         ev = f'<p class="qev">The evidence, on Research:</p><ul class="qevl">{ev}</ul>' if ev else ""
         body = orig + ev + src + (need(q[5]) if q[2] != "yes" else "")
         say = q[3].format_map(VALUES).rstrip(".")
-        return (f'<details class="qa"><summary><span class="qhead"><span class="qn">{n:02d}</span>{_chip(*lab)}</span><span class="qq">{esc(q[0])}</span><span class="qans">{esc(say)}.{ptr}</span>' + ('<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><i class="qchev"></i></span>' if body else '') + '</summary>'
+        return (f'<details class="qa"><summary><span class="qhead"><span class="qn">{n:02d}</span>{_chip(*lab)}</span><span class="qq">{esc(q[0])}</span><span class="qans">{esc(say)}.{ptr}</span>' + ('<span class="qtog" aria-hidden="true"><span class="qs">Details</span><span class="qh">Hide</span><svg class="qchev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' if body else '') + '</summary>'
                 + (f'<div class="qbody">{body}</div>' if body else "") + "</details>")
     tier = lambda c: 0 if c in ("fact", "yes") else 2 if c in ("none", "no") else 1
     G = [a for a in A if not a.get("region")]
@@ -174,8 +174,8 @@ CSS = """  <style>
 .qtog{justify-self:start;display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:6px 12px 6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink)}
 .qa>summary:hover .qtog,.qa>summary:focus-visible .qtog{border-color:#3395BE;background:rgba(51,149,190,.18)}
 .qh{display:none}.qa[open] .qs{display:none}.qa[open] .qh{display:inline}
-.qchev{display:inline-block;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
-.qa[open] .qchev{transform:translateY(2px) rotate(-135deg)}.qbody{padding:0 18px 16px;display:grid;gap:8px;color:#C9DCE3;font-size:15px}
+.qchev{display:block;flex:none;transition:transform .15s}
+.qa[open] .qchev{transform:rotate(180deg)}.qbody{padding:0 18px 16px;display:grid;gap:8px;color:#C9DCE3;font-size:15px}
 .qbody ul{margin:0;padding-left:20px}.qbody .qevl{padding:0;margin:0}.qev,.qsrc{margin:0;color:var(--muted)}.qevl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
 .need{margin:0;color:var(--muted)}.need b{color:var(--ink)}.qmore{color:var(--cold);font-weight:600}
 .ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px}
