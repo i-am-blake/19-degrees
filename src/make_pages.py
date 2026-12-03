@@ -18,6 +18,7 @@ DESC = {
  "sources": "Every data source and published study behind 19 Degrees, with its license, what it is used for, and the method notes behind each result.",
  "legal": "Terms of use for 19 Degrees: general information only, not safety or medical advice; how the text, code and data may be reused; corrections and liability.",
  "privacy": "What 19 Degrees collects: no cookies, no ads and no tracking across sites; aggregate visit counts; and how a message sent through the contact form is used.",
+ "work-with-us": "Case study: how one person built and runs 19 Degrees, an open evidence base that joins public data, tests claims in the open and rebuilds itself every week. Available for projects with aquariums, universities and agencies.",
  "funders": "Fund independent, open research on sharks and a warming ocean: what your support pays for, how funders are thanked, and the independence policy.",
 }
 def page(slug, title, kicker, body, h1=None):
@@ -181,13 +182,59 @@ fund_body = FUND_CSS + f"""
     <p>19 Degrees is an independent project. It is not a registered charity, so contributions are not tax-deductible.</p>
     <p>19 Degrees is open to working with a fiscal sponsor. If your organization offers fiscal sponsorship, <a href="/#contact">get in touch</a>.</p>
   </div>
-  <p style="margin-top:32px">Questions about funding? Use the <a href="/#contact">contact form</a> and choose "Funding or partnership". The author replies to every message.</p>
+  <p style="margin-top:32px">Want something like 19 Degrees built for your organization? See <a href="/work-with-us">how it was built</a>.</p>
+  <p style="margin-top:12px">Questions about funding? Use the <a href="/#contact">contact form</a> and choose "Funding or partnership". The author replies to every message.</p>
+"""
+
+
+# Work with the author: a case study of how 19 Degrees was built, for organizations that want something like it. Counts come from the built index.html.
+BUILT = [
+ ("Data pipeline", "Joins shark-bite records, sea temperature, shark tracking, rainfall and coastal population into one dataset. It downloads everything again each week, keeps saved copies so an outage never stops an update, and asks each server politely so it is never blocked."),
+ ("Evidence framework", f"{n_claims} testable claims, each with what would support it and what would rule it out, written down before the test. Grades follow fixed rules, and results that go against a claim are published the same way."),
+ ("Checks before publishing", "Every number written into the text is checked against the data before anything goes live. When new data changes a result, publishing stops until the words are fixed."),
+ ("Product and design", "A story for the public, a safety scorecard, answers to the questions people search, a season and rain tool for ten beaches, and classroom sheets for three age ranges, all built from the same data."),
+ ("Reach", "Pages written for the questions people actually type into search engines and AI assistants, tracked monthly in 11 countries, plus open downloads for researchers."),
+]
+OFFER = [
+ ("Aquariums and zoos", "Turn your research or monitoring data into a visitor-facing story or exhibit that stays current on its own."),
+ ("Universities and research groups", "An open home for a lab's data and findings: a public site, downloads, and claims tested in the open."),
+ ("Councils and agencies", "An independent read of the published evidence behind a program, using the same rules for every measure."),
+ ("Education programs", "Classroom materials built from live data, set to the right level for each age range."),
+]
+work_body = FUND_CSS + f"""
+  <p class="lead">Shark and ocean research is scattered across agencies, universities and countries. 19 Degrees brings it together in one open place, tests what the data supports, and keeps the answers current. The author designed, built and runs all of it.</p>
+  <div class="hero-cta"><a class="btn pri" href="{CONTACT}">Talk about a project</a><a class="btn sec" href="/research">See the evidence</a></div>
+  <div class="stats"><div><b>{n_sources}</b><span>Data sources joined</span></div><div><b>{n_claims}</b><span>Testable claims</span></div><div><b>{n_products}</b><span>Safety products checked</span></div><div><b>Weekly</b><span>Rebuilt and checked</span></div></div>
+  <h2>The problem</h2>
+  <p>Bite records sit in one database, tracking data in another and sea temperatures somewhere else. Findings go stale as soon as new bites are recorded, and the public mostly sees headlines. Councils, schools and swimmers had no single place that measured everything the same way.</p>
+  <h2>What was built</h2>
+  <div class="cards">""" + "".join(f"<div><h3>{h}</h3><p>{d}</p></div>" for h, d in BUILT) + f"""</div>
+  <h2>How it works</h2>
+  <ol>
+    <li>Start from what people ask, not from whatever data is at hand.</li>
+    <li>Write the claim, and what would prove it wrong, before running the test.</li>
+    <li>Join the public data and run the test.</li>
+    <li>Check every number in the text against the data.</li>
+    <li>Publish, then rerun it all each week as new data arrives.</li>
+  </ol>
+  <h2>About the author</h2>
+  <div class="story"><p>Blake Erickson is a product designer and product manager, and an ocean advocate with a lifelong obsession with sharks. As a freediver and surfer, he started 19 Degrees to give the ocean something back. He handles the data, the statistics, the design, the writing and the outreach.</p></div>
+  <h2>What the author can build for you</h2>
+  <div class="cards">""" + "".join(f"<div><h3>{h}</h3><p>{d}</p>{link(CONTACT, 'Talk about this →', False)}</div>" for h, d in OFFER) + f"""</div>
+  <h2>Independence</h2>
+  <ul class="rules">
+    <li><b>Paid work never changes 19 Degrees.</b> No client gets a say over its methods, results, grades or wording.</li>
+    <li><b>Same rules for everyone.</b> A client's product or program is tested and graded exactly like any other.</li>
+    <li><b>Disclosed.</b> Any 19 Degrees page that touches a client's work says so.</li>
+  </ul>
+  <p style="margin-top:32px">To talk about a project, use the <a href="{CONTACT}">contact form</a> and choose "Hiring for a project". The author replies to every message.</p>
 """
 
 os.makedirs(out, exist_ok=True)
 for slug, title, kicker, body in (("sources", "Sources and methods", "Data and credits", src_body),
                                   ("legal", "Legal and disclaimer", "Terms of use", leg_body),
                                   ("privacy", "Privacy", "Your data", pri_body),
-                                  ("funders", "Fund the research", "Fund the research", fund_body)):
-    open(os.path.join(out, slug + ".html"), "w", encoding="utf-8").write(page(slug, title, kicker, body, "Give every coast answers built on evidence, not fear." if slug == "funders" else None))
-print("pages: sources.html, legal.html, privacy.html, funders.html")
+                                  ("funders", "Fund the research", "Fund the research", fund_body),
+                                  ("work-with-us", "Case study: building 19 Degrees", "Work with the author", work_body)):
+    open(os.path.join(out, slug + ".html"), "w", encoding="utf-8").write(page(slug, title, kicker, body, {"funders": "Give every coast answers built on evidence, not fear.", "work-with-us": "An open evidence base, built and run by one person."}.get(slug)))
+print("pages: sources.html, legal.html, privacy.html, funders.html, work-with-us.html")
