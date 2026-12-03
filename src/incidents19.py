@@ -4,6 +4,7 @@ Each page says what was reported and gives context: how warm the sea nearby stay
 the questions people ask. Rules: no names of the people involved, ever; no photos; no detail beyond the report's basics;
 a fatal incident with a "reported" date is held for 48 hours before its page appears. Pages go when the database catches up."""
 import datetime, json, math, os, re
+import regions
 HERE = os.path.dirname(os.path.abspath(__file__))
 MON = "January February March April May June July August September October November December".split()
 STATE = {"NSW": "New South Wales", "QLD": "Queensland", "WA": "Western Australia", "SA": "South Australia", "VIC": "Victoria", "TAS": "Tasmania", "NT": "the Northern Territory"}
@@ -31,8 +32,16 @@ def build(D, write, page, esc):
         host = re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", x.get("ref", "")))
         src = f'<p>Reported by <a href="{esc(x["ref"])}" rel="noopener">{esc(host)}</a>. It is not yet in the Australian Shark-Incident Database; this page goes when the database includes it.</p>' if x.get("ref") else ""
         near = min(D["beaches"], key=lambda b: km(x["lat"], x["lon"], b["beach"][0], b["beach"][1])); dist = km(x["lat"], x["lon"], near["beach"][0], near["beach"][1])
-        sea = (f'<p>At {esc(near["name"])}, the nearest beach this site tracks ({round(dist / 10) * 10 or 10} km away), the sea now averages 19°C or warmer for {near["months_now"]} months of the year. '
-               'Bull sharks are found almost only in water that warm; white sharks also use much cooler water.</p>') if dist <= 300 else ""
+        months = near["months_now"]
+        sea = (f'<p>At {esc(near["name"])}, the nearest beach this site tracks ({round(dist / 10) * 10 or 10} km away), the sea now averages 19°C or warmer '
+               f'{"all year" if months >= 12 else f"for {months} months of the year"}.</p>') if dist <= 300 else ""
+        reg = regions.region_of(x["state"], x["lat"], x["lon"]); rs = dict(D.get("region_species") or []).get(reg)
+        if rs and rs["bull"] + rs["tiger"] + rs["white"] >= 10:
+            order = sorted(("white", "tiger", "bull"), key=lambda k: -rs[k])
+            known = ", ".join(f"{rs[k]} by {k} sharks" for k in order)
+            lead_sp = "" if x.get("species") else "The species here isn't confirmed. "
+            sea += (f'<p>{lead_sp}In the national database, bites since 1900 in the {esc(reg)} region with one of the three main species on record: {known}. '
+                    f'Another {rs["other"]} were by other species or not identified.</p>')
         al = ALERTS.get(x["state"])
         alerts = (f'<p>For current sightings and beach closures, see <a href="{al[1]}" rel="noopener">{al[0]}</a> or ask the lifeguards on the beach.</p>' if al
                   else "<p>For current sightings and beach closures, check your state's fisheries agency or ask the lifeguards on the beach.</p>")
