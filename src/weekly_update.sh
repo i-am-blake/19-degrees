@@ -89,7 +89,15 @@ timeout 600 python3 -I abspop19.py asid.csv abspop.json coast.geojson || { warn 
 # California white sharks (claim C23), from the incident file the monthly fetch saves to ocean-data
 { f=$(ls ocean/california_*.xlsx 2>/dev/null | head -n 1); [ -n "$f" ] && python3 -I california19.py "$f" california.json; } || warn "C23 step failed, page keeps last numbers"
 if [ "$NEWDB" = 1 ] || [ "${RERUN_RAIN:-}" = 1 ]; then
-  ( timeout 1200 python3 -I rain19.py fetch asid.csv chirps kd && python3 -I rain19.py test asid.csv chirps kd rain.json \
+  # Rain and water-clarity files are kept on the rain-cache branch, so only new bite locations are downloaded
+  mkdir -p chirps kd; git -C "$R" fetch -q origin rain-cache 2>/dev/null && git -C "$R" archive origin/rain-cache | tar -x && tar -xzf raincache.tgz 2>/dev/null || true
+  N0=$(ls chirps kd | wc -l)
+  FETCHED=0; timeout 1800 python3 -I rain19.py fetch asid.csv chirps kd || FETCHED=$?
+  if [ "$(ls chirps kd | wc -l)" != "$N0" ]; then C="$W/raincache"; rm -rf "$C"; mkdir -p "$C"; tar -czf "$C/raincache.tgz" --exclude='*.old' chirps kd
+    ( cd "$C" && git init -q && git checkout -q -b rain-cache && git add -A \
+      && git -c user.name="Blake Erickson" -c user.email="323228245+i-am-blake@users.noreply.github.com" commit -qm "Rain files saved $(date -u +%Y-%m-%d)" \
+      && git push -qf "$REPO_URL" HEAD:rain-cache ) || warn "could not save the rain files"; fi
+  ( [ "$FETCHED" = 0 ] && python3 -I rain19.py test asid.csv chirps kd rain.json \
     && git -C "$R" fetch -q origin gauge-data ocean-data && mkdir -p gauge ocean \
     && git -C "$R" archive origin/gauge-data | tar -x -C gauge && git -C "$R" archive origin/ocean-data | tar -x -C ocean \
     && gunzip -f gauge/gauge_monthly.csv.gz && python3 -I rain19.py gauge asid.csv gauge/sites.csv gauge/gauge_monthly.csv rain.json \
