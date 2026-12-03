@@ -8,7 +8,7 @@ def build(write, page):
     S = json.load(open(os.path.join(HERE, "season.json"), encoding="utf-8"))
     to = max(v["data_to"] for v in S.values())
     body = CSS + """  <p class="lead">Pick a beach to see when the sea is warm enough for bull sharks, then and now, and how much rain fell this week on the river behind it.</p>
-  <div class="sr">
+  <div class="seas">
    <div class="chips" id="pick" role="group" aria-label="Beach"></div>
    <div class="srgrid">
     <section class="pan" aria-labelledby="h-cal"><h2 id="h-cal">Season calendar</h2><div class="big" id="c-big"></div><p class="sub" id="c-sub"></p>
@@ -49,7 +49,7 @@ function show(n){cur=n;document.querySelectorAll("#pick button").forEach(b=>b.se
  $("c-big").innerHTML=w.all_year?`Warm enough <em>all year</em>`:!w.days?`Not warm enough yet`:`<em>${w.start}</em> to <em>${w.end}</em>`;
  $("c-sub").textContent=w.all_year&&t.all_year?`The sea off ${the(n)} stays at 19°C or warmer all year, and did in the 1980s too.`:
   `The sea off ${the(n)} is at 19°C or warmer for ${w.days} days in a typical year now (seasons ${w.yrs}), ${dd>0?dd+" more than":dd<0?(-dd)+" fewer than":"the same as"} in ${t.yrs} (${rng(t)}).`;
- $("c-cal").innerHTML=`<div class="lane then"><span class="lab">${t.yrs}</span><div class="track">${span(t)}</div></div><div class="lane now"><span class="lab">${w.yrs}</span><div class="track">${span(w)}</div></div><div class="lane"><span></span><div class="m">${M.map(m=>"<span>"+(N?m[0]:m)+"</span>").join("")}</div></div>`;
+ $("c-cal").innerHTML=`<div class="lane then"><span class="lab">${t.yrs}</span><div class="track">${span(t)}</div></div><div class="lane now"><span class="lab">${w.yrs}</span><div class="track">${span(w)}</div></div><div class="lane"><span></span><div class="m">${M.map(m=>"<span>"+m[0]+"</span>").join("")}</div></div>`;
  $("c-cal").setAttribute("aria-label",`19°C season off ${n}: ${rng(t)} in ${t.yrs}, ${rng(w)} in ${w.yrs}`);
  $("c-facts").innerHTML=`<div class="f"><div class="lab">Change a decade since 1982</div><div class="v">${c.p<0.05?(c.per_decade>0?"+":"")+c.per_decade+"<small>days</small>":"no clear change"}</div></div>`;
  rain(n)}
@@ -63,29 +63,29 @@ fetch("/data/rain-watch.json").then(r=>r.json()).then(j=>{R=j.beaches||{};rain(c
                   desc="When the sea off ten NSW and Gold Coast beaches is warm enough for bull sharks, compared with the 1980s, and this week's rain in the river behind each beach."))]
 
 CSS = """  <style>
-.sr{display:grid;gap:18px;margin:16px 0 28px;--then:#5E7F95}
-.sr .chips{display:flex;flex-wrap:wrap;gap:8px}
-.sr .chips button{background:transparent;color:var(--ink);border:1px solid var(--rule);font:600 14px var(--f-body);padding:8px 14px;border-radius:999px;cursor:pointer;min-height:44px}
-.sr .chips button[aria-pressed="true"]{background:var(--warm);color:#041A2C;border-color:var(--warm)}
+.seas{display:grid;gap:18px;margin:16px 0 28px;--then:#5E7F95}
+.seas .chips{display:flex;flex-wrap:wrap;gap:8px}
+.seas .chips button{background:transparent;color:var(--ink);border:1px solid var(--rule);font:600 14px var(--f-body);padding:8px 14px;border-radius:999px;cursor:pointer;min-height:44px}
+.seas .chips button[aria-pressed="true"]{background:var(--warm);color:#041A2C;border-color:var(--warm)}
 .srgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}@media (max-width:820px){.srgrid{grid-template-columns:1fr}}
-.sr .pan{background:rgba(11,44,70,.45);border:1px solid var(--rule);padding:clamp(18px,3vw,28px);display:grid;gap:16px;align-content:start;min-width:0}
-.sr .pan h2{font:500 11px var(--f-data);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
-.sr .big{font:800 clamp(26px,3.6vw,36px)/1.1 var(--f-display);text-wrap:balance}.sr .big em{font-style:normal;color:var(--warm)}
-.sr .sub{font-size:15px;color:var(--muted);margin:0}
-.sr .cal{display:grid;gap:10px}.sr .lane{display:grid;grid-template-columns:4.6em 1fr;gap:10px;align-items:center}.sr .lane>*{min-width:0}
-.sr .lane .lab{font:500 11px var(--f-data);color:var(--muted)}
-.sr .track{position:relative;height:22px;border-radius:6px;background:rgba(232,241,242,.07);overflow:hidden}.sr .track i{position:absolute;top:0;bottom:0;border-radius:6px}
-.sr .lane.then i{background:var(--then)}.sr .lane.now i{background:var(--warm)}
-.sr .m{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font:500 10px var(--f-data);color:var(--muted)}.sr .m span{overflow:hidden;white-space:nowrap}
-.sr .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;border-top:1px solid var(--rule);padding-top:14px}.sr .facts:empty{display:none}
-.sr .f .lab{font:500 10.5px var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.sr .f .v{font:700 22px/1.2 var(--f-display)}.sr .f .v small{font:500 13px var(--f-body);color:var(--muted);margin-left:3px}.sr .asof{font-size:12px;color:var(--muted)}
-.sr .bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;align-items:end;height:130px}
-.sr .bars .b{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;height:100%;text-align:center}
-.sr .bars .b i{display:block;background:var(--cold);border-radius:4px 4px 0 0;min-height:2px}
-.sr .bars .b span,.sr .bars .b em{font:500 10px var(--f-data);font-style:normal;color:var(--muted)}.sr .bars .b em{color:var(--ink)}
-.sr .status{border-radius:12px;padding:12px 14px;display:flex;gap:10px}.sr .status.ok{background:rgba(90,180,229,.12);border:1px solid rgba(90,180,229,.35)}
-.sr .status.wait{background:rgba(240,160,75,.15);border:1px solid rgba(240,160,75,.5)}.sr .status b{font:800 18px/1.2 var(--f-display)}
-.sr .status span{color:var(--muted);font-size:14px;display:block;margin-top:2px}
+.seas .pan{background:rgba(11,44,70,.45);border:1px solid var(--rule);padding:clamp(18px,3vw,28px);display:grid;gap:16px;align-content:start;min-width:0}
+.seas .pan h2{font:500 11px var(--f-data);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
+.seas .big{font:800 clamp(26px,3.6vw,36px)/1.1 var(--f-display);text-wrap:balance}.seas .big em{font-style:normal;color:var(--warm)}
+.seas .sub{font-size:15px;color:var(--muted);margin:0}
+.seas .cal{display:grid;gap:10px}.seas .lane{display:grid;grid-template-columns:4.6em 1fr;gap:10px;align-items:center}.seas .lane>*{min-width:0}
+.seas .lane .lab{font:500 11px var(--f-data);color:var(--muted)}
+.seas .track{position:relative;height:22px;border-radius:6px;background:rgba(232,241,242,.07);overflow:hidden}.seas .track i{position:absolute;top:0;bottom:0;border-radius:6px}
+.seas .lane.then i{background:var(--then)}.seas .lane.now i{background:var(--warm)}
+.seas .m{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font:500 10px var(--f-data);color:var(--muted)}.seas .m span{overflow:hidden;white-space:nowrap}
+.seas .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;border-top:1px solid var(--rule);padding-top:14px}.seas .facts:empty{display:none}
+.seas .f .lab{font:500 10.5px var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.seas .f .v{font:700 22px/1.2 var(--f-display)}.seas .f .v small{font:500 13px var(--f-body);color:var(--muted);margin-left:3px}.seas .asof{font-size:12px;color:var(--muted)}
+.seas .bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;align-items:end;height:130px}
+.seas .bars .b{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;height:100%;text-align:center}
+.seas .bars .b i{display:block;background:var(--cold);border-radius:4px 4px 0 0;min-height:2px}
+.seas .bars .b span,.seas .bars .b em{font:500 10px var(--f-data);font-style:normal;color:var(--muted)}.seas .bars .b em{color:var(--ink)}
+.seas .status{border-radius:12px;padding:12px 14px;display:flex;gap:10px}.seas .status.ok{background:rgba(90,180,229,.12);border:1px solid rgba(90,180,229,.35)}
+.seas .status.wait{background:rgba(240,160,75,.15);border:1px solid rgba(240,160,75,.5)}.seas .status b{font:800 18px/1.2 var(--f-display)}
+.seas .status span{color:var(--muted);font-size:14px;display:block;margin-top:2px}
   </style>
 """
