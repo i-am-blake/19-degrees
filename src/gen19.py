@@ -273,14 +273,18 @@ import ladder19
 WRITTEN += ladder19.build(T, out, write, page, relink, esc, text, BUILT, long_date)
 
 # ---- /questions/<slug> --------------------------------------------------------------------------------------------------
-# Paused until the answers' wording is reviewed: set QUESTIONS = True to build them again
-QUESTIONS = False
+QUESTIONS = True  # the long question pages (questions19.py)
 if QUESTIONS:
     import questions19
     WRITTEN += questions19.build(T, D, CLAIMS, out, write, page, relink, esc, text, BUILT, long_date, ym)
+# /season (season calendar and rain watch) and /incidents (context pages for news-reported incidents)
+import seasonrain19, incidents19
+WRITTEN += seasonrain19.build(write, page)
+WRITTEN += incidents19.build(D, write, page, esc)
 # /questions/ itself, and the answers to the questions people search (answers19.json), linking to the pages above when they're on
 import answers19
-WRITTEN += answers19.build(T, D, CLAIMS, write, page, long_date, written_long=[w for w in WRITTEN if w.startswith("questions/")])
+WRITTEN += answers19.build(T, D, CLAIMS, write, page, long_date, written_long=[w for w in WRITTEN if w.startswith("questions/")],
+                           long_titles=getattr(questions19.build, "titles", {}) if QUESTIONS else {}, out=out)
 
 json.dump(sorted(WRITTEN), open(os.path.join(out, ".generated.json"), "w"))
 print(f"generated pages: {len(WRITTEN)} (data, changes, {len(CLAIMS)} claims, safety-check, answers" + (", questions" if QUESTIONS else "") + ")")

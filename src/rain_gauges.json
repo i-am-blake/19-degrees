@@ -1,0 +1,996 @@
+{
+ "Gold Coast": {
+  "river": "Nerang",
+  "area_km2": 486,
+  "in_catchment": 3,
+  "gauges": [
+   {
+    "no": "146014A",
+    "name": "Back_Ck Beechmont",
+    "ts": "47235010"
+   },
+   {
+    "no": "146002B",
+    "name": "Nerang_R Glenhurst",
+    "ts": "47218010"
+   },
+   {
+    "no": "146015A",
+    "name": "Nerang_R Numinbah",
+    "ts": "47252010"
+   }
+  ],
+  "events_per_year_2000_25": 3.5,
+  "hist_stations": 16
+ },
+ "Ballina": {
+  "river": "Richmond",
+  "area_km2": 6865,
+  "in_catchment": 10,
+  "gauges": [
+   {
+    "no": "203024",
+    "name": "COOPERS @ EWING BDG",
+    "ts": "194581010"
+   },
+   {
+    "no": "203002",
+    "name": "COOPERS @ REPENTANCE",
+    "ts": "194564010"
+   },
+   {
+    "no": "203063",
+    "name": "DPI-ALSTONVILLE AWS",
+    "ts": "434576010"
+   },
+   {
+    "no": "203034",
+    "name": "EDEN CK @ DOUBTFUL",
+    "ts": "188441010"
+   },
+   {
+    "no": "203010",
+    "name": "LEYCESTER RCK VALLEY",
+    "ts": "132236010"
+   },
+   {
+    "no": "203030",
+    "name": "MYRTLE CK@ RAPPVILLE",
+    "ts": "132433010"
+   },
+   {
+    "no": "203900",
+    "name": "RICHMOND @ KYOGLE",
+    "ts": "188492010"
+   },
+   {
+    "no": "203005",
+    "name": "RICHMOND @ WIANGAREE",
+    "ts": "132174010"
+   },
+   {
+    "no": "203041",
+    "name": "SHANNON BRK@ YORKLEA",
+    "ts": "188458010"
+   },
+   {
+    "no": "203042",
+    "name": "TOONUMBAR DAM",
+    "ts": "188475010"
+   }
+  ],
+  "events_per_year_2000_25": 2.7,
+  "hist_stations": 22
+ },
+ "Coffs Harbour": {
+  "river": "Coffs Creek",
+  "area_km2": 987,
+  "in_catchment": 0,
+  "gauges": [],
+  "events_per_year_2000_25": 3.4,
+  "hist_stations": 3
+ },
+ "Port Macquarie": {
+  "river": "Hastings",
+  "area_km2": 3641,
+  "in_catchment": 3,
+  "gauges": [
+   {
+    "no": "207004",
+    "name": "HASTING ELLENBOROUGH",
+    "ts": "188696010"
+   },
+   {
+    "no": "GW081065",
+    "name": "mrgw1",
+    "ts": "193816010"
+   },
+   {
+    "no": "GW081065.1.1",
+    "name": "mrgw1",
+    "ts": "200664010"
+   }
+  ],
+  "events_per_year_2000_25": 2.9,
+  "hist_stations": 8
+ },
+ "Newcastle": {
+  "river": "Hunter",
+  "area_km2": 21281,
+  "in_catchment": 63,
+  "gauges": [
+   {
+    "no": "KARUAH10",
+    "name": "10RAIN",
+    "ts": "559934010"
+   },
+   {
+    "no": "KARUAH4",
+    "name": "4RAIN",
+    "ts": "559951010"
+   },
+   {
+    "no": "210022",
+    "name": "ALLYN RIVER @ HALTON",
+    "ts": "188913010"
+   },
+   {
+    "no": "210076",
+    "name": "ANTIENE CK @ LIDDELL",
+    "ts": "194968010"
+   },
+   {
+    "no": "M685",
+    "name": "Abermain BC Rain Gauge",
+    "ts": "495914010"
+   },
+   {
+    "no": "210095",
+    "name": "BUCKS CREEK @ VACY",
+    "ts": "194985010"
+   },
+   {
+    "no": "M686",
+    "name": "Balickera Canal Rain Gauge",
+    "ts": "495927010"
+   },
+   {
+    "no": "M687",
+    "name": "Barrington House Rain Gauge",
+    "ts": "495940010"
+   },
+   {
+    "no": "M690",
+    "name": "Beresfield No. 1 WWPS Rain Gauge",
+    "ts": "496080010"
+   },
+   {
+    "no": "209016",
+    "name": "Bollygum Ck",
+    "ts": "559141010"
+   },
+   {
+    "no": "M691",
+    "name": "Bolwarra #1A WWPS Rain Gauge",
+    "ts": "496093010"
+   },
+   {
+    "no": "M692",
+    "name": "Branxton WWTW Rain Gauge",
+    "ts": "521673010"
+   },
+   {
+    "no": "210153",
+    "name": "CONGEWAI CK @ MILL",
+    "ts": "569969010"
+   },
+   {
+    "no": "561109",
+    "name": "CORICUDGY(THE OVENS)",
+    "ts": "783366010"
+   },
+   {
+    "no": "209011",
+    "name": "CRABAPPLE CREEK",
+    "ts": "194883010"
+   },
+   {
+    "no": "M694",
+    "name": "Careys Peak Rain Gauge (Wombat Creek)",
+    "ts": "496119010"
+   },
+   {
+    "no": "M698",
+    "name": "Cessnock BC Rain Gauge",
+    "ts": "496132010"
+   },
+   {
+    "no": "M688",
+    "name": "Cessnock No.2 Reservoir Rain Gauge",
+    "ts": "495953010"
+   },
+   {
+    "no": "M356",
+    "name": "Chichester Rainfall",
+    "ts": "495875010"
+   },
+   {
+    "no": "209017",
+    "name": "Coachwood Ck",
+    "ts": "194917010"
+   },
+   {
+    "no": "209012",
+    "name": "Corkwood Ck",
+    "ts": "558890010"
+   },
+   {
+    "no": "209011",
+    "name": "Crabapple Ck",
+    "ts": "194883010"
+   },
+   {
+    "no": "210124",
+    "name": "DART BR @ YARRAND BR",
+    "ts": "189054010"
+   },
+   {
+    "no": "M702",
+    "name": "Farley WWTW Rain Gauge",
+    "ts": "496198010"
+   },
+   {
+    "no": "210097",
+    "name": "GLENBAWN DAM",
+    "ts": "195036010"
+   },
+   {
+    "no": "210117",
+    "name": "GLENNIES CREEK DAM",
+    "ts": "189037010"
+   },
+   {
+    "no": "210006",
+    "name": "GOULBURN R @ COGGAN",
+    "ts": "137015010"
+   },
+   {
+    "no": "M354",
+    "name": "Grahamstown Rainfall Composite (Ray Terr   Schrode",
+    "ts": "495849010"
+   },
+   {
+    "no": "210448",
+    "name": "HEXHAM BRIDGE",
+    "ts": "195227010"
+   },
+   {
+    "no": "210015",
+    "name": "HUNTER D/S GLENBAWN",
+    "ts": "434593010"
+   },
+   {
+    "no": "210018",
+    "name": "HUNTER MOONAN DAM ST",
+    "ts": "188876010"
+   },
+   {
+    "no": "210056",
+    "name": "HUNTER R @ ABERDEEN",
+    "ts": "434610010"
+   },
+   {
+    "no": "210055",
+    "name": "HUNTER RIVER DENMAN",
+    "ts": "188950010"
+   },
+   {
+    "no": "210118",
+    "name": "ISIS STICK-ME-UP BDG",
+    "ts": "434737010"
+   },
+   {
+    "no": "209013",
+    "name": "Jackwood Ck",
+    "ts": "558952010"
+   },
+   {
+    "no": "KARUAH1",
+    "name": "KARUAH1",
+    "ts": "559917010"
+   },
+   {
+    "no": "210093",
+    "name": "KINGDON PONDS CREEK",
+    "ts": "189020010"
+   },
+   {
+    "no": "209015",
+    "name": "Kokata Ck",
+    "ts": "559078010"
+   },
+   {
+    "no": "210102",
+    "name": "LOSTOCK DAM",
+    "ts": "195105010"
+   },
+   {
+    "no": "M706",
+    "name": "Lookout Res. Rain Gauge",
+    "ts": "496249010"
+   },
+   {
+    "no": "210074",
+    "name": "MCMAHONS @ LIDDELL 5",
+    "ts": "194951010"
+   },
+   {
+    "no": "M707",
+    "name": "Maitland 18 WWPS Rain Gauge",
+    "ts": "496266010"
+   },
+   {
+    "no": "M358",
+    "name": "Maitland Rainfall",
+    "ts": "495901010"
+   },
+   {
+    "no": "M708",
+    "name": "Maryland Rain Gauge",
+    "ts": "496283010"
+   },
+   {
+    "no": "M710",
+    "name": "Medowie No. 3 Rain Gauge",
+    "ts": "521686010"
+   },
+   {
+    "no": "M712",
+    "name": "Mt Nelson Rain Gauge",
+    "ts": "496317010"
+   },
+   {
+    "no": "210061",
+    "name": "PAGES R @ BLANDFORD",
+    "ts": "188967010"
+   },
+   {
+    "no": "210068",
+    "name": "POKOLBIN CK@POKOLBIN",
+    "ts": "194934010"
+   },
+   {
+    "no": "561102",
+    "name": "PUTTY FOREST (3WAYS)",
+    "ts": "784658010"
+   },
+   {
+    "no": "210014",
+    "name": "ROUCHEL BROOK",
+    "ts": "137207010"
+   },
+   {
+    "no": "M717",
+    "name": "Raymond Terrace 6 WWPS Rain Gauge",
+    "ts": "496351010"
+   },
+   {
+    "no": "M718",
+    "name": "Raymond Terrace WWTW Rain Gauge",
+    "ts": "496632010"
+   },
+   {
+    "no": "209014",
+    "name": "SASSAFRAS CREEK",
+    "ts": "194900010"
+   },
+   {
+    "no": "209014",
+    "name": "Sassafras Ck",
+    "ts": "194900010"
+   },
+   {
+    "no": "M719",
+    "name": "Shortland No. 1 WWPS Rain Gauge",
+    "ts": "496368010"
+   },
+   {
+    "no": "M355",
+    "name": "Tomago Rainfall",
+    "ts": "495862010"
+   },
+   {
+    "no": "210126",
+    "name": "U/S FOY BROOK",
+    "ts": "195192010"
+   },
+   {
+    "no": "M725",
+    "name": "Underbank (Tillegra) Weather Station",
+    "ts": "496470010"
+   },
+   {
+    "no": "M352",
+    "name": "Upper Chichester Rainfall",
+    "ts": "495836010"
+   },
+   {
+    "no": "210010",
+    "name": "WILLIAMS RV@GLEN MAR",
+    "ts": "137097010"
+   }
+  ],
+  "events_per_year_2000_25": 1.0,
+  "hist_stations": 47
+ },
+ "Sydney": {
+  "river": "Parramatta",
+  "area_km2": 254,
+  "in_catchment": 33,
+  "gauges": [
+   {
+    "no": "566112",
+    "name": "ASHFIELD PARK BC",
+    "ts": "761134010"
+   },
+   {
+    "no": "566069",
+    "name": "BANKSTOWN TROT CLUB",
+    "ts": "760998010"
+   },
+   {
+    "no": "567145",
+    "name": "BAULKHAM HILLS RES",
+    "ts": "761321010"
+   },
+   {
+    "no": "567157",
+    "name": "BLACKTOWN BC",
+    "ts": "442195010"
+   },
+   {
+    "no": "5PAR05",
+    "name": "CAMELLIA",
+    "ts": "790947010"
+   },
+   {
+    "no": "5LID01",
+    "name": "CANARVON",
+    "ts": "793620010"
+   },
+   {
+    "no": "566081",
+    "name": "CARLINGFORD BC",
+    "ts": "761049010"
+   },
+   {
+    "no": "566169",
+    "name": "CHESTER HILL BC",
+    "ts": "761176010"
+   },
+   {
+    "no": "566064",
+    "name": "CONCORD GREENLEES BC",
+    "ts": "441498010"
+   },
+   {
+    "no": "567149",
+    "name": "CUMBERLAND S.F.",
+    "ts": "442144010"
+   },
+   {
+    "no": "567115",
+    "name": "Constitution Hill",
+    "ts": "761307010"
+   },
+   {
+    "no": "566020",
+    "name": "ENFIELD BC",
+    "ts": "441243010"
+   },
+   {
+    "no": "566066",
+    "name": "FIVEDOCK SP0065",
+    "ts": "760981010"
+   },
+   {
+    "no": "566087",
+    "name": "GLADESVILLE BC",
+    "ts": "441668010"
+   },
+   {
+    "no": "567146",
+    "name": "GREYSTANES",
+    "ts": "442110010"
+   },
+   {
+    "no": "567079",
+    "name": "GUILDFORD (PIPEHEAD)",
+    "ts": "761236010"
+   },
+   {
+    "no": "566022",
+    "name": "HOMEBUSH SP0041",
+    "ts": "760947010"
+   },
+   {
+    "no": "567148",
+    "name": "KINGS LANGLEY",
+    "ts": "783725010"
+   },
+   {
+    "no": "567148",
+    "name": "KINGS LANGLEY",
+    "ts": "783725010"
+   },
+   {
+    "no": "566008",
+    "name": "NORTH RYDE GC",
+    "ts": "760913010"
+   },
+   {
+    "no": "567104",
+    "name": "NORTHMEAD BC",
+    "ts": "442025010"
+   },
+   {
+    "no": "567112",
+    "name": "PARRAMATTA BURNSIDE",
+    "ts": "442083010"
+   },
+   {
+    "no": "213004",
+    "name": "PARRAMATTA R@P/MATTA",
+    "ts": "195431010"
+   },
+   {
+    "no": "566036",
+    "name": "POTTS HILL RESERVOIR",
+    "ts": "441345010"
+   },
+   {
+    "no": "567083",
+    "name": "PROSPECT RES",
+    "ts": "765351010"
+   },
+   {
+    "no": "567083",
+    "name": "PROSPECT RESERVOIR",
+    "ts": "765351010"
+   },
+   {
+    "no": "5CHL02",
+    "name": "RG @ Rogan Hl Rsvr",
+    "ts": "761593010"
+   },
+   {
+    "no": "566082",
+    "name": "ROSNAY GC AUBURN",
+    "ts": "441634010"
+   },
+   {
+    "no": "566037",
+    "name": "RYDE PUMPING STATION",
+    "ts": "441362010"
+   },
+   {
+    "no": "5SVW01",
+    "name": "SPS0477",
+    "ts": "785876010"
+   },
+   {
+    "no": "567151",
+    "name": "TOONGABBIE BC",
+    "ts": "442161010"
+   },
+   {
+    "no": "213005",
+    "name": "TOONGABBIE BRIENS RD",
+    "ts": "195448010"
+   },
+   {
+    "no": "567171",
+    "name": "WS201 SEVEN HILLS",
+    "ts": "761491010"
+   }
+  ],
+  "events_per_year_2000_25": 1.8,
+  "hist_stations": 12
+ },
+ "Wollongong": {
+  "river": "Lake Illawarra",
+  "area_km2": 739,
+  "in_catchment": 26,
+  "gauges": [
+   {
+    "no": "568171",
+    "name": "ALBION PARK BC",
+    "ts": "442509010"
+   },
+   {
+    "no": "568162",
+    "name": "BALGOWNIE RESERVOIR",
+    "ts": "442433010"
+   },
+   {
+    "no": "568153",
+    "name": "BELLAMBI BC",
+    "ts": "442382010"
+   },
+   {
+    "no": "568173",
+    "name": "BERKELEY SPRTS & SOC",
+    "ts": "442535010"
+   },
+   {
+    "no": "568172",
+    "name": "BULLI (EX THIRROUL)",
+    "ts": "442518010"
+   },
+   {
+    "no": "566098",
+    "name": "CARINGBAH BC",
+    "ts": "441753010"
+   },
+   {
+    "no": "566018",
+    "name": "CRONULLA WRP",
+    "ts": "441226010"
+   },
+   {
+    "no": "568180",
+    "name": "DAPTO CITIZENS BC",
+    "ts": "442552010"
+   },
+   {
+    "no": "566093",
+    "name": "ENGADINE BC",
+    "ts": "761100010"
+   },
+   {
+    "no": "568181",
+    "name": "FIGTREE BC",
+    "ts": "442569010"
+   },
+   {
+    "no": "568189",
+    "name": "HELENSBURGH BC",
+    "ts": "442654010"
+   },
+   {
+    "no": "566174",
+    "name": "Helensburgh WS0049",
+    "ts": "441838010"
+   },
+   {
+    "no": "568159",
+    "name": "KANAHOOKA SPS1113",
+    "ts": "442416010"
+   },
+   {
+    "no": "566072",
+    "name": "KYLE BAY",
+    "ts": "441566010"
+   },
+   {
+    "no": "568102",
+    "name": "MOUNT MURRAY",
+    "ts": "783623010"
+   },
+   {
+    "no": "568190",
+    "name": "MOUNT MURRAY No.2",
+    "ts": "784590010"
+   },
+   {
+    "no": "568169",
+    "name": "PORT KEMBLA (SPS176)",
+    "ts": "442467010"
+   },
+   {
+    "no": "5GYM02",
+    "name": "RG @ Yowie PS",
+    "ts": "761627010"
+   },
+   {
+    "no": "568119",
+    "name": "SHELLHARBOUR STP",
+    "ts": "442297010"
+   },
+   {
+    "no": "566078",
+    "name": "STH CRONULLA BC",
+    "ts": "441600010"
+   },
+   {
+    "no": "566092",
+    "name": "SUTHERLAND BC",
+    "ts": "441736010"
+   },
+   {
+    "no": "568186",
+    "name": "TONGARRA [GLENHAVEN]",
+    "ts": "442603010"
+   },
+   {
+    "no": "568071",
+    "name": "UPPER AVON TBRG",
+    "ts": "782513010"
+   },
+   {
+    "no": "568136",
+    "name": "WOLLONGONG STP",
+    "ts": "442331010"
+   },
+   {
+    "no": "568185",
+    "name": "WONGAWILLI",
+    "ts": "442586010"
+   },
+   {
+    "no": "566056",
+    "name": "YARRAWARRAH",
+    "ts": "441481010"
+   }
+  ],
+  "events_per_year_2000_25": 2.2,
+  "hist_stations": 10
+ },
+ "Jervis Bay": {
+  "river": "Shoalhaven",
+  "area_km2": 6954,
+  "in_catchment": 42,
+  "gauges": [
+   {
+    "no": "569006",
+    "name": "BALLALABA (NITHDALE)",
+    "ts": "783006010"
+   },
+   {
+    "no": "568128",
+    "name": "BARREN GROUND",
+    "ts": "782717010"
+   },
+   {
+    "no": "568092",
+    "name": "BELMORE FALLS - GLEN",
+    "ts": "783589010"
+   },
+   {
+    "no": "668135",
+    "name": "BENDEELA Evap Pan",
+    "ts": "776225010"
+   },
+   {
+    "no": "568135",
+    "name": "BENDEELA PUMP STN.",
+    "ts": "776208010"
+   },
+   {
+    "no": "570348",
+    "name": "BLANKET BURN",
+    "ts": "783193010"
+   },
+   {
+    "no": "215016",
+    "name": "BOMADERRY CK@B'DERRY",
+    "ts": "189228010"
+   },
+   {
+    "no": "569000",
+    "name": "BRAIDWOOD (MT. VIEW)",
+    "ts": "782921010"
+   },
+   {
+    "no": "569005",
+    "name": "BRAIDWOOD -REIDSDALE",
+    "ts": "782989010"
+   },
+   {
+    "no": "568076",
+    "name": "BROGERS No.2",
+    "ts": "782547010"
+   },
+   {
+    "no": "568132",
+    "name": "BROOKES PLATEAU",
+    "ts": "782734010"
+   },
+   {
+    "no": "215017",
+    "name": "BROUGHTON CK @ OAKS",
+    "ts": "195553010"
+   },
+   {
+    "no": "215018",
+    "name": "BROUGHTON MCK@B'VALE",
+    "ts": "142510010"
+   },
+   {
+    "no": "568078",
+    "name": "BUDDEROO",
+    "ts": "782564010"
+   },
+   {
+    "no": "568084",
+    "name": "BUMBULLA",
+    "ts": "782632010"
+   },
+   {
+    "no": "570338",
+    "name": "BUNGENDORE (MULLOON)",
+    "ts": "783057010"
+   },
+   {
+    "no": "570337",
+    "name": "BUNGONIA -WINDTHORPE",
+    "ts": "784709010"
+   },
+   {
+    "no": "215014",
+    "name": "BUNGONIA @ BUNGONIA",
+    "ts": "189211010"
+   },
+   {
+    "no": "570336",
+    "name": "BUNGONIA CAVES ROAD",
+    "ts": "783040010"
+   },
+   {
+    "no": "568183",
+    "name": "BURRAWANG (AMGROW)",
+    "ts": "782894010"
+   },
+   {
+    "no": "568082",
+    "name": "COLYERS CREEK",
+    "ts": "782598010"
+   },
+   {
+    "no": "569002",
+    "name": "DURRAN DURRA",
+    "ts": "782938010"
+   },
+   {
+    "no": "570343",
+    "name": "FERNLEIGH",
+    "ts": "783108010"
+   },
+   {
+    "no": "568124",
+    "name": "FITZROY FALLS DAM",
+    "ts": "782700010"
+   },
+   {
+    "no": "570346",
+    "name": "MILLENDALE",
+    "ts": "783159010"
+   },
+   {
+    "no": "215210",
+    "name": "MONGARLOWE",
+    "ts": "569437010"
+   },
+   {
+    "no": "569003",
+    "name": "MONGARLOWE",
+    "ts": "782955010"
+   },
+   {
+    "no": "215007",
+    "name": "MONGARLOWE @ MONGA",
+    "ts": "189177010"
+   },
+   {
+    "no": "569001",
+    "name": "MOTHER MACS CK",
+    "ts": "784906010"
+   },
+   {
+    "no": "570347",
+    "name": "OALLEN (HILLVIEW)",
+    "ts": "783176010"
+   },
+   {
+    "no": "570351",
+    "name": "OALLEN (MOGA)",
+    "ts": "765402010"
+   },
+   {
+    "no": "570344",
+    "name": "ORANMEIR",
+    "ts": "783125010"
+   },
+   {
+    "no": "570345",
+    "name": "ORANMIER -YARRA GLEN",
+    "ts": "783142010"
+   },
+   {
+    "no": "569004",
+    "name": "QUILTYS FOREST",
+    "ts": "782972010"
+   },
+   {
+    "no": "568184",
+    "name": "ROBERTSON (CROWES)",
+    "ts": "784573010"
+   },
+   {
+    "no": "568083",
+    "name": "SHELLEYS FLAT",
+    "ts": "782615010"
+   },
+   {
+    "no": "215008",
+    "name": "SHOALHAVEN @ KADOONA",
+    "ts": "189194010"
+   },
+   {
+    "no": "568133",
+    "name": "TALLOWAL CK",
+    "ts": "782751010"
+   },
+   {
+    "no": "568134",
+    "name": "THE JUMPS",
+    "ts": "782776010"
+   },
+   {
+    "no": "568086",
+    "name": "TURPENTINE",
+    "ts": "782649010"
+   },
+   {
+    "no": "568081",
+    "name": "WILDES MEADOW",
+    "ts": "782581010"
+   },
+   {
+    "no": "568146",
+    "name": "YALWAL",
+    "ts": "783640010"
+   }
+  ],
+  "events_per_year_2000_25": 1.8,
+  "hist_stations": 26
+ },
+ "Batemans Bay": {
+  "river": "Clyde",
+  "area_km2": 1733,
+  "in_catchment": 3,
+  "gauges": [
+   {
+    "no": "216008",
+    "name": "BUTLERS CK @ KIOLOA",
+    "ts": "195570010"
+   },
+   {
+    "no": "216002",
+    "name": "CLYDE RV @ BROOMAN",
+    "ts": "434771010"
+   },
+   {
+    "no": "215007",
+    "name": "MONGARLOWE @ MONGA",
+    "ts": "189177010"
+   }
+  ],
+  "events_per_year_2000_25": 2.1,
+  "hist_stations": 3
+ },
+ "Eden": {
+  "river": "Towamba",
+  "area_km2": 2543,
+  "in_catchment": 1,
+  "gauges": [
+   {
+    "no": "220003",
+    "name": "PAMBULA R @ LOCHIEL",
+    "ts": "143741010"
+   }
+  ],
+  "events_per_year_2000_25": 1.5,
+  "hist_stations": 9
+ }
+}

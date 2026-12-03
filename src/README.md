@@ -83,6 +83,13 @@ python3 -I imos19.py imos sst imos.json      # writes the tagging numbers; build
 
 `update_today.py index.html index.html` refreshes only today's sea temperatures inside an already-built page.
 
+## Season calendar, rain watch and incident pages
+
+- `season19.py` (monthly, `.github/workflows/season-rain.yml`): days a year the sea off ten beaches is 19°C or warmer, then and now, from NOAA OISST daily data. Writes `season.json`.
+- `rainwatch19.py` (daily, same workflow): this week's rain in the river catchment behind each beach, from Bureau of Meteorology gauges listed in `rain_gauges.json` (found once with `rainwatch19.py setup`). Writes `data/rain-watch.json`, which the `/season` page reads. Saves nothing if fewer than five beaches return rain.
+- `seasonrain19.py` builds `/season`. `incidents19.py` builds `/incidents/`: a context page for each news-reported incident in `extra_incidents.json`, with no names; a fatal incident with a `reported` date is held for 48 hours.
+- `answers19.py` also writes `llms.txt` and `questions/answers.json`, plain versions of the answers for search engines and AI assistants.
+
 ## Monthly search tracker
 
 `tracker19.py` records, on the 2nd of each month, what people type into Google, Bing and DuckDuckGo about sharks in 11 countries and 5 languages, and last month's Wikipedia reads of the main shark articles. It adds the month to `search_tracker.json` and changes nothing else. If too few suggestions come back, it saves nothing. It runs from `.github/workflows/search-tracker.yml`.

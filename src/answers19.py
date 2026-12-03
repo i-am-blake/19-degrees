@@ -95,12 +95,13 @@ def block(doc, D, ids, kicker, heading, sub, more):
     return (f'<div class="asked">{f"<div class=\"kicker\">{kicker}</div>" if kicker else ""}{heading}<p class="sub">{sub}</p>'
             f'<ol class="askl{" three" if len(items) == 3 else ""}">{li}</ol>{more}</div>')
 
-def build(T, D, CLAIMS, write, page, long_date, written_long=()):
+def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={}, out=None):
     VALUES = values()
     A = resolve(CLAIMS, D); by = {a["id"]: a for a in A}
     for a in A:
         if a.get("long") and f"questions/{a['long']}" in written_long: a["long_page"] = a["long"]
     N = DATA["needs"]
+    built = D.get("built", datetime.date.today().isoformat())[:10]
     def need(nid):
         n = N.get(nid)
         return f'<p class="need"><b>To answer this:</b> {esc(n["name"])}. {esc(n["who"])}. <span>{esc(n["access"])}.</span></p>' if n else ""
@@ -140,11 +141,15 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         lst = "".join(card(x[1], i + 1) if x[0] == "s" else local_card(x[1], i + 1, g.get("lang", "en")) for i, x in enumerate(items))
         regions.append(f'<div class="qlist" data-where="{esc(w)}"{"" if w == "Australia" else " hidden"} lang="{esc(g.get("lang", "en"))}">'
                        + (f'<p class="note">{esc(g["note"])}</p>' if g.get("note") and w != "Australia" else "") + lst + "</div>")
+    linked = {a.get("long_page") for a in A}
+    more = [(sl, t) for sl, t in long_titles.items() if f"questions/{sl}" in written_long and sl not in linked]
+    depth = ('  <h2 id="depth">In depth</h2>\n  <p class="note">Longer answers on the 19°C line and what it means.</p>\n  <ul class="qdepth">'
+             + "".join(f'<li><a href="/questions/{sl}">{esc(t)}</a></li>' for sl, t in more) + "</ul>\n") if more else ""
     opts = "".join(f'<option value="{esc(w)}"{" selected" if w == "Australia" else ""}>{esc(w)}</option>' for w in DATA["local"])
     body = (CSS + '  <p class="lead">Answered with the evidence on this site. Each label shows how strong it is.</p>\n'
             '  <h2 id="global">Global</h2>\n  <p class="note">Asked in every country.</p>\n  <div class="qlist">' + glob + "</div>\n"
             '  <h2 id="regional">Regional</h2>\n  <div class="qpick"><label for="qwhere">Asked in</label><select id="qwhere">' + opts + "</select></div>\n  "
-            + "".join(regions) + "\n" + JS
+            + "".join(regions) + "\n" + depth + JS
             + '  <p class="note">General information only, not safety, medical or professional advice. Follow lifesavers, beach signs and local authorities. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
     written = [write("questions/index", page("questions/", "What are people asking about sharks online?", "Questions", body,
                      desc="Answers to the questions people search about sharks, worldwide and by country: how many shark attacks a year, whether they're rare or increasing, shark season, rain, nets and more."))]
@@ -156,6 +161,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
         if a.get("see"): secs += f'  <p><a href="{a["see"][1]}">{esc(a["see"][0])}</a></p>\n'
         if a.get("need"): secs += "  <h2>Still to find out</h2>\n  " + need(a["need"]) + "\n"
         if a.get("src"): secs += f"  <h2>Sources</h2>\n  <p>{esc(a['src'])}</p>\n"
+        secs += f'  <h2>Cite this</h2>\n  <p class="note">19 Degrees ({built[:4]}). {esc(a["q"])} https://19-degrees.org/questions/{a["slug"]} (updated {built}). Free to reuse with credit (CC BY 4.0).</p>\n'
         secs += '  <h2>More questions</h2>\n  <p><a href="/questions/">What people ask about sharks, answered</a></p>\n'
         body = (f'  <p class="answer">{a["a"]}</p>\n  <p class="meta">{esc(a["status"])}' + (f' · {esc(a["asof"])}' if a.get("asof") else "") + "</p>\n" + secs
                 + '  <p class="note">General information only, not safety, medical or professional advice. Follow lifesavers, beach signs and local authorities. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
@@ -163,6 +169,26 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=()):
               "author": {"@type": "Organization", "@id": "https://19-degrees.org/#org", "name": "19 Degrees"}, "publisher": {"@id": "https://19-degrees.org/#org"},
               "mainEntityOfPage": f"https://19-degrees.org/questions/{a['slug']}"}
         written.append(write(f"questions/{a['slug']}", page(f"questions/{a['slug']}", a["q"], "Questions", body, desc=text(a["a"])[:300], jsonld=ld, crumbs=[("Questions", "/questions/")])))
+    if out:  # plain versions for search engines and AI assistants: every answer as data, and a short guide to the site
+        url = lambda a: f"https://19-degrees.org/questions/{a.get('long_page') or a['slug']}"
+        rows = [{"question": a["q"], "answer": text(a["a"]), "evidence": a["status"], "scope": a.get("region", "Global"), "as_of": a.get("asof", ""),
+                 "claims": [f"https://19-degrees.org/claims/{c}" for c in a["claims"] if c in CLAIMS], "sources": a.get("src", ""), "url": url(a)} for a in A]
+        os.makedirs(os.path.join(out, "questions"), exist_ok=True)
+        json.dump({"about": "Answers to the questions people search about sharks, from 19 Degrees (https://19-degrees.org). Free to reuse with credit (CC BY 4.0).",
+                   "updated": built, "answers": rows}, open(os.path.join(out, "questions", "answers.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        lines = ["# 19 Degrees", "", "> A free, open site that tests claims about sharks, sea temperature and safety against public data, and updates itself every week. "
+                 "Bull shark bites in Australia happen where the sea is 19°C or warmer; the site tracks that line as the ocean warms.", "",
+                 f"Updated {built}. Content is free to reuse with credit (CC BY 4.0); cite the page you use. Every answer links to the claims that test it, with data, method and limits.", "",
+                 "## Questions people search, answered", ""]
+        lines += [f"- [{a['q']}]({url(a)}): {text(a['a'])} (Evidence: {a['status']}{'; ' + a['region'] if a.get('region') else ''})" for a in A]
+        lines += ["", "## Main pages", "", "- [All questions](https://19-degrees.org/questions/): global and by country",
+                  "- [Research](https://19-degrees.org/research): every claim, its grade, data, method and history",
+                  "- [Story](https://19-degrees.org/story): the 19°C line explained with charts",
+                  "- [Safety](https://19-degrees.org/safety): what the evidence says about shark safety products and programs",
+                  "- [Open data](https://19-degrees.org/data/): the data files behind the charts", "- [Season and rain](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches",
+                  "- [Incidents](https://19-degrees.org/incidents/): news-reported incidents in context, without names", "- [Sources](https://19-degrees.org/sources): every data source and its license",
+                  "- [Answers as data](https://19-degrees.org/questions/answers.json)", ""]
+        open(os.path.join(out, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
     return written
 
 CSS = """  <style>
@@ -180,6 +206,8 @@ CSS = """  <style>
 .need{margin:0;color:var(--muted)}.need b{color:var(--ink)}.qmore{color:var(--cold);font-weight:600}
 .ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px}
 .ast.fact{color:#7FD1AE}.ast.lean{color:var(--warm)}.ast.open{color:var(--cold)}.ast.none{color:var(--muted)}
+
+.qdepth{margin:8px 0 28px;padding-left:20px;display:grid;gap:8px}.qdepth a{color:var(--cold);font-weight:600}
 .qpick{display:flex;flex-direction:column;gap:6px;margin:8px 0 14px;max-width:360px}.qpick label{font-weight:700}
 .qpick select{min-height:48px;padding:0 40px 0 14px;border-radius:10px;border:1.5px solid var(--rule);background:#0B2C46 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23E8F1F2' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--ink);font:inherit;font-size:16px;appearance:none;-webkit-appearance:none}
   </style>

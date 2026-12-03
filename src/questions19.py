@@ -199,4 +199,5 @@ def build(T, D, CLAIMS, out, write, page, relink, esc, text, BUILT, long_date, y
               "mainEntityOfPage": f"https://19-degrees.org/questions/{slug}"}
         written.append(write(f"questions/{slug}", page(f"questions/{slug}", q, "Questions", body, desc=desc[:300], jsonld=ld, crumbs=[("Questions", "/questions/")])))
     # /questions/ itself is written by answers19.py, which links to these pages
+    build.titles = {p[0]: p[1] for p in P}  # for the list on /questions/ (answers19.py)
     return written

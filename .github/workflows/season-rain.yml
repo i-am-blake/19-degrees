@@ -1,0 +1,40 @@
+name: Season and rain watch
+# Daily: this week's rain in the river catchment behind each reference beach (Bureau of Meteorology), saved to data/rain-watch.json,
+# which the /season page reads. Monthly: the 19°C season calendar from NOAA daily sea temperatures, saved to src/season.json
+# for the next weekly build. Each step saves nothing if its source fails.
+on:
+  workflow_dispatch:
+    inputs:
+      season: { description: "Also refresh the season calendar (1 = yes)", default: "" }
+  schedule:
+    - cron: "17 1 * * *"    # daily, after the 9 am rain readings on Australia's east coast
+    - cron: "37 3 6 * *"    # the 6th of each month: season calendar
+permissions:
+  contents: write
+concurrency: { group: site-update, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Rain watch
+        if: github.event.schedule != '37 3 6 * *'
+        run: python3 -u -I src/rainwatch19.py src/rain_gauges.json data/rain-watch.json
+      - name: Keep finished years of sea temperature between runs
+        if: github.event.schedule == '37 3 6 * *' || inputs.season == '1'
+        uses: actions/cache@v4
+        with: { path: oisst, key: "oisst-${{ github.run_id }}", restore-keys: "oisst-" }
+      - name: Season calendar
+        if: github.event.schedule == '37 3 6 * *' || inputs.season == '1'
+        run: |
+          pip -q install xarray netCDF4 scipy
+          python3 -u -I src/season19.py oisst src/season.json
+      - name: Publish
+        run: |
+          git add data/rain-watch.json src/season.json
+          git diff --cached --quiet && { echo "No change"; exit 0; }
+          git -c user.name="Blake Erickson" -c user.email="323228245+i-am-blake@users.noreply.github.com" commit -qm "Season and rain watch, $(date -u +%F)"
+          git -c user.name="Blake Erickson" -c user.email="323228245+i-am-blake@users.noreply.github.com" pull -q --rebase origin main && git push -q origin main

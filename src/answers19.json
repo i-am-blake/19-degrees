@@ -155,7 +155,11 @@
    "fresh": {
     "text": "sea temperatures 2016–2025",
     "next": "2027-01-31"
-   }
+   },
+   "see": [
+    "Season calendar for ten beaches",
+    "/season"
+   ]
   },
   {
    "id": "waseason",
@@ -241,7 +245,11 @@
    "written_grade": "Leans yes",
    "fresh": {
     "auto": "claims"
-   }
+   },
+   "see": [
+    "Rain watch: this week's rain behind your beach",
+    "/season"
+   ]
   },
   {
    "id": "rare",

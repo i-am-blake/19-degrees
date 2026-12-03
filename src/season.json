@@ -1,0 +1,164 @@
+{
+ "Gold Coast": {
+  "then": {
+   "days": 365,
+   "yrs": "1982–92",
+   "all_year": true
+  },
+  "now": {
+   "days": 365,
+   "yrs": "2016–26",
+   "all_year": true
+  },
+  "per_decade": 0.0,
+  "p": 0.5424,
+  "data_to": "2026-11-24"
+ },
+ "Ballina": {
+  "then": {
+   "days": 365,
+   "yrs": "1982–92",
+   "all_year": true
+  },
+  "now": {
+   "days": 365,
+   "yrs": "2016–26",
+   "all_year": true
+  },
+  "per_decade": 0.0,
+  "p": 0.7949,
+  "data_to": "2026-11-24"
+ },
+ "Coffs Harbour": {
+  "then": {
+   "days": 365,
+   "yrs": "1982–92",
+   "all_year": true
+  },
+  "now": {
+   "days": 365,
+   "yrs": "2016–26",
+   "all_year": true
+  },
+  "per_decade": 1.4,
+  "p": 0.1203,
+  "data_to": "2026-11-24"
+ },
+ "Port Macquarie": {
+  "then": {
+   "days": 365,
+   "yrs": "1982–92",
+   "all_year": true
+  },
+  "now": {
+   "days": 365,
+   "yrs": "2016–26",
+   "all_year": true
+  },
+  "per_decade": 1.2,
+  "p": 0.2677,
+  "data_to": "2026-11-24"
+ },
+ "Newcastle": {
+  "then": {
+   "days": 246,
+   "yrs": "1982–92",
+   "start": "19 Oct",
+   "end": "21 Jun"
+  },
+  "now": {
+   "days": 282,
+   "yrs": "2016–26",
+   "start": "2 Oct",
+   "end": "10 Jul"
+  },
+  "per_decade": 14.5,
+  "p": 0.0,
+  "data_to": "2026-11-24"
+ },
+ "Sydney": {
+  "then": {
+   "days": 229,
+   "yrs": "1982–92",
+   "start": "30 Oct",
+   "end": "15 Jun"
+  },
+  "now": {
+   "days": 282,
+   "yrs": "2016–26",
+   "start": "25 Sep",
+   "end": "3 Jul"
+  },
+  "per_decade": 16.1,
+  "p": 0.0,
+  "data_to": "2026-11-24"
+ },
+ "Wollongong": {
+  "then": {
+   "days": 221,
+   "yrs": "1982–92",
+   "start": "2 Nov",
+   "end": "10 Jun"
+  },
+  "now": {
+   "days": 277,
+   "yrs": "2016–26",
+   "start": "1 Oct",
+   "end": "4 Jul"
+  },
+  "per_decade": 18.5,
+  "p": 0.0,
+  "data_to": "2026-11-24"
+ },
+ "Jervis Bay": {
+  "then": {
+   "days": 206,
+   "yrs": "1982–92",
+   "start": "11 Nov",
+   "end": "4 Jun"
+  },
+  "now": {
+   "days": 249,
+   "yrs": "2016–26",
+   "start": "16 Oct",
+   "end": "21 Jun"
+  },
+  "per_decade": 16.2,
+  "p": 0.0,
+  "data_to": "2026-11-24"
+ },
+ "Batemans Bay": {
+  "then": {
+   "days": 172,
+   "yrs": "1982–92",
+   "start": "5 Dec",
+   "end": "25 May"
+  },
+  "now": {
+   "days": 216,
+   "yrs": "2016–26",
+   "start": "7 Nov",
+   "end": "10 Jun"
+  },
+  "per_decade": 12.9,
+  "p": 0.0004,
+  "data_to": "2026-11-24"
+ },
+ "Eden": {
+  "then": {
+   "days": 141,
+   "yrs": "1982–92",
+   "start": "17 Dec",
+   "end": "6 May"
+  },
+  "now": {
+   "days": 171,
+   "yrs": "2016–26",
+   "start": "26 Nov",
+   "end": "15 May"
+  },
+  "per_decade": 9.8,
+  "p": 0.0027,
+  "data_to": "2026-11-24"
+ }
+}

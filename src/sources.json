@@ -136,7 +136,7 @@
      "name": "NOAA OISST v2.1 daily sea surface temperature",
      "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
      "from": "NOAA NCEI, via NOAA CoastWatch ERDDAP",
-     "used_for": "Marine heatwaves on the coasts that record the day of each bite; claims C19, C45",
+     "used_for": "Marine heatwaves on the coasts that record the day of each bite; claims C19, C45; season calendar (/season)",
      "license": "Public domain",
      "readme": [
       "ocean-data/README_oisst.txt"
@@ -241,7 +241,7 @@
      "name": "HydroBASINS river catchments",
      "url": "https://www.hydrosheds.org/products/hydrobasins",
      "from": "WWF HydroSHEDS (Lehner and Grill 2013, Hydrological Processes)",
-     "used_for": "The catchment above each river gauge; claim C33",
+     "used_for": "The catchment above each river gauge; claim C33; rain watch catchments (/season)",
      "license": "Free for any use with citation"
     },
     {
@@ -250,6 +250,13 @@
      "from": "European Space Agency",
      "used_for": "How much of each catchment is cleared, farmed or built up; claim C33",
      "license": "CC BY 4.0"
+    },
+    {
+     "name": "Water Data Online daily rainfall",
+     "url": "https://www.bom.gov.au/waterdata/",
+     "from": "Bureau of Meteorology",
+     "used_for": "Rain watch: this week's rain in the catchment behind each beach (/season)",
+     "license": "CC BY 3.0 AU"
     }
    ]
   },
