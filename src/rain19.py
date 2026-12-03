@@ -17,12 +17,22 @@ def bites(asid, y0):
         if not sp or x["Provoked/unprovoked"].strip() != "unprovoked" or not x["Latitude"].strip(): continue
         if not x["Incident.year"].isdigit() or not x["Incident.month"].strip() or int(x["Incident.year"]) < y0: continue
         yield sp, int(x["Incident.year"]), int(x["Incident.month"]), round(float(x["Latitude"]), 2), round(float(x["Longitude"]), 2), x["Site.category"].strip()
+UA = {"User-Agent": "19-degrees/1.0 (+https://19-degrees.org)"}
+FAILS = [0]; MISSING = []
 def get(url, fn):
-    if os.path.exists(fn): return
-    for t in range(3):
-        try: open(fn, "wb").write(urllib.request.urlopen(url, timeout=180).read()); return
-        except Exception: time.sleep(3)
-    print("could not fetch", fn)
+    """One polite download: files already saved are reused, one request at a time with a pause after each, and the run
+    stops after 5 failures in a row so a server that is down or blocking is never hammered."""
+    if os.path.exists(fn) and os.path.getsize(fn) > 0: return
+    for t in range(2):
+        try:
+            d = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            open(fn, "wb").write(d); FAILS[0] = 0; time.sleep(1); return
+        except Exception: time.sleep(20 * (t + 1))
+    print("could not fetch", fn, flush=True); FAILS[0] += 1; MISSING.append(fn)
+    if FAILS[0] >= 5: sys.exit("rain19.py: 5 downloads failed in a row; stopping so the server isn't hammered")
+def last_month(fn):
+    try: t = open(fn).read().strip().rsplit("\n", 1)[-1].split(",")[0]; return int(t[:4]), int(t[5:7])
+    except Exception: return (0, 0)
 def series(fn, a, b):
     cells = {}
     for t, la, lo, v in list(csv.reader(open(fn)))[2:]:
@@ -88,13 +98,18 @@ if mode == "gauge":
     json.dump(res, open(out, "w"), indent=1); print(json.dumps(res["gauge"])); sys.exit()
 if mode == "fetch":
     os.makedirs(cdir, exist_ok=True)
-    for a, b in sorted({(r[3], r[4]) for r in bites(asid, 1981)}):
-        get(E + f"chirps20GlobalMonthlyP05.csv?precip%5B(1981-01-01):1:(last)%5D%5B({a-0.06}):1:({a+0.06})%5D%5B({b-0.06}):1:({b+0.06})%5D", os.path.join(cdir, f"{a}_{b}.csv"))
+    need = {}
+    for r in bites(asid, 1981): need[(r[3], r[4])] = max(need.get((r[3], r[4]), (0, 0)), (r[1], r[2]))
+    for a, b in sorted(need):
+        fn = os.path.join(cdir, f"{a}_{b}.csv")
+        if os.path.exists(fn) and last_month(fn) < need[(a, b)] and (need[(a, b)][0], need[(a, b)][1]) < tuple(time.gmtime()[:2]): os.rename(fn, fn + ".old")   # saved copy ends before a bite here: refresh it
+        get(E + f"chirps20GlobalMonthlyP05.csv?precip%5B(1981-01-01):1:(last)%5D%5B({a-0.06}):1:({a+0.06})%5D%5B({b-0.06}):1:({b+0.06})%5D", fn)
+        if os.path.exists(fn + ".old"): (os.remove if os.path.exists(fn) else (lambda p: os.rename(p, fn)))(fn + ".old")   # keep the old copy if the refresh failed
     if kdir:
         os.makedirs(kdir, exist_ok=True)
         for a, b in sorted({(r[3], r[4]) for r in bites(asid, 2003) if r[1] <= 2022}):
             get(E + f"erdMH1kd490mday.csv?k490%5B(2003-01-16):1:(2022-05-16)%5D%5B({a+0.15}):1:({a-0.15})%5D%5B({b-0.15}):1:({b+0.15})%5D", os.path.join(kdir, f"{a}_{b}.csv"))
-    sys.exit()
+    sys.exit(f"rain19.py: {len(MISSING)} files missing; not testing on partial data" if MISSING else 0)
 out = sys.argv[5] if len(sys.argv) > 5 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "rain.json")
 res = {"y0": 1982}; ps = {"bull": [], "white": [], "tiger": []}; cats = {}
 for sp, y, m, a, b, cat in bites(asid, 1982):
