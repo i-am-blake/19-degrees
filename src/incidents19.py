@@ -15,7 +15,9 @@ def km(a, b, c, d):
 
 def build(D, write, page, esc):
     X = json.load(open(os.path.join(HERE, "extra_incidents.json"), encoding="utf-8")); today = datetime.date.today(); items = []
+    L = D.get("asid_last") or {}; last = (int(L["year"]), int(L["month"])) if isinstance(L, dict) and L else tuple(int(v) for v in str(L)[:7].split("-")) if L else (0, 0)
     for x in X:
+        if (x["year"], x["month"]) <= last: continue   # the database has caught up with this one
         if x.get("fatal") and x.get("reported") and (today - datetime.date.fromisoformat(x["reported"])).days < 2: continue   # 48-hour hold
         where = cap(x["place"]); when = f"{MON[x['month'] - 1]} {x['year']}"
         slug = f"{x['year']}-{x['month']:02d}-" + re.sub(r"[^a-z0-9]+", "-", x["place"].lower()).strip("-")
