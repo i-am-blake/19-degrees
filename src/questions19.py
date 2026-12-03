@@ -8,7 +8,7 @@ REVIEWED = "2026-11-17"  # change when the answers' wording is reviewed again
 
 def build(T, D, CLAIMS, out, write, page, relink, esc, text, BUILT, long_date, ym):
     def field(cid, name):
-        m = re.search(rf"<dt>{name}</dt><dd>(.*?)</dd>", CLAIMS[cid]["body"], re.S)
+        m = re.search(rf"<dt(?: class=\"\w+\")?>{name}</dt><dd(?: class=\"\w+\")?>(.*?)</dd>", CLAIMS[cid]["body"], re.S)
         if not m: sys.exit(f"questions19.py: {cid} has no '{name}'")
         return relink(m.group(1))
     def srow(name):

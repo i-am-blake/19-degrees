@@ -48,7 +48,7 @@ def build(D, write, page, esc):
     for y, m, slug, where, when, fatal, title, body, lead in items:
         written.append(write(f"incidents/{slug}", page(f"incidents/{slug}", title, "Incidents", body, desc=lead, crumbs=[("Incidents", "/incidents/")])))
     lst = "".join(f'<li><a href="/incidents/{s}">{esc(w)}</a>, {wh}{" (fatal)" if f else ""}</li>' for _, _, s, w, wh, f, *_ in items) or "<li>None at the moment.</li>"
-    body = ('  <p class="lead">Shark incidents reported in the news that the national database hasn\'t recorded yet, each with context from this site\'s data. No names, and nothing as it happens.</p>\n'
+    body = ('  <p class="lead">Shark incidents reported in the news that the national database hasn\'t recorded yet, each with context from this site\'s data. No names. A fatal incident is listed 48 hours after it is reported.</p>\n'
             f"  <ul>{lst}</ul>\n"
             '  <p>Everything in the database is counted on the <a href="/story">Story</a> and <a href="/research">Research</a> pages. For today\'s alerts, see <a href="/questions/was-there-a-shark-attack-today">the official sources</a>.</p>\n')
     written.append(write("incidents/index", page("incidents/", "Recent shark incidents in Australia, in context", "Incidents", body,
