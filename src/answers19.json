@@ -11,17 +11,17 @@
    ],
    "status": "Counted",
    "cls": "fact",
-   "a": "8 unprovoked bites from January to June 2026, 7 of them in NSW and 1 in South Australia; one was fatal. The record runs to June, so bites since then aren't counted yet.",
+   "a": "26 unprovoked bites from January to November 2026: 17 in NSW, 4 in WA, 2 each in Queensland and South Australia and 1 in Tasmania; two were fatal. The record runs to November, so bites since then aren't counted yet.",
    "detail": [
     "2025: 22 unprovoked bites (10 NSW, 6 WA, 3 SA, 2 Queensland, 1 Victoria), 5 of them fatal.",
     "2016–2025: about 20 a year on average.",
-    "The database is updated a few times a year; later 2026 bites will be added when it is."
+    "The database is updated a few times a year; later bites will be added when it is."
    ],
    "claims": [],
    "src": "Australian Shark-Incident Database (Zenodo, latest version)",
    "slug": "how-many-shark-attacks-in-australia",
    "region": "Australia",
-   "asid_month": "2026-06",
+   "asid_month": "2026-11",
    "fresh": {
     "auto": "asid"
    }
@@ -89,8 +89,8 @@
    "cls": "lean",
    "a": "Recorded bites in WA have risen every decade, and almost half are white sharks. Why is only partly known.",
    "detail": [
-    "Unprovoked bites in WA: 7 in the 1990s, 23 in the 2000s, 41 in the 2010s and 44 from 2020 to 2025. WA's share of Australia's bites rose from 19% in the 2000s to 33% since 2020.",
-    "Of 108 WA bites since 2000, 50 were by white sharks, 17 by wobbegongs and 8 by bull sharks; 19 were fatal.",
+    "Unprovoked bites in WA: 7 in the 1990s, 23 in the 2000s, 41 in the 2010s and 48 from 2020 to November 2026. WA's share of Australia's bites rose from 19% in the 2000s to 32% since 2020.",
+    "Of 112 WA bites since 2000, 52 were by white sharks, 17 by wobbegongs and 8 by bull sharks; 20 were fatal.",
     "What's missing: how many more people are in the water, and WA's tagged-shark detections, which we've asked the state for."
    ],
    "claims": [
@@ -98,11 +98,11 @@
     "c7",
     "c26"
    ],
-   "src": "Australian Shark-Incident Database (records to June 2026)",
+   "src": "Australian Shark-Incident Database (records to November 2026)",
    "slug": "why-are-there-so-many-sharks-in-wa",
    "region": "Australia",
    "need": "wa",
-   "asid_month": "2026-06",
+   "asid_month": "2026-11",
    "fresh": {
     "auto": "asid"
    }
@@ -172,16 +172,16 @@
    "cls": "open",
    "a": "There isn't a clear one. WA's bites come all year; around Perth, white shark bites cluster in spring.",
    "detail": [
-    "Perth area since 2000: 35 unprovoked bites, 15 of them by white sharks, and 7 of those 15 in October or November.",
+    "Perth area since 2000: 36 unprovoked bites, 16 of them by white sharks, and 7 of those 16 in October or November.",
     "Across WA, white shark bites peak in March and October (7 each since 2000), but the numbers are small.",
     "The 19°C bull shark season doesn't fit WA well: its main species is the white shark."
    ],
    "claims": [],
-   "src": "Australian Shark-Incident Database (records to June 2026)",
+   "src": "Australian Shark-Incident Database (records to November 2026)",
    "slug": "when-is-shark-season-in-wa",
    "region": "Australia",
    "need": "wa",
-   "asid_month": "2026-06",
+   "asid_month": "2026-11",
    "fresh": {
     "auto": "asid"
    }

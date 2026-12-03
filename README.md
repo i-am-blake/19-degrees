@@ -20,7 +20,7 @@ The problem isn't a lack of shark research. It's that the research is scattered.
 
 Australia has one of the longest shark-bite records on Earth, so we started there. Every bull, tiger and white shark bite since 1900 is matched to that month's sea temperature. One number stood out:
 
-> **170 bull shark bites. Not one in water below 19°C.**
+> **169 bull shark bites. Not one in water below 19°C.**
 
 Tagged sharks agree: of 20,105 days that 132 tagged bull sharks were detected off NSW, 99.5% fell in months when the sea was 19°C or warmer.
 
