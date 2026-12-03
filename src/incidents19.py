@@ -41,12 +41,12 @@ def build(D, write, page, esc):
                 f'  <h2>Context</h2>\n  {sea}\n  <p>Shark bites are rare. <a href="/questions/are-shark-attacks-common-in-australia">Are shark attacks common in Australia?</a> · '
                 f'<a href="/questions/how-many-shark-attacks-in-australia">How many this year?</a> · <a href="/questions/">All questions</a></p>\n'
                 f'  <h2>Official information</h2>\n  {alerts}\n'
-                '  <p class="note">This site doesn\'t name the people involved or report incidents as they happen. General information only, not safety advice. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
+                '  <p class="note">This site doesn\'t name the people involved. General information only, not safety advice. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
         title = f"Shark incident at {where}, {when}: what's known"
         items.append((x["year"], x["month"], slug, where, when, bool(x.get("fatal")), title, body, lead))
     items.sort(reverse=True); written = []
     for y, m, slug, where, when, fatal, title, body, lead in items:
-        written.append(write(f"incidents/{slug}", page(f"incidents/{slug}", title, "Incidents", body, desc=lead, crumbs=[("Incidents", "/incidents/")])))
+        written.append(write(f"incidents/{slug}", page(f"incidents/{slug}", title, "Reported in the news", body, desc=lead, crumbs=[("Incidents", "/incidents/")])))
     lst = "".join(f'<li><a href="/incidents/{s}">{esc(w)}</a>, {wh}{" (fatal)" if f else ""}</li>' for _, _, s, w, wh, f, *_ in items) or "<li>None at the moment.</li>"
     body = ('  <p class="lead">Shark incidents reported in the news that the national database hasn\'t recorded yet, each with context from this site\'s data. No names. A fatal incident is listed 48 hours after it is reported.</p>\n'
             f"  <ul>{lst}</ul>\n"
