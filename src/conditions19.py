@@ -8,6 +8,7 @@ For each incident that has a "date" (YYYY-MM-DD) and is not saved yet:
 A value that can't be fetched is left out, never guessed. Saved entries also keep the incident's month, state, species and
 outcome (no names, no links) so the claims tally on /incidents/ survives after the database catches up and the page goes."""
 import csv, datetime as dt, json, math, os, re, sys, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rainwatch19
 xf, out = sys.argv[1], sys.argv[2]; mouths = sys.argv[3] if len(sys.argv) > 3 else ""
 HERE = os.path.dirname(os.path.abspath(__file__))
