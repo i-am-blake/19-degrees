@@ -125,6 +125,8 @@ python3 -I carousel19.py 19-degrees.html pub/share || warn "LinkedIn carousel sk
 rm -f pub/share/slide-*.png
 # files from earlier weeks stay published if this week's step skipped them
 for f in "$R"/share/*; do [ -e "pub/share/$(basename "$f")" ] || cp "$f" pub/share/; done
+# Conditions on the day of each news-reported incident: saved once in src/incident_conditions.json, then read by incidents19.py
+python3 -I conditions19.py extra_incidents.json incident_conditions.json ocean/river_mouths_east.csv && cp incident_conditions.json "$R/src/" || warn "incident conditions step failed, pages show what is already saved"
 python3 -I make_site.py 19-degrees.html pub site
 # every page, link and generated number in the finished site must agree with the home page (stops here if not)
 python3 -I check_site19.py site

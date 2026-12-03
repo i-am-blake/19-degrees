@@ -114,11 +114,15 @@ REG_ORDER = ["Far North Queensland", "Central QLD & Whitsundays", "Sunshine Coas
              "Mid North Coast & Hunter", "Sydney & Central Coast", "NSW South Coast", "Victoria", "Tasmania", "SA Gulfs & Yorke Peninsula",
              "SA Eyre Peninsula & Bight", "WA South Coast", "WA South West", "Perth & Rottnest", "WA Mid West & North", "Northern Territory"]
 rs = collections.defaultdict(collections.Counter)
+rm = collections.defaultdict(lambda: [0] * 12)
 for x in csv.DictReader(open(ASID, encoding="utf-8")):
     try: y = int(float(x["Incident.year"])); lat, lon = float(x["Latitude"]), float(x["Longitude"])
     except ValueError: continue
     if y < 1900: continue
     rs[region_of(x["State"], lat, lon)][SP.get((x["Shark.common.name"] or "").strip().lower(), "other")] += 1
+    try: rm[region_of(x["State"], lat, lon)][int(float(x["Incident.month"])) - 1] += 1
+    except (ValueError, IndexError): pass
+d["region_months"] = {r: rm[r] for r in REG_ORDER if sum(rm[r])}   # bites since 1900 by calendar month, for the incident pages
 d["region_species"] = [[r, {k: rs[r].get(k, 0) for k in ("bull", "tiger", "white", "other")}] for r in REG_ORDER if sum(rs[r].values())]
 # bull shark bites by decade: southern NSW (Mid North Coast to the Victorian border) and Western Australia,
 # with how many were in a harbour, river, lake, creek, estuary or bay

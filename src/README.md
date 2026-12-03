@@ -87,7 +87,7 @@ python3 -I imos19.py imos sst imos.json      # writes the tagging numbers; build
 
 - `season19.py` (monthly, `.github/workflows/season-rain.yml`): days a year the sea off ten beaches is 19°C or warmer, then and now, from NOAA OISST daily data. Writes `season.json`.
 - `rainwatch19.py` (daily, same workflow): this week's rain in the river catchment behind each beach, from Bureau of Meteorology gauges listed in `rain_gauges.json` (found once with `rainwatch19.py setup`). Writes `data/rain-watch.json`, which the `/season` page reads. Saves nothing if fewer than five beaches return rain.
-- `seasonrain19.py` builds `/season`. `incidents19.py` builds `/incidents/`: a context page for each news-reported incident in `extra_incidents.json`, with no names; a fatal incident with a `reported` date is held for 48 hours.
+- `seasonrain19.py` builds `/season`. `conditions19.py` saves the sea temperature, catchment rain and river-mouth distance on the day of each news-reported incident (once, in `incident_conditions.json`). `incidents19.py` builds `/incidents/`: a context page for each news-reported incident in `extra_incidents.json`, with no names; a fatal incident with a `reported` date is held for 48 hours.
 - `answers19.py` also writes `llms.txt` and `questions/answers.json`, plain versions of the answers for search engines and AI assistants.
 
 ## Monthly search tracker
