@@ -16,6 +16,8 @@ def km(a, b, c, d):
 
 def build(D, write, page, esc):
     X = json.load(open(os.path.join(HERE, "extra_incidents.json"), encoding="utf-8")); today = datetime.date.today(); items = []
+    cp = os.path.join(HERE, "incident_conditions.json"); COND = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
+    RM = D.get("region_months") or {}
     L = D.get("asid_last") or {}; last = (int(L["year"]), int(L["month"])) if isinstance(L, dict) and L else tuple(int(v) for v in str(L)[:7].split("-")) if L else (0, 0)
     for x in X:
         if (x["year"], x["month"]) <= last: continue   # the database has caught up with this one
@@ -42,11 +44,31 @@ def build(D, write, page, esc):
             lead_sp = "" if x.get("species") else "The species here isn't confirmed. "
             sea += (f'<p>{lead_sp}In the national database, bites since 1900 in the {esc(reg)} region with one of the three main species on record: {known}. '
                     f'Another {rs["other"]} were by other species or not identified.</p>')
+        c = COND.get(slug) or {}; cl = []; bull = x.get("species") == "bull shark"
+        if "sst" in c:
+            cl.append(f'<li><b>Sea:</b> {c["sst"]}°C at this spot that day, {"at or above" if c["sst"] >= 19 else "below"} the 19°C line (modelled sea surface temperature, Open-Meteo).</li>')
+        if "rain_week" in c:
+            r = c["rain_week"]
+            cl.append(f'<li><b>Rain:</b> {r["mm"]} mm in the 7 days before and {r["mm3"]} mm in the last 3, in the {esc(r["river"])} catchment ({"1 gauge" if r["gauges"] == 1 else str(r["gauges"]) + " gauges"}, Bureau of Meteorology).</li>')
+        if "river" in c:
+            cl.append(f'<li><b>River mouth:</b> {c["river"]["km"]} km from the nearest one ({esc(c["river"]["name"])}). Most bites of every species are near river mouths, because that is where people swim.</li>')
+        if reg in RM and sum(RM[reg]) >= 20:
+            cl.append(f'<li><b>Time of year:</b> {RM[reg][x["month"] - 1]} of the {sum(RM[reg])} bites since 1900 in the {esc(reg)} region were in {MON[x["month"] - 1]} ({round(100 * RM[reg][x["month"] - 1] / sum(RM[reg]))}%).</li>')
+        fit = ""
+        if c:
+            if not bull: fit = "<p>The site's weather claims are about bull sharks. " + ("This incident's species isn't confirmed, so it can't be scored against them." if not x.get("species") else "This incident involved another species, so they don't apply.") + "</p>"
+            else:
+                f = []
+                if "sst" in c: f.append(f'{"fits" if c["sst"] >= 19 else "does not fit"} the <a href="/story">19°C line</a>')
+                if "rain_week" in c and "river" in c: f.append(f'{"fits" if c["river"]["km"] <= 5 and c["rain_week"]["mm3"] > 50 else "does not fit"} claim <a href="/claims/c6">C6</a> (within 5 km of a river mouth and 3 days of more than 50 mm of rain)')
+                fit = f"<p>As a bull shark bite, this one {' and '.join(f)}.</p>" if f else ""
+        cond = (f'  <h2>Conditions at the time</h2>\n  <ul>{"".join(cl)}</ul>\n  {fit}\n' if cl else "")
         al = ALERTS.get(x["state"])
         alerts = (f'<p>For current sightings and beach closures, see <a href="{al[1]}" rel="noopener">{al[0]}</a> or ask the lifeguards on the beach.</p>' if al
                   else "<p>For current sightings and beach closures, check your state's fisheries agency or ask the lifeguards on the beach.</p>")
         body = (f'  <p class="answer">{esc(lead)}</p>\n  <p class="meta">News-reported · not yet in the national database</p>\n'
                 f'  <h2>What was reported</h2>\n  <ul>{"".join(facts)}</ul>\n  {src}\n'
+                + cond +
                 f'  <h2>Context</h2>\n  {sea}\n  <p>Shark bites are rare. <a href="/questions/are-shark-attacks-common-in-australia">Are shark attacks common in Australia?</a> · '
                 f'<a href="/questions/how-many-shark-attacks-in-australia">How many this year?</a> · <a href="/questions/">All questions</a></p>\n'
                 f'  <h2>Official information</h2>\n  {alerts}\n'
@@ -57,8 +79,19 @@ def build(D, write, page, esc):
     for y, m, slug, where, when, fatal, title, body, lead in items:
         written.append(write(f"incidents/{slug}", page(f"incidents/{slug}", title, "Reported in the news", body, desc=lead, crumbs=[("Incidents", "/incidents/")])))
     lst = "".join(f'<li><a href="/incidents/{s}">{esc(w)}</a>, {wh}{" (fatal)" if f else ""}</li>' for _, _, s, w, wh, f, *_ in items) or "<li>None at the moment.</li>"
+    B = [c for c in COND.values() if c.get("species") == "bull shark"]; t1 = [c for c in B if "sst" in c]; t2 = [c for c in B if "rain_week" in c and "river" in c]
+    other = len(COND) - len(B)
+    tally = ("  <h2>How new incidents compare with the claims</h2>\n"
+             "  <p>Each incident since December 2026 is scored once, on the day's conditions, against the two bull shark claims that can be checked that way. "
+             "These bites happened after the claims were graded, so they test them on new data. Scores stay here after an incident moves into the database.</p>\n"
+             '  <div class="tbl"><table><thead><tr><th>Claim</th><th>Bites that could be scored</th><th>Fit</th></tr></thead><tbody>'
+             f'<tr><td>Bull shark bites happen in water of 19°C or warmer (<a href="/story">the 19°C line</a>)</td><td>{len(t1)}</td><td>{sum(c["sst"] >= 19 for c in t1)}</td></tr>'
+             f'<tr><td>Bull shark bites come within 5 km of a river mouth and 3 days of more than 50 mm of rain (<a href="/claims/c6">C6</a>)</td><td>{len(t2)}</td><td>{sum(c["river"]["km"] <= 5 and c["rain_week"]["mm3"] > 50 for c in t2)}</td></tr>'
+             "</tbody></table></div>\n"
+             f'  <p class="note">{"No incident has been scored yet." if not COND else f"{other} of {len(COND)} recorded incidents involved another species or none was confirmed, so they could not be scored."} Too few to mean much yet; the count is kept so it can.</p>\n')
     body = ('  <p class="lead">Shark incidents reported in the news that the national database hasn\'t recorded yet, each with context from this site\'s data. No names. A fatal incident is listed 48 hours after it is reported.</p>\n'
             f"  <ul>{lst}</ul>\n"
+            + tally +
             '  <p>Everything in the database is counted on the <a href="/story">Story</a> and <a href="/research">Research</a> pages. For today\'s alerts, see <a href="/questions/was-there-a-shark-attack-today">the official sources</a>.</p>\n')
     written.append(write("incidents/index", page("incidents/", "Recent shark incidents in Australia, in context", "Incidents", body,
                          desc="Shark incidents reported in the news but not yet in the Australian Shark-Incident Database, each with context: the sea nearby, official alerts and how rare bites are.")))
