@@ -1,0 +1,191 @@
+{
+ "about": "Answers to the questions people search about sharks, from 19 Degrees (https://19-degrees.org). Free to reuse with credit (CC BY 4.0).",
+ "updated": "2026-12-03",
+ "answers": [
+  {
+   "question": "How many shark attacks in Australia in 2026?",
+   "answer": "26 unprovoked bites from January to November 2026: 17 in NSW, 4 in WA, 2 each in Queensland and South Australia and 1 in Tasmania; two were fatal. The record runs to November, so bites since then aren't counted yet.",
+   "evidence": "Counted",
+   "scope": "Australia",
+   "as_of": "bite records to November 2026",
+   "claims": [],
+   "sources": "Australian Shark-Incident Database (Zenodo, latest version)",
+   "url": "https://19-degrees.org/questions/how-many-shark-attacks-in-australia"
+  },
+  {
+   "question": "How many shark attacks are there a year worldwide?",
+   "answer": "About 60 confirmed unprovoked bites a year. In 2025 there were 65, and 9 were fatal.",
+   "evidence": "Counted",
+   "scope": "Global",
+   "as_of": "2025 figures; the 2026 count comes out early in 2027",
+   "claims": [],
+   "sources": "International Shark Attack File, 2023, 2024 and 2025 summaries, Florida Museum",
+   "url": "https://19-degrees.org/questions/how-many-shark-attacks-a-year"
+  },
+  {
+   "question": "Are shark attacks increasing?",
+   "answer": "Not in recent years. Confirmed unprovoked bites worldwide were 69 in 2023, 47 in 2024 and 65 in 2025, close to the 2020–2024 average of 61 a year.",
+   "evidence": "Counted",
+   "scope": "Global",
+   "as_of": "worldwide figures for 2023 to 2025",
+   "claims": [],
+   "sources": "International Shark Attack File, 2023, 2024 and 2025 summaries",
+   "url": "https://19-degrees.org/questions/are-shark-attacks-increasing"
+  },
+  {
+   "question": "Are shark attacks rare?",
+   "answer": "Yes. Worldwide, about 8 people a year die from unprovoked shark bites, while about 300,000 drown.",
+   "evidence": "Counted",
+   "scope": "Global",
+   "as_of": "shark deaths 2020–2024; drownings 2021",
+   "claims": [],
+   "sources": "International Shark Attack File; World Health Organization (2024)",
+   "url": "https://19-degrees.org/questions/are-shark-attacks-rare"
+  },
+  {
+   "question": "Are shark attacks common in Australia?",
+   "answer": "No. On Australia's coast, about 50 people drown for every shark death.",
+   "evidence": "Counted",
+   "scope": "Australia",
+   "as_of": "drownings July 2015 to June 2025",
+   "claims": [],
+   "sources": "Surf Life Saving Australia; Australian Shark-Incident Database",
+   "url": "https://19-degrees.org/questions/are-shark-attacks-common-in-australia"
+  },
+  {
+   "question": "Are sharks endangered?",
+   "answer": "Many are. Bull sharks and great white sharks are listed as Vulnerable, and tiger sharks as Near Threatened.",
+   "evidence": "Counted",
+   "scope": "Global",
+   "as_of": "IUCN listings checked November 2026",
+   "claims": [],
+   "sources": "IUCN Red List; IUCN Mediterranean Red List (2016); Pacoureau et al. 2021; Dulvy et al. 2021",
+   "url": "https://19-degrees.org/questions/are-sharks-endangered"
+  },
+  {
+   "question": "Was there a shark attack today?",
+   "answer": "This site doesn't report incidents as they happen. For today's sightings, bites and beach closures, check the official source where you are, or ask the lifeguards on the beach.",
+   "evidence": "Official sources",
+   "scope": "Global",
+   "as_of": "links checked November 2026",
+   "claims": [],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/was-there-a-shark-attack-today"
+  },
+  {
+   "question": "Why are there so many sharks in Sydney?",
+   "answer": "The sea off Sydney now stays warm enough for bull sharks for longer each year, and heavy rain draws them toward the coast.",
+   "evidence": "Some evidence",
+   "scope": "Australia",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c16",
+    "https://19-degrees.org/claims/c6"
+   ],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/why-are-there-so-many-sharks-in-sydney"
+  },
+  {
+   "question": "Why are there so many sharks in WA?",
+   "answer": "Recorded bites in WA have risen every decade, and almost half are white sharks. Why is only partly known.",
+   "evidence": "Some evidence",
+   "scope": "Australia",
+   "as_of": "bite records to November 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c19",
+    "https://19-degrees.org/claims/c7",
+    "https://19-degrees.org/claims/c26"
+   ],
+   "sources": "Australian Shark-Incident Database (records to November 2026)",
+   "url": "https://19-degrees.org/questions/why-are-there-so-many-sharks-in-wa"
+  },
+  {
+   "question": "Where do bull sharks live?",
+   "answer": "In warm coastal water and far up rivers, on tropical and subtropical coasts worldwide. Off Mozambique and South Africa, and along the US Gulf and Atlantic coasts, they're found almost only in months when the sea is 19°C or warmer.",
+   "evidence": "Some evidence",
+   "scope": "Global",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c25",
+    "https://19-degrees.org/claims/c22"
+   ],
+   "sources": "GBIF; Wikipedia",
+   "url": "https://19-degrees.org/questions/where-do-bull-sharks-live"
+  },
+  {
+   "question": "When is shark season in Sydney?",
+   "answer": "For bull sharks, the water off Sydney is warm enough from about late September to early July. That's about seven weeks longer than in the 1980s.",
+   "evidence": "Some evidence",
+   "scope": "Australia",
+   "as_of": "sea temperatures 2016–2025",
+   "claims": [
+    "https://19-degrees.org/claims/c16",
+    "https://19-degrees.org/claims/c4"
+   ],
+   "sources": "NOAA OISST v2.1",
+   "url": "https://19-degrees.org/questions/when-is-shark-season-in-sydney"
+  },
+  {
+   "question": "When is shark season in WA?",
+   "answer": "There isn't a clear one. WA's bites come all year; around Perth, white shark bites cluster in spring.",
+   "evidence": "Early evidence",
+   "scope": "Australia",
+   "as_of": "bite records to November 2026",
+   "claims": [],
+   "sources": "Australian Shark-Incident Database (records to November 2026)",
+   "url": "https://19-degrees.org/questions/when-is-shark-season-in-wa"
+  },
+  {
+   "question": "Are shark attacks increasing in Australia?",
+   "answer": "In southern NSW, yes, and faster than the number of people living on the coast. Across Australia as a whole there's no steady climb.",
+   "evidence": "Some evidence",
+   "scope": "Australia",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c18",
+    "https://19-degrees.org/claims/c1"
+   ],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/are-shark-bites-increasing"
+  },
+  {
+   "question": "Is it safe to swim after heavy rain?",
+   "answer": "Better to wait. Official advice is to stay out of murky water after heavy rain, and most of the data points the same way.",
+   "evidence": "Some evidence",
+   "scope": "Global",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c6"
+   ],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/is-it-safe-to-swim-after-heavy-rain"
+  },
+  {
+   "question": "Do shark nets work?",
+   "answer": "Not clear yet. The evidence is thin either way, but most of what the gear catches isn't one of the three sharks it targets.",
+   "evidence": "Early evidence",
+   "scope": "Global",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c20",
+    "https://19-degrees.org/claims/c46",
+    "https://19-degrees.org/claims/c21"
+   ],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/do-shark-nets-work"
+  },
+  {
+   "question": "What time of day do sharks attack?",
+   "answer": "We can say when bites happen, not when the water is riskiest. That needs a count of people in the water by hour, which no one publishes.",
+   "evidence": "Not answered yet",
+   "scope": "Global",
+   "as_of": "evidence as of 3 December 2026",
+   "claims": [
+    "https://19-degrees.org/claims/c21",
+    "https://19-degrees.org/claims/c24"
+   ],
+   "sources": "",
+   "url": "https://19-degrees.org/questions/what-time-of-day-do-sharks-attack"
+  }
+ ]
+}
