@@ -15,7 +15,7 @@ jobs:
       - name: Check every outside link
         run: |
           python3 - <<'PY'
-          import re, html, glob, urllib.request, concurrent.futures as cf
+          import re, socket, html, glob, urllib.request, concurrent.futures as cf
           urls = set()
           for f in glob.glob("*.html"):
               urls |= {html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', open(f, encoding="utf-8").read())}
@@ -30,12 +30,12 @@ jobs:
                       code = e.code
                       if method == "GET": return u, code
                   except Exception as e:
-                      if method == "GET": return u, type(e).__name__
+                      if method == "GET": return u, ("NoSuchHost" if isinstance(getattr(e, "reason", None), socket.gaierror) else type(e).__name__)
               return u, "?"
           with cf.ThreadPoolExecutor(12) as ex: res = list(ex.map(check, urls))
-          # Gone = the site says the page doesn't exist (404/410) or the address no longer resolves. These fail the run so GitHub emails the owner.
+          # Gone = the site says the page doesn't exist (404/410) or the address no longer resolves. A dropped connection counts as blocked, not gone. These fail the run so GitHub emails the owner.
           # Blocked = the site refuses automated checks (403, 429, timeouts). Those pages usually work in a browser, so they're listed, not failed.
-          gone = [(u, s) for u, s in res if s in (404, 410) or s == "URLError"]
+          gone = [(u, s) for u, s in res if s in (404, 410) or s == "NoSuchHost"]
           blocked = [(u, s) for u, s in res if (u, s) not in gone and not (isinstance(s, int) and s < 400)]
           print(f"{len(urls)} links checked: {len(gone)} gone, {len(blocked)} blocked by the site")
           for u, s in gone: print(f"::error title=Dead link::{s} {u}")
