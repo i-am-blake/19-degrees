@@ -122,10 +122,19 @@ acoustic_installation_summary_map.Bendalong Array.Bendalong Array.B7,ARRAY,VR2W-
 acoustic_installation_summary_map.Bendalong Array.Bendalong Array.B8,ARRAY,VR2W-111072,2020-03-19T00:24:00,2021-12-14T23:00:00,LOST,Inactive,POINT (150.54 -35.25),false
 acoustic_installation_summary_map.Bendalong Array.Bendalong Array.B9,ARRAY,VR2W-110476,2020-03-18T23:59:00,2021-12-14T23:02:00,RECOVERED,Inactive,POINT (150.52 -35.25),false
 acoustic_installation_summary_map.Billfish Project.DES Billfish.Pope Schoal,ARRAY,VR2AR-546936,2025-07-27T03:05:00,,,Active,POINT (149.61 -20.49),false
-acoustic_installation_summary_map.Billfish Project.DES Billfish.Shipping Channel Rock,ARRAY,VR2AR-546935,2025-06-01T20:52:00,,,Active,POINT (149.75 -20.77),false
+acoustic_installation_summary_map.Billfish Project.DES Billfish.Shipping Channel Rock,ARRAY,VR2AR-546935,2025-06-01T20:52:00,,,Inactive,POINT (149.75 -20.77),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Barron_mouth,ARRAY,Nextrak-AR-870470,2026-10-07T22:37:00,,,Active,POINT (145.75 -16.86),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Barron_tower,ARRAY,Nextrak-AR-870476,2026-10-07T22:59:00,,,Active,POINT (145.74 -16.86),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Endeavour_river,ARRAY,Nextrak-AR-870469,2026-10-14T22:00:00,,,Active,POINT (145.25 -15.45),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Herbert River Mona,ARRAY,VR2Tx-486712,2026-12-01T05:00:00,,,Active,POINT (141.27 -18.55),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Herbert River Mouth,ARRAY,VR2W-138733,2026-12-01T04:11:00,,,Active,POINT (146.27 -18.51),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Mulgrave_1,ARRAY,Nextrak-AR-870480,2026-11-21T05:40:00,,,Active,POINT (145.92 -17.21),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Mulgrave_mouth,ARRAY,Nextrak-AR-870464,2026-11-20T08:15:00,,,Active,POINT (145.94 -17.21),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Russel_mouth_north,ARRAY,Nextrak-AR-870465,2026-11-21T02:00:00,,,Active,POINT (145.96 -17.22),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Russel_Mulgrave_junction,ARRAY,Nextrak-AR-870479,2026-11-21T02:09:00,,,Active,POINT (145.95 -17.22),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Russel_river_1,ARRAY,Nextrak-AR-870473,2026-11-20T06:10:00,,,Active,POINT (145.95 -17.26),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Russel_river_2,ARRAY,Nextrak-AR-870471,2026-11-20T08:30:00,,,Active,POINT (145.95 -17.23),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Russel_river_offshore,ARRAY,Nextrak-AR-870474,2026-11-21T01:34:00,,,Active,POINT (145.98 -17.22),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Trinity Inlet_Channel marker_1,ARRAY,NexTrak-R1-800551,2026-10-22T23:30:00,,,Active,POINT (145.78 -16.91),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Trinity Inlet_Channel marker_2,ARRAY,NexTrak-R1-800550,2026-10-22T23:50:00,,,Active,POINT (145.78 -16.91),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.BOF DPI Bullsharks.Trinity Inlet_Redbank-Mackey,ARRAY,Nextrak-AR-870482,2026-10-22T22:50:00,,,Active,POINT (145.78 -16.98),false
@@ -143,27 +152,27 @@ acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhea
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Fantome Reef Flat,ARRAY,VR2Tx-490752,2026-10-26T03:55:00,,,Active,POINT (146.5 -18.68),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Forrest Beach Deep,ARRAY,VR2W-102572,2024-12-14T00:51:00,2025-03-20T23:20:00,RECOVERED,Inactive,POINT (146.32 -18.75),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Forrest Beach Inshore,ARRAY,VR2W-112622,2024-12-13T23:18:00,2025-09-17T16:04:00,LOST,Inactive,POINT (146.29 -18.75),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Gentle Annie Creek,ARRAY,VR2W-101859,2026-05-17T23:51:00,,,Active,POINT (146.35 -18.58),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Haycock Island,ARRAY,VR2AR-556406,2026-07-22T02:55:00,,,Active,POINT (146.21 -18.47),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Gentle Annie Creek,ARRAY,VR2W-101859,2026-05-17T23:51:00,2026-11-23T22:36:00,RECOVERED,Inactive,POINT (146.35 -18.58),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Haycock Island,ARRAY,VR2AR-556406,2026-07-22T02:55:00,2026-11-26T21:45:00,RECOVERED,Inactive,POINT (146.21 -18.47),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hazard Bay Deep,ARRAY,VR2AR-556748,2026-10-26T04:30:00,,,Active,POINT (146.48 -18.63),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hazard Bay Marker,ARRAY,VR2W-102563,2026-10-26T04:15:00,,,Active,POINT (146.49 -18.63),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hazard Bay South Reef,ARRAY,VR2W-120753,2024-08-29T01:30:00,2025-04-29T23:52:00,RECOVERED,Inactive,POINT (146.49 -18.63),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hecate Point,ARRAY,VR2AR-556749,2026-08-18T00:16:00,,,Active,POINT (146.06 -18.24),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hinchinbrook Channel Entrance - Bluff,ARRAY,VR2AR-556405,2026-07-22T02:08:00,,,Active,POINT (146.3 -18.49),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Lucinda Flat North,ARRAY,VR2W-124036,2026-05-18T03:01:00,,,Active,POINT (146.36 -18.53),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Lucinda Flat Offshore,ARRAY,VR2W-112623,2026-05-18T02:23:00,,,Active,POINT (146.38 -18.55),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hecate Point,ARRAY,VR2AR-556749,2026-08-18T00:16:00,2026-11-19T22:40:00,RECOVERED,Inactive,POINT (146.06 -18.24),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Hinchinbrook Channel Entrance - Bluff,ARRAY,VR2AR-556405,2026-07-22T02:08:00,2026-11-25T21:08:00,RECOVERED,Inactive,POINT (146.3 -18.49),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Lucinda Flat North,ARRAY,VR2W-124036,2026-05-18T03:01:00,2026-11-24T04:11:00,RECOVERED,Inactive,POINT (146.36 -18.53),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Lucinda Flat Offshore,ARRAY,VR2W-112623,2026-05-18T02:23:00,2026-11-24T01:44:00,RECOVERED,Inactive,POINT (146.38 -18.55),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Lucinda Flat South,ARRAY,VR2W-136060,2026-05-18T00:48:00,,,Active,POINT (146.36 -18.55),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Orpheus - Fantome Pass,ARRAY,VR2Tx-485245,2026-10-26T03:40:00,,,Active,POINT (146.5 -18.65),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Rous Channel,ARRAY,VR2W-138733,2025-08-14T23:20:00,2026-09-30T03:20:00,RECOVERED,Inactive,POINT (153.4 -27.37),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Seymour River Hole,ARRAY,VR2AR-556407,2026-05-19T22:06:00,,,Active,POINT (146.24 -18.49),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Snow's Corner,ARRAY,VR2AR-556939,2026-05-20T21:11:00,,,Active,POINT (146.25 -18.49),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Taylors Beach Flat,ARRAY,VR2W-112624,2026-05-17T23:18:00,,,Active,POINT (146.35 -18.62),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Seymour River Hole,ARRAY,VR2AR-556407,2026-05-19T22:06:00,2026-11-04T23:49:00,RECOVERED,Inactive,POINT (146.24 -18.49),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Snow's Corner,ARRAY,VR2AR-556939,2026-05-20T21:11:00,2026-11-04T23:18:00,RECOVERED,Inactive,POINT (146.25 -18.49),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Taylors Beach Flat,ARRAY,VR2W-112624,2026-05-17T23:18:00,2026-11-23T21:56:00,RECOVERED,Inactive,POINT (146.35 -18.62),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Trunk Reef,ARRAY,VR2Tx-485239,2026-10-26T01:15:00,,,Active,POINT (146.76 -18.36),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Walker Reef,ARRAY,VR2Tx-489092,2024-09-21T03:26:00,2025-08-16T22:30:00,RECOVERED,Inactive,POINT (146.76 -18.29),false
 acoustic_installation_summary_map.Biopixel Oceans Foundation.Essential Hammerhead Habitats.Walker Reef 2,ARRAY,VR2Tx-482876,2026-10-26T00:45:00,,,Active,POINT (146.74 -18.35),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Frankland_channel,ARRAY,VR2W-137694,2025-10-09T15:40:00,,,Active,POINT (146.07 -17.21),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Frankland_reef,ARRAY,VR2W-137057,2025-10-09T14:40:00,,,Active,POINT (146.07 -17.21),false
-acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Scotts Reef,ARRAY,VR2W-136066,2025-10-29T02:25:00,2026-10-20T00:00:00,RECOVERED,Inactive,POINT (146.17 -17.05),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Frankland_channel,ARRAY,VR2Tx-491910,2026-11-21T00:30:00,,,Active,POINT (146.07 -17.21),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Frankland_reef,ARRAY,VR2Tx-484021,2026-11-21T01:00:00,,,Active,POINT (146.07 -17.21),false
+acoustic_installation_summary_map.Biopixel Oceans Foundation.GMY seagrass.Scotts Reef,ARRAY,VR2W-101773,2026-10-20T00:00:00,,,Active,POINT (146.17 -17.05),false
 acoustic_installation_summary_map.Bluefin tuna GAB.Chatham Is.Chatham Is 1,CURTAIN,,,,,Inactive,POINT (116.49 -35.04),false
 acoustic_installation_summary_map.Bluefin tuna GAB.Chatham Is.Chatham Is 10,CURTAIN,,,,,Inactive,POINT (116.45 -35.17),false
 acoustic_installation_summary_map.Bluefin tuna GAB.Chatham Is.Chatham Is 11,CURTAIN,,,,,Inactive,POINT (116.44 -35.19),false
@@ -865,7 +874,7 @@ acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey N
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST05,ARRAY,VR2W-114802,2016-12-20T14:00:00,2017-12-16T16:14:00,RECOVERED,Inactive,POINT (153.19 -25.9),false
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST05 Outer Boundary,ARRAY,VR2AR-546997,2022-08-22T17:43:00,2023-08-15T17:44:00,RECOVERED,Inactive,POINT (153.2 -25.91),false
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST06 Shark Gutter,ARRAY,VR2AR-553767,2025-10-16T01:40:00,2025-10-18T00:50:00,RECOVERED,Inactive,POINT (153.19 -25.91),false
-acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST07 Outer Gutter,ARRAY,VR2Tx-488895,2024-10-30T00:00:00,2025-10-17T00:00:00,RECOVERED,Inactive,POINT (153.19 -25.91),false
+acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST07 Outer Gutter,ARRAY,VR2AR-553760,2025-10-17T00:01:00,2026-09-17T03:00:00,RECOVERED,Inactive,POINT (153.19 -25.91),false
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST08,ARRAY,VR2W-103358,2016-12-20T14:00:00,,,Inactive,POINT (153.19 -25.91),false
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST09 Shallow Gestation,ARRAY,VR2Tx-488892,2025-10-18T00:50:00,2026-06-20T03:22:00,RECOVERED,Inactive,POINT (153.19 -25.91),false
 acoustic_installation_summary_map.Grey Nurse Shark Monitoring.Wolf Rock - Grey Nurse Shark Installation.Wolf Rock-ST10,ARRAY,VR2W-114812,2016-12-19T14:00:00,2018-05-19T16:16:00,RECOVERED,Inactive,POINT (153.19 -25.91),false
@@ -982,26 +991,29 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Coral Sea Receivers.CS-O5,ARRAY,VR2W-133522,2022-03-02T15:54:00,2023-02-22T02:30:00,RECOVERED,Inactive,POINT (146.57 -13.89),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Coral Sea Receivers.CS-O6,ARRAY,VR2W-137693,2025-10-18T22:00:00,,,Active,POINT (146.55 -13.89),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Coral Sea Receivers.CS-O7,ARRAY,VR2W-102561,2025-10-19T06:30:00,,,Active,POINT (146.56 -13.9),false
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.Breaksea Spit,ARRAY,VR2AR-546446,2024-01-19T01:30:00,2024-11-27T03:00:00,RECOVERED,Inactive,POINT (153.28 -24.48),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD1,ARRAY,VR2Tx-491821,2024-12-12T20:00:00,,,Inactive,POINT (153.52 -27.98),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD10,ARRAY,VR2W-104401,2024-12-21T00:00:00,,,Inactive,POINT (153.36 -25.88),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 12,ARRAY,VR2W-103682,2023-08-01T01:00:00,2024-10-04T00:00:00,RECOVERED,Inactive,POINT (153.63 -27.93),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD12B,ARRAY,VR2W-136065,2024-07-08T21:00:00,,,Inactive,POINT (153.62 -27.92),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.Breaksea Spit,ARRAY,VR2AR-555160,2025-12-06T22:00:00,,,Active,POINT (153.28 -24.48),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD1,ARRAY,VR2W-101678,2026-02-18T20:00:00,,,Active,POINT (153.52 -27.98),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD10,ARRAY,VR2Tx-482874,2026-02-20T01:00:00,,,Active,POINT (153.36 -25.88),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 12,ARRAY,VR2W-125337,2026-01-30T20:00:00,,,Active,POINT (153.63 -27.93),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD12B,ARRAY,VR2W-136065,2024-07-08T21:00:00,2025-12-30T02:00:00,RECOVERED,Inactive,POINT (153.62 -27.92),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD12C,ARRAY,VR2W-107805,2023-06-22T01:35:00,2024-10-08T00:00:00,RECOVERED,Inactive,POINT (153.63 -27.91),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD19,ARRAY,VR2Tx-482874,2024-12-16T21:45:00,,,Inactive,POINT (153.45 -26.57),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 1 (Fraser Island),ARRAY,VR2W-102586,2023-07-05T21:00:00,2024-11-27T05:30:00,RECOVERED,Inactive,POINT (153.1 -24.81),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD2,ARRAY,VR2W-114533,2024-12-12T22:00:00,,,Inactive,POINT (153.75 -27.92),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 2 (Fraser Island),ARRAY,VR2W-102025,2024-06-04T22:00:00,2025-03-28T03:00:00,RECOVERED,Inactive,POINT (153.4 -24.63),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD3,ARRAY,VR2Tx-491811,2024-12-13T00:30:00,,,Inactive,POINT (153.62 -27.8),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 3 (Fraser Island),ARRAY,VR2W-125669,2024-03-27T01:00:00,2024-04-05T01:00:00,RECOVERED,Inactive,POINT (153.54 -24.96),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD4,ARRAY,VR2Tx-491816,2024-12-17T01:00:00,2025-11-09T01:30:00,RECOVERED,Inactive,POINT (153.62 -27.28),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD5,ARRAY,VR2W-136077,2024-07-22T20:00:00,2025-07-17T21:00:00,RECOVERED,Inactive,POINT (153.56 -27.09),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD6,ARRAY,VR2W-102586,2024-12-17T02:00:00,,,Inactive,POINT (153.52 -26.92),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7,ARRAY,VR2W-113950,2024-12-16T20:00:00,,,Inactive,POINT (153.32 -26.59),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7B,ARRAY,VR2W-103927,2024-12-16T20:30:00,,,Inactive,POINT (153.31 -26.57),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7C,ARRAY,VR2W-114685,2024-06-26T20:00:00,,,Inactive,POINT (153.34 -26.58),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD8,ARRAY,VR2Tx-491824,2025-04-24T02:00:00,,,Inactive,POINT (153.57 -26.53),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD9,ARRAY,VR2W-106897,2024-12-20T22:30:00,,,Inactive,POINT (153.32 -26.25),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD18,ARRAY,VR2W-103331,2026-02-10T20:00:00,,,Active,POINT (153.45 -26.74),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD19,ARRAY,VR2W-114819,2026-02-11T01:00:00,,,Active,POINT (153.45 -26.57),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 1 (Fraser Island),ARRAY,VR2W-114704,2026-01-15T20:00:00,,,Active,POINT (153.1 -24.81),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD2,ARRAY,VR2W-107760,2026-02-18T20:00:00,,,Active,POINT (153.75 -27.92),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD20,ARRAY,VR2W-114577,2026-02-19T23:30:00,,,Active,POINT (153.23 -26.37),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD21,ARRAY,VR2W-103927,2026-02-20T02:15:00,,,Active,POINT (153.37 -25.68),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 2 (Fraser Island),ARRAY,VR2W-105938,2026-01-15T22:00:00,,,Active,POINT (153.4 -24.63),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD3,ARRAY,VR2W-113970,2026-01-30T20:00:00,,,Active,POINT (153.62 -27.8),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD 3 (Fraser Island),ARRAY,VR2W-136067,2026-01-15T23:00:00,,,Active,POINT (153.54 -24.96),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD4,ARRAY,VR2W-106887,2025-12-10T20:00:00,,,Active,POINT (153.62 -27.28),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD5,ARRAY,VR2W-109027,2025-12-10T20:00:00,,,Active,POINT (153.56 -27.09),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD6,ARRAY,VR2W-103616,2025-12-10T20:00:00,,,Active,POINT (153.52 -26.92),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7,ARRAY,VR2W-134261,2026-02-09T23:30:00,,,Active,POINT (153.32 -26.59),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7B,ARRAY,VR2W-103682,2026-02-10T00:30:00,,,Active,POINT (153.31 -26.57),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD7C,ARRAY,VR2Tx-491816,2026-02-09T20:00:00,,,Active,POINT (153.34 -26.58),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD8,ARRAY,VR2W-129974,2026-02-10T20:00:00,,,Active,POINT (153.57 -26.53),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD9,ARRAY,VR2Tx-491811,2026-02-20T00:00:00,,,Active,POINT (153.32 -26.25),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD B1d,ARRAY,VR2W-114533,2023-07-06T01:30:00,2024-03-18T03:00:00,RECOVERED,Inactive,POINT (152.54 -24.65),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD G1 Weipa,ARRAY,VR2W-107805,2025-01-15T01:30:00,2025-11-26T00:30:00,RECOVERED,Inactive,POINT (141.28 -12.98),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS / AIMS / QDAF FADs.FAD G2 Weipa,ARRAY,VR2W-134264,2025-01-15T00:45:00,2025-11-25T23:30:00,RECOVERED,Inactive,POINT (141.37 -12.91),true
@@ -1032,7 +1044,7 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Dunk Island MMP,ARRAY,VR2Tx-484025,2026-02-27T05:31:00,,,Active,POINT (146.14 -17.92),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Ellis Beach SCP,ARRAY,VR2Tx-490765,2026-06-05T21:10:00,,,Active,POINT (145.65 -16.72),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Emu Park - Fitzroy River,ARRAY,VR2AR-555152,2026-03-20T00:45:00,,,Active,POINT (150.83 -23.51),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Emu Park SCP,ARRAY,VR2W-114659,2026-04-11T23:00:00,2026-08-02T22:00:00,LOST,Inactive,POINT (150.83 -23.25),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Emu Park SCP,ARRAY,VR2W-114288,2026-08-10T22:00:00,,,Active,POINT (150.83 -23.25),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Emu Park - Station Point,ARRAY,VR2AR-549562,2025-04-02T02:15:00,2026-03-20T01:00:00,LOST,Inactive,POINT (151.01 -23.43),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Fisherman's Beach SCP,ARRAY,VR2Tx-490755,2026-09-08T05:37:00,,,Active,POINT (150.82 -23.24),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Fitzroy Island,ARRAY,VR2Tx-481324,2025-08-27T00:01:00,,,Active,POINT (145.99 -16.92),true
@@ -1053,7 +1065,7 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Hope Island (South Cooktown),ARRAY,VR2Tx-491808,2026-03-04T00:00:00,,,Active,POINT (145.45 -15.72),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Horseshoe Bay East Magnetic Island SCP,ARRAY,VR2W-107812,2026-01-15T20:45:00,,,Active,POINT (146.85 -19.1),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Horseshoe Bay West Magnetic Island SCP,ARRAY,VR2Tx-490752,2025-05-15T00:02:00,2026-03-16T21:20:00,RECOVERED,Inactive,POINT (146.84 -19.11),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Jewfish site (Hinchinbrook),ARRAY,VR2AR-549818,2026-07-21T23:29:00,,,Active,POINT (146.08 -18.28),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Jewfish site (Hinchinbrook),ARRAY,VR2AR-549818,2026-07-21T23:29:00,2026-11-19T23:10:00,RECOVERED,Inactive,POINT (146.08 -18.28),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Kirra Beach SCP,ARRAY,VR2Tx-491820,2025-12-05T22:00:00,2026-03-22T23:00:00,RECOVERED,Inactive,POINT (153.53 -28.16),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Lady Elliot Reef MMP,ARRAY,VR2W-106653,2026-05-06T23:00:00,,,Active,POINT (146.33 -18.68),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Lucinda Jetty Coastal Observatory,ARRAY,VR2W-114534,2026-09-01T02:15:00,,,Active,POINT (146.38 -18.51),true
@@ -1074,7 +1086,7 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Nelly Bay Magnetic Island SCP,ARRAY,VR2Tx-485128,2026-01-14T21:02:00,,,Active,POINT (146.84 -19.17),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Noosa SCP,ARRAY,VR2W-102225,2026-06-30T20:00:00,,,Active,POINT (153.1 -26.36),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Normanby (Frankland Group),ARRAY,VR2W-136085,2025-11-19T00:00:00,,,Active,POINT (146.07 -17.2),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.North Barnard Island MMP,ARRAY,VR2W-111012,2025-05-22T02:10:00,,,Active,POINT (146.17 -17.67),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.North Barnard Island MMP,ARRAY,VR2W-111012,2025-05-22T02:10:00,,,Inactive,POINT (146.17 -17.67),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.North Keppel Island MMP,ARRAY,VR2Tx-484598,2026-06-20T00:00:00,,,Active,POINT (150.9 -23.08),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.NW Hutchisons,ARRAY,VR2AR-556514,2026-06-11T01:46:00,,,Active,POINT (153.48 -26.93),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Coastal Array Queensland.Orpheus - Fantome Pass,ARRAY,VR2W-120753,2023-12-25T23:43:00,2024-05-24T22:50:00,RECOVERED,Inactive,POINT (146.5 -18.65),true
@@ -1126,12 +1138,12 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Chinaman Reef LTMP,ARRAY,VR2W-125669,2025-11-09T03:00:00,,,Active,POINT (152.66 -22),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Corbett Reef LTMP,ARRAY,VR2W-101715,2025-12-08T22:30:00,,,Active,POINT (144.23 -13.9),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Davie Reef LTMP,ARRAY,VR2W-114668,2025-12-08T04:55:00,,,Active,POINT (144.45 -13.96),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.East Cay LTMP,ARRAY,VR2W-136064,2025-11-11T22:15:00,,,Active,POINT (152.57 -21.46),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.East Cay LTMP,ARRAY,VR2Tx-491731,2026-11-14T23:38:00,,,Active,POINT (152.57 -21.46),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Farquarson Reef LTMP,ARRAY,VR2W-114287,2026-05-21T22:15:00,,,Active,POINT (146.53 -17.79),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Flynn Reef,ARRAY,VR2Tx-483961,2026-07-15T00:00:00,,,Active,POINT (146.26 -16.73),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Green Island (Cairns),ARRAY,VR2W-137053,2025-06-15T00:00:00,,,Active,POINT (145.96 -16.75),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Green Island (Cairns),ARRAY,VR2W-102220,2026-11-01T00:00:00,,,Active,POINT (145.96 -16.75),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Hastings,ARRAY,VR2W-137052,2025-09-01T00:01:00,,,Active,POINT (145.99 -16.52),true
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Lady Musgrave Reef LTMP,ARRAY,VR2W-109071,2025-10-28T04:30:00,,,Active,POINT (152.41 -23.88),true
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Lady Musgrave Reef LTMP,ARRAY,VR2Tx-491732,2026-11-02T04:50:00,,,Active,POINT (152.41 -23.88),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Lizard Island Reef LTMP,ARRAY,VR2W-122569,2026-09-22T22:00:00,,,Active,POINT (145.46 -14.69),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Mantis Reef LTMP,ARRAY,VR2W-102581,2025-12-16T23:15:00,,,Active,POINT (143.85 -12.33),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.McSweeney Reef LTMP,ARRAY,VR2W-134260,2025-12-14T23:15:00,,,Active,POINT (143.25 -11.01),true
@@ -1149,7 +1161,7 @@ acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queenslan
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.IMOS Reefs / Offshore Array Queensland.Tongue Reef (Twisted Sister),ARRAY,VR2W-127266,2021-10-10T22:00:00,2023-05-07T02:00:00,RECOVERED,Inactive,POINT (145.86 -16.24),true
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Boat Channel - Fishers,ARRAY,VR2AR-549561,2020-10-07T15:00:00,2021-11-09T10:00:00,RECOVERED,Inactive,POINT (146.17 -18.43),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Boat Channel - Outside,ARRAY,VR2AR-546942,2021-11-08T17:18:00,2022-09-16T13:20:00,RECOVERED,Inactive,POINT (146.13 -18.35),false
-acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Deluge - Outside,ARRAY,VR2AR-552764,2026-07-22T03:27:00,,,Active,POINT (146.19 -18.41),false
+acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Deluge - Outside,ARRAY,VR2AR-552764,2026-07-22T03:27:00,2026-11-23T00:37:00,RECOVERED,Inactive,POINT (146.19 -18.41),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Haycock 1 West,ARRAY,VR2AR-546936,2021-11-08T22:00:00,2022-09-16T13:13:00,RECOVERED,Inactive,POINT (146.21 -18.47),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Haycock 2 East,ARRAY,VR2AR-546935,2021-11-08T17:16:00,2022-09-16T13:14:00,RECOVERED,Inactive,POINT (146.21 -18.47),false
 acoustic_installation_summary_map.IMOS / AIMS Acoustic Telemetry Array Queensland.Qld Array - Hinchinbrook.Hecate Point,ARRAY,VR2AR-545563,2020-10-07T14:57:00,2021-10-09T10:00:00,LOST,Inactive,POINT (146.06 -18.25),false
@@ -1493,7 +1505,7 @@ acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMO
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Cotterell,ARRAY,VR2AR-555161,2026-10-03T05:34:00,,,Active,POINT (142.1 -11.35),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Crystal Creek #2,ARRAY,VR2AR-554819,2026-10-03T00:29:00,,,Active,POINT (142.13 -11.1),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Doughboy,ARRAY,VR2AR-555143,2026-10-04T04:26:00,,,Active,POINT (142.09 -11.46),true
-acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Duyfken Point,ARRAY,VR2AR-555162,2025-06-03T04:28:00,,,Active,POINT (141.58 -12.58),true
+acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Duyfken Point,ARRAY,VR2AR-555162,2025-06-03T04:28:00,,,Inactive,POINT (141.58 -12.58),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Escape River,ARRAY,,,,,Inactive,POINT (142.68 -10.95),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.High Island East,ARRAY,VR2AR-555178,2026-10-01T22:41:00,,,Active,POINT (142.41 -10.72),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Injinoo,ARRAY,VR2AR-555183,2026-10-02T02:52:00,,,Active,POINT (142.32 -10.88),true
@@ -1504,7 +1516,7 @@ acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMO
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Jardine mouth,ARRAY,VR2AR-555180,2026-10-02T03:45:00,,,Active,POINT (142.21 -10.91),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.McDonald,ARRAY,VR2AR-555169,2026-10-04T00:21:00,,,Active,POINT (142.05 -11.52),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Peak Point,ARRAY,VR2AR-555175,2026-10-01T23:06:00,,,Active,POINT (142.44 -10.7),true
-acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Pine River,ARRAY,VR2AR-555383,2025-06-03T05:10:00,,,Active,POINT (141.69 -12.52),true
+acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Pine River,ARRAY,VR2AR-555383,2025-06-03T05:10:00,,,Inactive,POINT (141.69 -12.52),true
 acoustic_installation_summary_map.IMOS-ATF Eastern Gulf of Carpentaria Array.IMOS ATF - Eastern GoC.Vrilya,ARRAY,VR2AR-555185,2026-10-05T05:15:00,,,Active,POINT (142.11 -11.22),true
 acoustic_installation_summary_map.IMOS-ATF Heron Island.IMOS-ATF Heron Island.HER 11,ARRAY,VR2W-114682,2019-06-04T05:43:00,2021-02-27T00:22:00,RECOVERED,Inactive,POINT (151.99 -23.42),true
 acoustic_installation_summary_map.IMOS-ATF Heron Island.IMOS-ATF Heron Island.HER 12,ARRAY,VR2W-114687,2019-06-10T01:01:00,2021-02-26T23:59:00,RECOVERED,Inactive,POINT (151.99 -23.44),true
@@ -1743,61 +1755,61 @@ acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth
 acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT21,CURTAIN,VR2W-104497,2012-12-20T04:25:00,2014-02-14T00:00:00,RECOVERED,Inactive,POINT (115.57 -32.01),true
 acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT22,CURTAIN,VR2W-106600,2012-12-20T04:45:00,2014-02-14T00:00:00,RECOVERED,Inactive,POINT (115.56 -32.01),true
 acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT23,CURTAIN,VR2W-104508,2012-12-20T05:05:00,2014-02-14T00:00:00,RECOVERED,Inactive,POINT (115.56 -32),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT24,CURTAIN,VR2W-134702,2022-02-03T06:26:00,2025-04-30T06:28:00,LOST,Inactive,POINT (115.44 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT24,CURTAIN,VR2AR-549623,2026-11-12T02:30:00,,,Active,POINT (115.44 -32.02),true
 acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT25,CURTAIN,VR2W-119418,2022-02-03T05:52:00,2025-05-09T05:19:00,LOST,Inactive,POINT (115.43 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT26,CURTAIN,VR2W-104526,2022-07-07T09:10:00,,,Inactive,POINT (115.42 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT27,CURTAIN,VR2Tx-482484,2024-02-02T08:19:00,2025-11-20T01:58:00,RECOVERED,Inactive,POINT (115.42 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT28,CURTAIN,VR2Tx-485352,2024-02-02T08:15:00,2025-11-20T02:36:00,RECOVERED,Inactive,POINT (115.41 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT26,CURTAIN,VR2AR-546254,2026-10-30T02:19:00,,,Active,POINT (115.42 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT27,CURTAIN,VR2AR-549577,2026-10-30T02:23:00,,,Active,POINT (115.42 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT28,CURTAIN,VR2AR-548540,2026-10-30T02:29:00,,,Active,POINT (115.41 -32.02),true
 acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT29,CURTAIN,VR2Tx-485363,2024-02-02T08:11:00,2025-11-18T08:04:00,RECOVERED,Inactive,POINT (115.4 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT30,CURTAIN,VR2Tx-482502,2024-02-02T08:08:00,2025-11-20T03:06:00,RECOVERED,Inactive,POINT (115.39 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT31,CURTAIN,VR2Tx-482538,2024-02-02T08:02:00,2025-11-20T03:31:00,RECOVERED,Inactive,POINT (115.38 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT32,CURTAIN,VR2Tx-482545,2024-02-02T07:56:00,2025-11-11T00:38:00,RECOVERED,Inactive,POINT (115.38 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT33,CURTAIN,VR2Tx-482540,2024-02-02T07:54:00,,,Inactive,POINT (115.37 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT34,CURTAIN,VR2Tx-482495,2024-02-02T07:51:00,,,Inactive,POINT (115.36 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT35,CURTAIN,VR2Tx-485364,2024-02-02T07:49:00,,,Inactive,POINT (115.35 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT36,CURTAIN,VR2Tx-485370,2024-02-02T07:46:00,,,Inactive,POINT (115.34 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT37,CURTAIN,VR2Tx-485351,2024-02-02T07:43:00,,,Inactive,POINT (115.34 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT38,CURTAIN,VR2Tx-482512,2024-02-02T07:40:00,,,Inactive,POINT (115.33 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT39,CURTAIN,VR2Tx-485372,2024-02-02T08:38:00,,,Inactive,POINT (115.32 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT40,CURTAIN,VR2Tx-482527,2024-02-02T07:35:00,,,Inactive,POINT (115.31 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT41,CURTAIN,VR2Tx-482537,2024-02-02T07:32:00,,,Inactive,POINT (115.3 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT42,CURTAIN,VR2Tx-482487,2024-02-02T07:30:00,2025-11-11T03:16:00,RECOVERED,Inactive,POINT (115.3 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT43,CURTAIN,VR2Tx-485361,2024-02-02T07:26:00,2025-11-11T03:46:00,RECOVERED,Inactive,POINT (115.29 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT44,CURTAIN,VR2Tx-485371,2024-02-02T07:23:00,2025-11-11T05:50:00,RECOVERED,Inactive,POINT (115.28 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT45,CURTAIN,VR2Tx-482548,2024-02-02T07:20:00,,,Inactive,POINT (115.27 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT46,CURTAIN,VR2Tx-485362,2024-02-02T07:17:00,2025-11-11T07:44:00,RECOVERED,Inactive,POINT (115.26 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT47,CURTAIN,VR2Tx-482485,2024-02-02T07:10:00,2025-11-18T04:15:00,RECOVERED,Inactive,POINT (115.26 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT48,CURTAIN,VR2Tx-485355,2024-02-02T07:08:00,2025-11-18T04:56:00,RECOVERED,Inactive,POINT (115.25 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT49,CURTAIN,VR2Tx-485377,2024-02-02T07:05:00,2025-11-18T05:03:00,RECOVERED,Inactive,POINT (115.24 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT50,CURTAIN,VR2Tx-485349,2024-02-02T07:02:00,2025-11-19T03:45:00,RECOVERED,Inactive,POINT (115.23 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT51,CURTAIN,VR2Tx-482505,2024-02-02T06:58:00,2025-11-19T05:13:00,RECOVERED,Inactive,POINT (115.22 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT52,CURTAIN,VR2Tx-482525,2024-02-02T06:55:00,2025-11-19T06:41:00,RECOVERED,Inactive,POINT (115.21 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT53,CURTAIN,VR2Tx-485366,2024-02-02T06:49:00,,,Inactive,POINT (115.21 -32.02),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT54,CURTAIN,VR2Tx-482499,2022-02-03T05:06:00,2025-05-01T01:10:00,RECOVERED,Inactive,POINT (115.53 -32.03),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT55,CURTAIN,VR2W-134679,2022-02-04T00:57:00,2025-05-09T06:11:00,RECOVERED,Inactive,POINT (115.53 -32.03),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT56,CURTAIN,VR2W-134698,2022-02-04T00:27:00,2025-05-01T05:52:00,RECOVERED,Inactive,POINT (115.54 -32.04),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT57,CURTAIN,VR2W-134689,2022-02-04T00:00:00,2025-05-09T03:49:00,DAMAGED,Inactive,POINT (115.55 -32.04),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT58,CURTAIN,VR2W-119448,2022-02-04T01:33:00,2025-05-09T02:48:00,RECOVERED,Inactive,POINT (115.55 -32.05),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT59,CURTAIN,VR2W-134683,2022-02-04T02:06:00,2025-06-10T21:47:00,DAMAGED,Inactive,POINT (115.56 -32.05),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT60,CURTAIN,VR2W-134710,2022-02-04T02:32:00,2025-05-01T06:44:00,RECOVERED,Inactive,POINT (115.56 -32.06),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT61,CURTAIN,VR2W-134663,2022-02-16T00:17:00,2025-05-01T03:02:00,RECOVERED,Inactive,POINT (115.57 -32.07),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT62,CURTAIN,VR2W-134667,2022-02-16T00:51:00,2025-05-01T07:26:00,DAMAGED,Inactive,POINT (115.57 -32.07),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT63,CURTAIN,VR2W-134655,2022-02-04T03:05:00,2025-04-29T05:04:00,RECOVERED,Inactive,POINT (115.58 -32.08),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT64,CURTAIN,VR2W-135906,2022-02-02T08:42:00,2025-04-29T05:02:00,RECOVERED,Inactive,POINT (115.58 -32.08),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT65,CURTAIN,VR2W-135890,2022-02-02T08:10:00,2025-05-01T02:57:00,LOST,Inactive,POINT (115.59 -32.09),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT66,CURTAIN,VR2W-135908,2022-02-02T07:38:00,2025-04-30T02:50:00,RECOVERED,Inactive,POINT (115.6 -32.09),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT67,CURTAIN,VR2W-135947,2022-02-02T07:12:00,2025-04-30T05:49:00,RECOVERED,Inactive,POINT (115.6 -32.1),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT68,CURTAIN,VR2W-134703,2022-02-02T06:50:00,2025-04-30T05:46:00,RECOVERED,Inactive,POINT (115.61 -32.1),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT69,CURTAIN,VR2W-119425,2022-02-02T06:23:00,2025-04-30T04:44:00,DAMAGED,Inactive,POINT (115.61 -32.11),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT70,CURTAIN,VR2W-135942,2022-02-02T06:40:00,2025-04-30T04:38:00,RECOVERED,Inactive,POINT (115.62 -32.12),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT71,CURTAIN,VR2W-119449,2022-02-02T05:34:00,2025-04-30T03:00:00,RECOVERED,Inactive,POINT (115.62 -32.12),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT72,CURTAIN,VR2W-135944,2022-02-02T05:05:00,2025-04-30T04:30:00,RECOVERED,Inactive,POINT (115.63 -32.13),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT73,CURTAIN,VR2Tx-485356,2022-02-03T07:38:00,2025-04-29T03:34:00,DAMAGED,Inactive,POINT (115.63 -32.13),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT74,CURTAIN,VR2W-135943,2022-02-03T08:02:00,2025-04-29T03:30:00,RECOVERED,Inactive,POINT (115.64 -32.14),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT75,CURTAIN,VR2W-134684,2022-01-19T02:45:00,2025-04-29T06:05:00,RECOVERED,Inactive,POINT (115.65 -32.14),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT76,CURTAIN,VR2W-134705,2022-01-19T03:08:00,2025-05-30T06:27:00,LOST,Inactive,POINT (115.65 -32.15),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT77,CURTAIN,VR2W-101415,2022-01-19T03:55:00,2025-04-29T02:17:00,RECOVERED,Inactive,POINT (115.68 -32.24),true
-acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT78,CURTAIN,VR2W-120782,2022-01-19T04:12:00,2025-04-30T06:25:00,LOST,Inactive,POINT (115.68 -32.25),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT30,CURTAIN,VR2AR-546256,2026-10-30T02:37:00,,,Active,POINT (115.39 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT31,CURTAIN,VR2AR-548532,2026-10-30T02:41:00,,,Active,POINT (115.38 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT32,CURTAIN,VR2AR-548847,2026-10-30T02:45:00,,,Active,POINT (115.38 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT33,CURTAIN,VR2AR-548539,2026-10-29T20:29:00,,,Active,POINT (115.37 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT34,CURTAIN,VR2AR-549580,2026-10-30T02:53:00,,,Active,POINT (115.36 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT35,CURTAIN,VR2AR-546297,2026-10-30T03:00:00,,,Active,POINT (115.35 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT36,CURTAIN,VR2AR-549579,2026-10-30T03:04:00,,,Active,POINT (115.34 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT37,CURTAIN,VR2AR-548849,2026-11-12T03:47:00,,,Active,POINT (115.34 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT38,CURTAIN,VR2AR-546549,2026-11-12T03:51:00,,,Active,POINT (115.33 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT39,CURTAIN,VR2AR-548015,2026-11-12T03:56:00,,,Active,POINT (115.32 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT40,CURTAIN,VR2AR-545957,2026-11-13T03:59:00,,,Active,POINT (115.31 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT41,CURTAIN,VR2AR-546298,2026-11-12T04:03:00,,,Active,POINT (115.3 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT42,CURTAIN,VR2AR-545652,2026-11-12T04:07:00,,,Active,POINT (115.3 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT43,CURTAIN,VR2AR-553736,2026-11-12T04:10:00,,,Active,POINT (115.29 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT44,CURTAIN,VR2AR-545643,2026-11-12T04:14:00,,,Active,POINT (115.28 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT45,CURTAIN,VR2AR-546551,2026-11-12T04:17:00,,,Active,POINT (115.27 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT46,CURTAIN,VR2AR-549626,2026-11-12T04:26:00,,,Active,POINT (115.26 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT47,CURTAIN,VR2AR-546300,2026-11-12T04:33:00,,,Active,POINT (115.26 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT48,CURTAIN,VR2AR-545595,2026-11-12T04:37:00,,,Active,POINT (115.25 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT49,CURTAIN,VR2AR-549625,2026-11-12T04:40:00,,,Active,POINT (115.24 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT50,CURTAIN,VR2AR-545954,2026-11-12T04:42:00,,,Active,POINT (115.23 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT51,CURTAIN,VR2AR-545645,2026-11-12T04:45:00,,,Active,POINT (115.22 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT52,CURTAIN,VR2AR-549624,2026-11-12T04:52:00,,,Active,POINT (115.21 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT53,CURTAIN,VR2AR-546296,2026-11-12T04:56:00,,,Active,POINT (115.21 -32.02),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT54,CURTAIN,VR2AR-546252,2026-11-12T02:40:00,,,Active,POINT (115.53 -32.03),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT55,CURTAIN,VR2AR-545657,2026-11-12T02:43:00,,,Active,POINT (115.53 -32.03),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT56,CURTAIN,VR2AR-545587,2026-11-12T02:39:00,,,Active,POINT (115.54 -32.04),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT57,CURTAIN,VR2AR-546553,2026-11-12T02:36:00,,,Active,POINT (115.55 -32.04),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT58,CURTAIN,VR2AR-545655,2026-11-12T02:23:00,,,Active,POINT (115.55 -32.05),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT59,CURTAIN,VR2AR-545641,2026-11-12T02:20:00,,,Active,POINT (115.56 -32.05),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT60,CURTAIN,VR2AR-548002,2026-11-12T02:17:00,,,Active,POINT (115.56 -32.06),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT61,CURTAIN,VR2AR-549582,2026-11-12T02:14:00,,,Active,POINT (115.57 -32.07),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT62,CURTAIN,VR2W-104500,2026-11-12T02:10:00,,,Active,POINT (115.57 -32.07),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT63,CURTAIN,VR2W-135943,2026-11-12T02:07:00,,,Active,POINT (115.58 -32.08),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT64,CURTAIN,VR2W-104494,2026-11-12T02:04:00,,,Active,POINT (115.58 -32.08),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT65,CURTAIN,VR2W-104512,2026-11-12T02:00:00,,,Active,POINT (115.59 -32.09),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT66,CURTAIN,VR2W-135942,2026-11-12T01:55:00,,,Active,POINT (115.6 -32.09),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT67,CURTAIN,VR2W-114729,2026-11-12T01:52:00,,,Active,POINT (115.6 -32.1),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT68,CURTAIN,VR2AR-547998,2026-11-12T01:48:00,,,Active,POINT (115.61 -32.1),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT69,CURTAIN,VR2W-104504,2026-11-12T01:46:00,,,Active,POINT (115.61 -32.11),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT70,CURTAIN,VR2W-104481,2026-11-12T01:43:00,,,Active,POINT (115.62 -32.12),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT71,CURTAIN,VR2AR-545585,2026-11-12T01:40:00,,,Active,POINT (115.62 -32.12),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT72,CURTAIN,VR2W-104490,2026-11-12T01:36:00,,,Active,POINT (115.63 -32.13),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT73,CURTAIN,VR2W-104491,2026-11-12T01:32:00,,,Active,POINT (115.63 -32.13),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT74,CURTAIN,VR2W-104482,2026-11-12T01:29:00,,,Active,POINT (115.64 -32.14),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT75,CURTAIN,VR2W-104506,2026-11-12T01:26:00,,,Active,POINT (115.65 -32.14),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT76,CURTAIN,VR2W-104480,2026-11-12T01:22:00,,,Active,POINT (115.65 -32.15),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT77,CURTAIN,VR2W-114731,2026-11-12T00:48:00,,,Active,POINT (115.68 -32.24),true
+acoustic_installation_summary_map.IMOS-ATF / OTN Perth line.IMOS-ATF / OTN Perth line.PRT78,CURTAIN,VR2W-106604,2026-11-12T00:52:00,,,Active,POINT (115.68 -32.25),true
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD1,CURTAIN,VR2AR-549618,2026-06-26T01:24:00,,,Active,POINT (141.36 -38.38),true
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD10,CURTAIN,VR2AR-556513,2026-06-25T05:10:00,,,Active,POINT (141.29 -38.4),true
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD2,CURTAIN,VR2AR-548531,2026-06-26T01:33:00,,,Active,POINT (141.35 -38.38),true
@@ -1808,7 +1820,7 @@ acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD7,CURTAIN,VR2AR-555182,2026-06-25T05:39:00,,,Active,POINT (141.31 -38.39),true
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD8,CURTAIN,VR2AR-556512,2026-06-25T05:30:00,,,Active,POINT (141.3 -38.39),true
 acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD9,CURTAIN,VR2AR-548850,2026-06-25T05:22:00,,,Active,POINT (141.3 -38.4),true
-acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD Bonney Mooring,CURTAIN,VR2W-114568,2024-04-07T06:14:00,2024-07-10T01:07:00,RECOVERED,Inactive,POINT (141.27 -38.4),true
+acoustic_installation_summary_map.IMOS-ATF Portland Line.IMOS-ATF Portland Line.PTLD Bonney Mooring,CURTAIN,NexTrak-R1-801114,2026-07-31T00:08:00,2026-10-20T23:11:00,RECOVERED,Inactive,POINT (141.27 -38.4),true
 acoustic_installation_summary_map.IMOS-ATF / Project Manta Lady Elliot Island array.Lady Elliot Island.LEI_45_West,ARRAY,VR2W-111253,2023-06-08T04:00:00,,,Inactive,POINT (152.7 -24.11),false
 acoustic_installation_summary_map.IMOS-ATF / Project Manta Lady Elliot Island array.Lady Elliot Island.LEI_Blowhole_East,ARRAY,VR2W-113132,2023-06-17T22:00:00,,,Inactive,POINT (152.72 -24.11),false
 acoustic_installation_summary_map.IMOS-ATF / Project Manta Lady Elliot Island array.Lady Elliot Island.LEI_Encounters_South,ARRAY,VR2W-106914,2023-06-13T06:00:00,,,Inactive,POINT (152.71 -24.11),false
@@ -2028,6 +2040,7 @@ acoustic_installation_summary_map.IMOS-ATF Sydney Gate.IMOS-ATF Sydney Gate.SG 1
 acoustic_installation_summary_map.IMOS-ATF Sydney Gate.IMOS-ATF Sydney Gate.SG 2,CURTAIN,VR2AR-556526,2026-07-14T00:11:00,,,Active,POINT (151.29 -33.83),true
 acoustic_installation_summary_map.IMOS-ATF Sydney Gate.IMOS-ATF Sydney Gate.SG 3,CURTAIN,VR2AR-556524,2026-07-14T00:39:00,,,Active,POINT (151.29 -33.83),true
 acoustic_installation_summary_map.IMOS-ATF Sydney Gate.IMOS-ATF Sydney Gate.SG 4,CURTAIN,Nextrak-AR-870067,2026-07-14T01:02:00,,,Active,POINT (151.29 -33.82),true
+acoustic_installation_summary_map.IMOS-ATF / Wave Buoys.IMOS-ATF / DETSI QLD Wave Buoys.One Tree Island Wave Buoy,ARRAY,VR2Tx-484036,2025-08-16T00:00:00,2026-10-07T04:00:00,RECOVERED,Inactive,POINT (152.2 -23.47),true
 acoustic_installation_summary_map.IMOS-ATF Yawuru Nagulagun Roebuck Bay.YNRB Deepwater moorings.RB1,ARRAY,VR2AR-549578,2026-08-06T03:44:00,,,Active,POINT (122.04 -18.31),false
 acoustic_installation_summary_map.IMOS-ATF Yawuru Nagulagun Roebuck Bay.YNRB Deepwater moorings.RB10,ARRAY,VR2AR-548538,2026-08-10T03:19:00,,,Active,POINT (122.24 -18.13),false
 acoustic_installation_summary_map.IMOS-ATF Yawuru Nagulagun Roebuck Bay.YNRB Deepwater moorings.RB11,ARRAY,VR2AR-549632,2026-08-10T03:49:00,,,Active,POINT (122.29 -18.12),false
@@ -2198,7 +2211,7 @@ acoustic_installation_summary_map.JCU North QLD tiger shark tracking.Raine Islan
 acoustic_installation_summary_map.JCU North QLD tiger shark tracking.Tounge reef.T,ARRAY,VR2W-104401,2015-10-23T00:00:00,2017-10-09T01:06:44,RECOVERED,Inactive,POINT (145.83 -16.4),false
 acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Apollo Bay (BMT),SINGLE,,,,,Inactive,POINT (143.67 -38.76),false
 acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Crib Point,SINGLE,VR2Tx-489415,2026-01-12T00:38:00,,,Active,POINT (145.22 -38.35),false
-acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Deen Maar,SINGLE,VR2AR-555832,2025-11-22T05:35:00,,,Active,POINT (142 -38.41),false
+acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Deen Maar,SINGLE,VR2AR-552941,2026-11-26T00:39:00,,,Active,POINT (142 -38.41),false
 acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Dutton Kingfish,SINGLE,NexTrak-R1-803476,2026-05-29T03:00:00,,,Active,POINT (141.67 -38.27),false
 acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.Logans Beach,SINGLE,VR2Tx-488143,2026-05-29T01:15:00,,,Active,POINT (142.51 -38.43),false
 acoustic_installation_summary_map.Kingfish in Victoria.Deakin Victoria Receivers.PPH Rods,SINGLE,VR2AR-555831,2026-02-03T04:26:00,,,Active,POINT (144.55 -38.31),false
@@ -2225,7 +2238,7 @@ acoustic_installation_summary_map.Lane Cove River Australian Bass.Lane Cove Rive
 acoustic_installation_summary_map.Lane Cove River Australian Bass.Lane Cove River.LCR Bass 7,ARRAY,VR2W-107507,2015-12-10T01:00:00,2016-09-16T09:00:00,RECOVERED,Inactive,POINT (151.14 -33.81),false
 acoustic_installation_summary_map.Lane Cove River Australian Bass.Lane Cove River.LCR Bass 8,ARRAY,VR2W-113125,2015-12-10T01:00:00,2016-09-16T09:00:00,RECOVERED,Inactive,POINT (151.13 -33.77),false
 acoustic_installation_summary_map.Leopard shark Stegostoma East Coast.Byron Bay array.Byron Bay - Hugos,ARRAY,VR2W-114815,2025-02-12T22:00:00,2025-03-08T01:00:00,LOST,Inactive,POINT (153.62 -28.61),false
-acoustic_installation_summary_map.Leopard shark Stegostoma East Coast.Byron Bay array.Byron Bay - Needles,ARRAY,VR2W-125558,2025-05-28T04:30:00,,,Active,POINT (153.62 -28.61),false
+acoustic_installation_summary_map.Leopard shark Stegostoma East Coast.Byron Bay array.Byron Bay - Needles,ARRAY,VR2W-125558,2025-05-28T04:30:00,,,Inactive,POINT (153.62 -28.61),false
 acoustic_installation_summary_map.Leopard shark Stegostoma East Coast.Byron Bay array.Byron Bay - Split Bommie,ARRAY,VR2W-114809,2025-02-12T22:00:00,,,Inactive,POINT (153.62 -28.61),false
 acoustic_installation_summary_map.Logan River Catadromous Fish Migration.Upper Logan River.CCULJ,ARRAY,VR2W-115001,2013-04-11T23:00:00,2014-12-16T04:26:58,RECOVERED,Inactive,POINT (152.95 -28.12),false
 acoustic_installation_summary_map.Logan River Catadromous Fish Migration.Upper Logan River.DBWDI,ARRAY,VR2W-113925,2013-10-22T05:40:00,2014-12-09T02:17:06,RECOVERED,Inactive,POINT (152.96 -27.98),false
@@ -2867,8 +2880,8 @@ acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (C
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Estuarine gates.Tuggerah_001,CURTAIN,VR2W-110513,2011-07-04T04:37:19,2012-09-11T04:11:32,RECOVERED,Inactive,POINT (151.5 -33.33),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Estuarine gates.Tuggerah_002,CURTAIN,VR2W-110478,2011-07-04T04:39:08,2012-08-31T01:52:04,RECOVERED,Inactive,POINT (151.49 -33.33),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Estuarine gates.Tuggerah_003,CURTAIN,,,,,Inactive,POINT (151.5 -33.33),false
-acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS01,ARRAY,,,,,Inactive,POINT (151.22 -34),false
-acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS02,ARRAY,VR2W-121141,2026-09-13T14:00:00,,,Active,POINT (151.22 -34),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS01,ARRAY,NexTrak-R1-804513,2026-09-14T02:00:00,,,Active,POINT (151.22 -34),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS02,ARRAY,VR2W-121141,2026-09-14T02:00:00,,,Active,POINT (151.22 -34),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS04,ARRAY,,,,,Inactive,POINT (151.21 -34),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS05,ARRAY,,,,,Inactive,POINT (151.2 -34),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS06,ARRAY,,,,,Inactive,POINT (151.19 -34),false
@@ -2881,10 +2894,27 @@ acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (C
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS13,ARRAY,,,,,Inactive,POINT (151.15 -33.97),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS14,ARRAY,,,,,Inactive,POINT (151.16 -33.95),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS25,ARRAY,,,,,Inactive,POINT (151.21 -33.97),false
-acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS26,ARRAY,,,,,Inactive,POINT (151.22 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS26,ARRAY,VR2W-111070,2026-09-16T02:00:00,,,Active,POINT (151.22 -33.97),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS27,ARRAY,,,,,Inactive,POINT (151.22 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS28,ARRAY,VR2W-114410,2026-09-29T02:00:00,,,Active,POINT (151.23 -33.99),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS29,ARRAY,,,,,Inactive,POINT (151.23 -34.99),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS30,ARRAY,,,,,Inactive,POINT (151.23 -33.99),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS31,ARRAY,,,,,Inactive,POINT (151.23 -33.99),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS32,ARRAY,VR2Tx-490628,2026-09-15T02:00:00,,,Active,POINT (151.19 -33.99),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS33,ARRAY,,,,,Inactive,POINT (151.19 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS34,ARRAY,,,,,Inactive,POINT (151.17 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.DS35,ARRAY,VR2W-125790,2026-09-16T02:00:00,,,Active,POINT (151.17 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-1,ARRAY,,,,,Inactive,POINT (151.22 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-11,ARRAY,,,,,Inactive,POINT (151.21 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-12,ARRAY,,,,,Inactive,POINT (151.22 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-2,ARRAY,,,,,Inactive,POINT (151.22 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-3,ARRAY,,,,,Inactive,POINT (151.22 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-4,ARRAY,,,,,Inactive,POINT (151.22 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-5,ARRAY,,,,,Inactive,POINT (151.21 -33.97),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-6,ARRAY,,,,,Inactive,POINT (151.21 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-7,ARRAY,,,,,Inactive,POINT (151.21 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-8,ARRAY,,,,,Inactive,POINT (151.21 -33.98),false
+acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Gamay (Botany Bay) - Fish Seascapes.PS-BW-9,ARRAY,,,,,Inactive,POINT (151.21 -33.98),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Georges River.Georges_001,ARRAY,VR2W-100985,2012-09-07T00:59:49,2013-05-31T01:53:20,RECOVERED,Inactive,POINT (151.15 -34),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Georges River.Georges_002,ARRAY,VR2W-113939,2012-08-02T08:33:09,2013-05-31T00:28:21,RECOVERED,Inactive,POINT (151.15 -34),false
 acoustic_installation_summary_map.NSW DPI Coastal and Estuarine Fish Tracking (CEFT).Georges River.Georges_003,ARRAY,VR2W-106953,2012-08-02T08:31:39,2013-05-30T23:20:05,RECOVERED,Inactive,POINT (151.14 -33.99),false
@@ -3657,18 +3687,18 @@ acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Ba
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.South Channel 1,ARRAY,VR2W-109025,2024-06-19T05:27:00,,,Inactive,POINT (144.83 -38.32),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.South Channel 2,ARRAY,VR2W-107813,2025-08-07T12:52:00,,,Active,POINT (144.85 -38.33),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.South Channel Fort,ARRAY,VR2W-113980,2025-12-04T23:04:00,,,Active,POINT (144.8 -38.3),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St01,ARRAY,NexTrak-R1-802838,2025-08-07T02:22:00,,,Active,POINT (144.68 -38.27),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St01,ARRAY,NexTrak-R1-802838,2025-08-07T02:22:00,2026-08-06T00:50:00,RECOVERED,Inactive,POINT (144.68 -38.27),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St02,ARRAY,NexTrak-R1-802844,2025-10-14T21:54:00,,,Active,POINT (144.67 -38.27),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St03,ARRAY,NexTrak-R1-802836,2025-08-07T03:09:00,,,Active,POINT (144.68 -38.28),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St04,ARRAY,NexTrak-R1-801180,2025-08-07T03:44:00,,,Active,POINT (144.68 -38.28),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St05,ARRAY,NexTrak-R1-802835,2025-08-07T03:59:00,,,Active,POINT (144.68 -38.29),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St06,ARRAY,NexTrak-R1-801178,2025-08-08T03:20:00,,,Active,POINT (144.68 -38.01),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St03,ARRAY,NexTrak-R1-802836,2025-08-07T03:09:00,2026-08-06T02:26:00,RECOVERED,Inactive,POINT (144.68 -38.28),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St04,ARRAY,NexTrak-R1-801180,2025-08-07T03:44:00,2026-08-06T03:20:00,RECOVERED,Inactive,POINT (144.68 -38.28),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St05,ARRAY,NexTrak-R1-802835,2025-08-07T03:59:00,2026-08-06T02:55:00,RECOVERED,Inactive,POINT (144.68 -38.29),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St06,ARRAY,NexTrak-R1-801178,2025-08-08T03:20:00,2026-08-06T03:05:00,RECOVERED,Inactive,POINT (144.68 -38.01),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St07,ARRAY,NexTrak-R1-802842,2025-10-14T21:36:00,,,Active,POINT (144.67 -38.27),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St08,ARRAY,NexTrak-R1-802839,2025-08-08T04:44:00,,,Active,POINT (144.67 -38.27),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St09,ARRAY,NexTrak-R1-802843,2025-08-07T02:53:00,,,Active,POINT (144.67 -38.28),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St10,ARRAY,NexTrak-R1-801177,2025-08-07T03:28:00,,,Active,POINT (144.67 -38.28),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St11,ARRAY,NexTrak-R1-801181,2025-08-08T04:32:00,,,Active,POINT (144.67 -38.29),false
-acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St12,ARRAY,NexTrak-R1-802837,2025-08-08T03:45:00,,,Active,POINT (144.67 -38.29),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St08,ARRAY,NexTrak-R1-802839,2025-08-08T04:44:00,2026-08-06T01:05:00,RECOVERED,Inactive,POINT (144.67 -38.27),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St09,ARRAY,NexTrak-R1-802843,2025-08-07T02:53:00,2026-08-06T01:45:00,RECOVERED,Inactive,POINT (144.67 -38.28),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St10,ARRAY,NexTrak-R1-801177,2025-08-07T03:28:00,2026-08-06T02:30:00,RECOVERED,Inactive,POINT (144.67 -38.28),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St11,ARRAY,NexTrak-R1-801181,2025-08-08T04:32:00,2026-08-06T02:42:00,RECOVERED,Inactive,POINT (144.67 -38.29),false
+acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St12,ARRAY,NexTrak-R1-802837,2025-08-08T03:45:00,2026-08-06T04:45:00,RECOVERED,Inactive,POINT (144.67 -38.29),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.St Leanords,ARRAY,VR2W-119996,2024-10-09T01:01:00,,,Inactive,POINT (144.72 -38.17),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.Symmonds Channel,ARRAY,VR2W-119985,2026-08-07T01:25:00,,,Active,POINT (144.8 -38.23),false
 acoustic_installation_summary_map.Port Philip Bay Acoustic Array.Port Phillip Bay.Tootgarook,ARRAY,VR2W-114298,2024-06-04T02:00:00,2025-12-05T00:33:00,RECOVERED,Inactive,POINT (144.84 -38.36),false
@@ -4177,7 +4207,7 @@ acoustic_installation_summary_map.UQ grey nurse shark project.Sunshine Coast.Sun
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Aireys Inlet FAD,ARRAY,VR2W-108129,2023-12-04T16:23:00,2024-05-07T01:00:00,RECOVERED,Inactive,POINT (144.16 -38.48),false
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Beware Reef Marine National Park,ARRAY,VR2W-113739,2024-09-01T19:38:00,2024-09-01T19:47:00,RECOVERED,Inactive,POINT (148.77 -37.82),false
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.King Fish Reef,ARRAY,VR2W-114829,2026-08-04T13:32:00,,,Active,POINT (144.67 -38.29),false
-acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Lakes Entrance Wave buoy,ARRAY,VR2W-107494,2025-05-21T19:51:00,,,Active,POINT (147.96 -37.91),false
+acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Lakes Entrance Wave buoy,ARRAY,VR2W-107494,2025-05-21T19:51:00,,,Inactive,POINT (147.96 -37.91),false
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Seal Rocks Phillip Island,ARRAY,VR2W-119995,2024-01-22T00:00:00,2024-05-25T18:10:00,RECOVERED,Inactive,POINT (145.1 -38.52),false
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Torquay FAD receiver VFA,ARRAY,VR2W-119997,2025-06-10T18:29:00,2025-06-10T18:36:00,RECOVERED,Inactive,POINT (144.37 -38.33),false
 acoustic_installation_summary_map.VFA  Victorian FADs and shark listening stations.FADs Victoria and shark recievers.Venus Bay,ARRAY,,,,,Inactive,POINT (145.72 -38.65),false
@@ -4239,7 +4269,7 @@ acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Out
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.GPS81,ARRAY,VR2Tx-488145,2024-06-13T00:42:00,2024-07-29T02:45:00,RECOVERED,Inactive,POINT (144.65 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.GPS84,ARRAY,VR2Tx-487194,2024-06-13T00:48:00,2024-07-29T02:30:00,RECOVERED,Inactive,POINT (144.65 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.GPS87,ARRAY,VR2Tx-487198,2024-06-13T01:20:00,2024-07-29T01:49:00,RECOVERED,Inactive,POINT (144.66 -38.26),false
-acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Green Channel Marker,ARRAY,VR2W-139472,2025-05-07T23:50:00,,,Active,POINT (144.69 -38.22),false
+acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Green Channel Marker,ARRAY,VR2W-139472,2025-05-07T23:50:00,,,Inactive,POINT (144.69 -38.22),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Harbour Corner Post,ARRAY,VR2Tx-488144,2024-06-13T04:13:00,2024-08-06T05:17:00,RECOVERED,Inactive,POINT (144.66 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Harbour North,ARRAY,VR2Tx-488145,2026-10-19T21:53:00,,,Active,POINT (144.66 -38.25),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Harbour Posts,ARRAY,VR2Tx-488152,2026-10-19T22:14:00,,,Active,POINT (144.66 -38.26),false
@@ -4257,11 +4287,11 @@ acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Out
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.QC Yacht Far,ARRAY,VR2Tx-492222,2025-03-04T21:29:00,2026-10-20T01:33:00,RECOVERED,Inactive,POINT (144.64 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.QC Yacht Red,ARRAY,VR2Tx-488146,2025-03-04T21:22:00,2026-10-20T01:02:00,RECOVERED,Inactive,POINT (144.64 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Rainbow Road,ARRAY,VR2Tx-492223,2025-03-04T23:26:00,2026-10-20T00:03:00,RECOVERED,Inactive,POINT (144.65 -38.26),false
-acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Red Channel Marker,ARRAY,VR2W-139473,2025-05-08T00:25:00,,,Active,POINT (144.68 -38.21),false
-acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Red Out Post,ARRAY,VR2W-114083,2025-05-08T01:20:00,,,Active,POINT (144.67 -38.26),false
+acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Red Channel Marker,ARRAY,VR2W-139473,2025-05-08T00:25:00,,,Inactive,POINT (144.68 -38.21),false
+acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Red Out Post,ARRAY,VR2W-114083,2025-05-08T01:20:00,,,Inactive,POINT (144.67 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Samm's Window,ARRAY,VR2Tx-488149,2026-02-03T23:48:00,,,Active,POINT (144.63 -38.26),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.SB Boat Ramp,ARRAY,VR2W-119990,2024-06-20T01:19:00,2025-12-17T23:51:00,RECOVERED,Inactive,POINT (144.66 -38.22),false
-acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.SB Entry,ARRAY,VR2W-114080,2025-05-08T00:07:00,,,Active,POINT (144.69 -38.23),false
+acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.SB Entry,ARRAY,VR2W-114080,2025-05-08T00:07:00,,,Inactive,POINT (144.69 -38.23),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.SB North,ARRAY,VR2W-107512,2025-12-18T01:12:00,,,Active,POINT (144.68 -38.21),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.SB Southcentral,ARRAY,NexTrak-R1-803556,2026-10-20T23:19:00,,,Active,POINT (144.65 -38.25),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Special Yellow,ARRAY,VR2W-114295,2025-12-18T00:03:00,,,Active,POINT (144.65 -38.22),false
@@ -4269,7 +4299,7 @@ acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Out
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.Swan Island,ARRAY,VR2Tx-488152,2024-07-29T02:03:00,2025-12-11T22:50:00,RECOVERED,Inactive,POINT (144.65 -38.25),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.TNC Post,ARRAY,VR2Tx-491061,2025-12-11T22:53:00,2026-10-20T21:23:00,RECOVERED,Inactive,POINT (144.65 -38.25),false
 acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.West Shallows,ARRAY,NexTrak-R1-803557,2026-10-21T00:38:00,,,Active,POINT (144.65 -38.26),false
-acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.White Lady,ARRAY,VR2W-139467,2025-05-08T00:50:00,,,Active,POINT (144.7 -38.23),false
+acoustic_installation_summary_map.Victoria Shark & Ray Movement.Swan Bay and Outlets.White Lady,ARRAY,VR2W-139467,2025-05-08T00:50:00,,,Inactive,POINT (144.7 -38.23),false
 acoustic_installation_summary_map.WA DPIRD Bull sharks.DPIRD SW Estuaries.Armstrong spit,ARRAY,VR2Tx-485365,2026-08-12T02:22:00,,,Active,POINT (115.81 -32),false
 acoustic_installation_summary_map.WA DPIRD Bull sharks.DPIRD SW Estuaries.Bay View,ARRAY,VR2Tx-482510,2026-08-12T02:00:00,,,Active,POINT (115.77 -32.01),false
 acoustic_installation_summary_map.WA DPIRD Bull sharks.DPIRD SW Estuaries.Bicton baths,ARRAY,VR2Tx-485350,2025-06-11T04:00:00,2026-08-12T02:28:00,RECOVERED,Inactive,POINT (115.77 -32.02),false
