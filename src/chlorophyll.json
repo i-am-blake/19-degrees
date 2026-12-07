@@ -7,18 +7,18 @@
   "p": 0.063
  },
  "other": {
-  "n": 98,
+  "n": 99,
   "greenest_quarter": 31,
-  "pct": 32,
+  "pct": 31,
   "mean_rank": 0.54,
-  "p": 0.083
+  "p": 0.093
  },
  "white": {
-  "n": 136,
+  "n": 135,
   "greenest_quarter": 38,
   "pct": 28,
   "mean_rank": 0.51,
-  "p": 0.241
+  "p": 0.226
  },
  "bull": {
   "n": 25,

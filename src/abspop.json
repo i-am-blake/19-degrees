@@ -12,13 +12,13 @@
  },
  "late": {
   "years": "2017-2026",
-  "bites": 60,
+  "bites": 67,
   "bull": 12,
-  "resident_years": 37480000,
-  "rate": 1.6
+  "resident_years": 38828068,
+  "rate": 1.73
  },
- "rate_growth": 1.4,
- "p": 0.1317,
+ "rate_growth": 1.5,
+ "p": 0.052,
  "last_year": 2026,
- "last_month": 6
+ "last_month": 10
 }

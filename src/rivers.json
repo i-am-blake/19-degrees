@@ -1,24 +1,24 @@
 {
  "all": {
-  "n": 280,
-  "high_quarter": 72,
-  "pct": 26,
+  "n": 292,
+  "high_quarter": 73,
+  "pct": 25,
   "mean_rank": 0.53,
-  "p": 0.414
+  "p": 0.522
  },
  "other": {
-  "n": 99,
-  "high_quarter": 29,
-  "pct": 29,
+  "n": 111,
+  "high_quarter": 31,
+  "pct": 28,
   "mean_rank": 0.54,
-  "p": 0.191
+  "p": 0.27
  },
  "white": {
   "n": 108,
-  "high_quarter": 24,
-  "pct": 22,
+  "high_quarter": 23,
+  "pct": 21,
   "mean_rank": 0.51,
-  "p": 0.779
+  "p": 0.841
  },
  "tiger": {
   "n": 21,

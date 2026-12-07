@@ -21,15 +21,15 @@
   10
  ],
  "white_n": 98,
- "white_in": 32,
- "white_pct": 33,
+ "white_in": 33,
+ "white_pct": 34,
  "other_n": 51,
  "other_in": 10,
  "other_pct": 20,
- "p": 0.125,
+ "p": 0.087,
  "white_by_month": [
   10,
-  16,
+  15,
   10,
   3,
   4,
@@ -37,7 +37,7 @@
   10,
   9,
   7,
-  8,
+  9,
   5,
   9
  ],

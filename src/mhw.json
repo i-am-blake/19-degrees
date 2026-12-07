@@ -1,21 +1,21 @@
 {
  "california_white": {
-  "n": 124,
-  "in_heatwave": 21,
+  "n": 132,
+  "in_heatwave": 22,
   "pct": 17,
-  "expected_pct": 12,
-  "ratio": 1.46,
-  "p": 0.057,
+  "expected_pct": 13,
+  "ratio": 1.32,
+  "p": 0.17,
   "first": 1981,
   "last": 2022
  },
  "islands_bull": {
   "n": 33,
-  "in_heatwave": 3,
-  "pct": 9,
-  "expected_pct": 13,
-  "ratio": 0.69,
-  "p": 0.601,
+  "in_heatwave": 4,
+  "pct": 12,
+  "expected_pct": 15,
+  "ratio": 0.8,
+  "p": 0.801,
   "first": 1985,
   "last": 2019
  },
@@ -25,7 +25,7 @@
   "pct": 0,
   "expected_pct": 11,
   "ratio": 0.0,
-  "p": 0.058,
+  "p": 0.059,
   "first": 1983,
   "last": 2021
  },
@@ -50,51 +50,21 @@
   "last": 2026
  },
  "all": {
-  "n": 355,
-  "in_heatwave": 76,
+  "n": 363,
+  "in_heatwave": 78,
   "pct": 21,
   "expected_pct": 19,
-  "ratio": 1.16,
-  "p": 0.136,
+  "ratio": 1.13,
+  "p": 0.19,
   "first": 1981,
   "last": 2026
  },
  "points": {
-  "hawaii_kauai": {
-   "days": 15293,
-   "heatwave_days": 2493,
+  "california_san_francisco": {
+   "days": 15315,
+   "heatwave_days": 2034,
    "first": "1981-09-01",
-   "last": "2026-10-23"
-  },
-  "reunion_west": {
-   "days": 13709,
-   "heatwave_days": 1800,
-   "first": "1986-01-01",
-   "last": "2026-10-22"
-  },
-  "hawaii_oahu_north": {
-   "days": 13709,
-   "heatwave_days": 2310,
-   "first": "1986-01-01",
-   "last": "2026-10-22"
-  },
-  "hawaii_maui": {
-   "days": 15292,
-   "heatwave_days": 2738,
-   "first": "1981-09-01",
-   "last": "2026-10-22"
-  },
-  "california_humboldt": {
-   "days": 11640,
-   "heatwave_days": 859,
-   "first": "1981-09-01",
-   "last": "2026-10-22"
-  },
-  "california_san_diego": {
-   "days": 10055,
-   "heatwave_days": 1444,
-   "first": "1991-01-01",
-   "last": "2026-10-21"
+   "last": "2026-11-14"
   },
   "hawaii_big_island": {
    "days": 15293,
@@ -102,33 +72,63 @@
    "first": "1981-09-01",
    "last": "2026-10-23"
   },
+  "california_humboldt": {
+   "days": 15315,
+   "heatwave_days": 1517,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_san_diego": {
+   "days": 15315,
+   "heatwave_days": 2141,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_santa_barbara": {
+   "days": 15315,
+   "heatwave_days": 1790,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "new_caledonia_noumea": {
+   "days": 15315,
+   "heatwave_days": 1676,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_oahu_north": {
+   "days": 13709,
+   "heatwave_days": 2310,
+   "first": "1986-01-01",
+   "last": "2026-10-22"
+  },
+  "california_monterey": {
+   "days": 15315,
+   "heatwave_days": 1736,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_kauai": {
+   "days": 15293,
+   "heatwave_days": 2493,
+   "first": "1981-09-01",
+   "last": "2026-10-23"
+  },
+  "reunion_west": {
+   "days": 15315,
+   "heatwave_days": 2020,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
   "hawaii_oahu_south": {
    "days": 13709,
    "heatwave_days": 2414,
    "first": "1986-01-01",
    "last": "2026-10-22"
   },
-  "california_monterey": {
-   "days": 14999,
-   "heatwave_days": 1554,
-   "first": "1981-09-01",
-   "last": "2025-12-31"
-  },
-  "california_santa_barbara": {
-   "days": 15291,
-   "heatwave_days": 1766,
-   "first": "1981-09-01",
-   "last": "2026-10-21"
-  },
-  "california_san_francisco": {
+  "hawaii_maui": {
    "days": 15292,
-   "heatwave_days": 2011,
-   "first": "1981-09-01",
-   "last": "2026-10-22"
-  },
-  "new_caledonia_noumea": {
-   "days": 15292,
-   "heatwave_days": 1667,
+   "heatwave_days": 2738,
    "first": "1981-09-01",
    "last": "2026-10-22"
   }

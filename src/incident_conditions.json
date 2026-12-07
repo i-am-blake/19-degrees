@@ -1,1 +1,16 @@
-{}
+{
+ "2026-12-narooma-handkerchief-beach": {
+  "date": "2026-12-06",
+  "fatal": true,
+  "month": 12,
+  "river": {
+   "km": 20.0,
+   "name": "Bermagui River"
+  },
+  "species": "white shark",
+  "sst": 20.2,
+  "state": "NSW",
+  "unprovoked": true,
+  "year": 2026
+ }
+}

@@ -1,41 +1,41 @@
 {
  "c34": {
-  "ramps": 2967,
-  "beaches": 7807,
+  "ramps": 2982,
+  "beaches": 7818,
   "all": {
-   "n": 812,
-   "closer": 400,
-   "pct": 49,
-   "p": 0.6995,
-   "bite_km": 1.7,
-   "beach_km": 1.6
+   "n": 830,
+   "closer": 402,
+   "pct": 48,
+   "p": 0.3855,
+   "bite_km": 1.8,
+   "beach_km": 1.7
   },
   "bull": {
    "n": 177,
-   "closer": 101,
-   "pct": 57,
-   "p": 0.0709,
+   "closer": 97,
+   "pct": 55,
+   "p": 0.229,
    "bite_km": 0.8,
-   "beach_km": 1.0
+   "beach_km": 1.1
   },
   "open_coast": {
-   "n": 578,
-   "closer": 264,
-   "pct": 46,
-   "p": 0.0414,
+   "n": 596,
+   "closer": 283,
+   "pct": 47,
+   "p": 0.2349,
    "bite_km": 2.0,
    "beach_km": 1.7
   },
   "bull_open_coast": {
    "n": 33,
-   "closer": 9,
-   "pct": 27,
-   "p": 0.0135,
+   "closer": 10,
+   "pct": 30,
+   "p": 0.0351,
    "bite_km": 2.2,
-   "beach_km": 1.5
+   "beach_km": 1.7
   },
-  "asid_record": "22262542",
-  "updated": "2026-11-25"
+  "asid_record": "24814427",
+  "updated": "2026-12-07"
  },
  "c42": {
   "periods": [

@@ -18,9 +18,9 @@
  },
  "time": {
   "bull": {
-   "n": 90,
+   "n": 89,
    "dawn": 11,
-   "day": 57,
+   "day": 56,
    "dusk": 16,
    "night": 6,
    "low": 33,
@@ -28,31 +28,31 @@
    "night_pct": 7
   },
   "tiger": {
-   "n": 67,
+   "n": 68,
    "dawn": 5,
-   "day": 49,
+   "day": 50,
    "dusk": 11,
    "night": 2,
    "low": 18,
-   "low_pct": 27
+   "low_pct": 26
   },
   "white": {
-   "n": 244,
+   "n": 246,
    "dawn": 36,
-   "day": 164,
-   "dusk": 39,
+   "day": 167,
+   "dusk": 38,
    "night": 5,
-   "low": 80,
-   "low_pct": 33
+   "low": 79,
+   "low_pct": 32
   },
   "others": {
-   "n": 311,
-   "low": 98,
-   "low_pct": 32,
+   "n": 314,
+   "low": 97,
+   "low_pct": 31,
    "night": 7,
    "night_pct": 2
   },
-  "p": 0.373,
-  "p_night": 0.082
+  "p": 0.304,
+  "p_night": 0.044
  }
 }

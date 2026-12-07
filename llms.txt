@@ -1,0 +1,36 @@
+# 19 Degrees
+
+> A free, open site that tests claims about sharks, sea temperature and safety against public data, and updates itself every week. Bull shark bites in Australia happen where the sea is 19°C or warmer; the site tracks that line as the ocean warms.
+
+Updated 2026-12-07. Content is free to reuse with credit (CC BY 4.0); cite the page you use. Every answer links to the claims that test it, with data, method and limits.
+
+## Questions people search, answered
+
+- [How many shark attacks in Australia in 2026?](https://19-degrees.org/questions/how-many-shark-attacks-in-australia): 26 unprovoked bites from January to November 2026: 17 in NSW, 4 in WA, 2 each in Queensland and South Australia and 1 in Tasmania; two were fatal. The record runs to November, so bites since then aren't counted yet. (Evidence: Counted; Australia)
+- [How many shark attacks are there a year worldwide?](https://19-degrees.org/questions/how-many-shark-attacks-a-year): About 60 confirmed unprovoked bites a year. In 2025 there were 65, and 9 were fatal. (Evidence: Counted)
+- [Are shark attacks increasing?](https://19-degrees.org/questions/are-shark-attacks-increasing): Not in recent years. Confirmed unprovoked bites worldwide were 69 in 2023, 47 in 2024 and 65 in 2025, close to the 2020–2024 average of 61 a year. (Evidence: Counted)
+- [Are shark attacks rare?](https://19-degrees.org/questions/are-shark-attacks-rare): Yes. Worldwide, about 8 people a year die from unprovoked shark bites, while about 300,000 drown. (Evidence: Counted)
+- [Are shark attacks common in Australia?](https://19-degrees.org/questions/are-shark-attacks-common-in-australia): No. On Australia's coast, about 50 people drown for every shark death. (Evidence: Counted; Australia)
+- [Are sharks endangered?](https://19-degrees.org/questions/are-sharks-endangered): Many are. Bull sharks and great white sharks are listed as Vulnerable, and tiger sharks as Near Threatened. (Evidence: Counted)
+- [Was there a shark attack today?](https://19-degrees.org/questions/was-there-a-shark-attack-today): This site doesn't report incidents as they happen. For today's sightings, bites and beach closures, check the official source where you are, or ask the lifeguards on the beach. (Evidence: Official sources)
+- [Why are there so many sharks in Sydney?](https://19-degrees.org/questions/why-are-there-so-many-sharks-in-sydney): The sea off Sydney now stays warm enough for bull sharks for longer each year, and heavy rain draws them toward the coast. (Evidence: Some evidence; Australia)
+- [Why are there so many sharks in WA?](https://19-degrees.org/questions/why-are-there-so-many-sharks-in-wa): Recorded bites in WA have risen every decade, and almost half are white sharks. Why is only partly known. (Evidence: Some evidence; Australia)
+- [Where do bull sharks live?](https://19-degrees.org/questions/where-do-bull-sharks-live): In warm coastal water and far up rivers, on tropical and subtropical coasts worldwide. Off Mozambique and South Africa, and along the US Gulf and Atlantic coasts, they're found almost only in months when the sea is 19°C or warmer. (Evidence: Some evidence)
+- [When is shark season in Sydney?](https://19-degrees.org/questions/when-is-shark-season-in-sydney): For bull sharks, the water off Sydney is warm enough from about late September to early July. That's about seven weeks longer than in the 1980s. (Evidence: Some evidence; Australia)
+- [When is shark season in WA?](https://19-degrees.org/questions/when-is-shark-season-in-wa): There isn't a clear one. WA's bites come all year; around Perth, white shark bites cluster in spring. (Evidence: Early evidence; Australia)
+- [Are shark attacks increasing in Australia?](https://19-degrees.org/questions/are-shark-bites-increasing): In southern NSW, yes, and faster than the number of people living on the coast. Across Australia as a whole there's no steady climb. (Evidence: Some evidence; Australia)
+- [Is it safe to swim after heavy rain?](https://19-degrees.org/questions/is-it-safe-to-swim-after-heavy-rain): Better to wait. Official advice is to stay out of murky water after heavy rain, and most of the data points the same way. (Evidence: Some evidence)
+- [Do shark nets work?](https://19-degrees.org/questions/do-shark-nets-work): Not clear yet. The evidence is thin either way, but most of what the gear catches isn't one of the three sharks it targets. (Evidence: Early evidence)
+- [What time of day do sharks attack?](https://19-degrees.org/questions/what-time-of-day-do-sharks-attack): We can say when bites happen, not when the water is riskiest. That needs a count of people in the water by hour, which no one publishes. (Evidence: Not answered yet)
+
+## Main pages
+
+- [All questions](https://19-degrees.org/questions/): global and by country
+- [Research](https://19-degrees.org/research): every claim, its grade, data, method and history
+- [Story](https://19-degrees.org/story): the 19°C line explained with charts
+- [Safety](https://19-degrees.org/safety): what the evidence says about shark safety products and programs
+- [Open data](https://19-degrees.org/data/): the data files behind the charts
+- [Season and rain](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches
+- [Incidents](https://19-degrees.org/incidents/): news-reported incidents in context, without names
+- [Sources](https://19-degrees.org/sources): every data source and its license
+- [Answers as data](https://19-degrees.org/questions/answers.json)
