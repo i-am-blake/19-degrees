@@ -116,10 +116,8 @@ if "obis" in D:
     if A["bull"]["below"]: bad.append("C25: the page says no African bull shark detection was in a month below 19°C, but the data has one")
     W = D["obis"]["groups"].get("california", {}).get("white")
     if W:
-        for m in find("C25 white", r"Off California, ([\d,]+) days that tagged white sharks were detected \((\d+)–(\d+)\) all fell in months when the sea was below 19°C: the median ([\d.]+)°C, the warmest ([\d.]+)°C"):
-            check("C25 white sharks off California", (int(num(m[1])), int(m[2]), int(m[3]), float(m[4]), float(m[5])), (W["days"], W["y0"], W["y1"], W["median"], W["max"]))
-        for m in find("Story white sharks", r"Off California, all ([\d,]+) days that tagged white sharks were detected \((\d+)–(\d+)\) fell in months below 19°C, the median ([\d.]+)°C"):
-            check("Story white sharks off California", (int(num(m[1])), int(m[2]), int(m[3]), float(m[4])), (W["days"], W["y0"], W["y1"], W["median"]))
+        for m in find("C25 white", r"Off California, all ([\d,]+) days that tagged white sharks were detected \((\d+)–(\d+)\) fell in months below 19°C \(median ([\d.]+)°C\)\. But the sea there is below 19°C in (\d+)% of months"):
+            check("C25 white sharks off California", (int(num(m[1])), int(m[2]), int(m[3]), float(m[4]), int(m[5])), (W["days"], W["y0"], W["y1"], W["median"], W["cell_months_below_pct"]))
         if W["below"] != W["days"]: bad.append("C25: the page says every California white shark detection day was in a month below 19°C, but the data has one at 19°C or warmer")
 
 # Water on the day, time of day and the moon, when present
