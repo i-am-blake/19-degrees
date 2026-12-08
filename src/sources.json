@@ -282,6 +282,20 @@
      "license": "CC BY 4.0"
     },
     {
+     "name": "Smithsonian bull shark tracking, US Atlantic coast",
+     "url": "https://doi.org/10.15468/dl.89svam",
+     "from": "Smithsonian Environmental Research Center (M. Ogburn), via the Ocean Tracking Network and GBIF. Cite: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.89svam",
+     "used_for": "Tagged bull sharks, 2016 to 2025; claim C25",
+     "license": "CC BY 4.0"
+    },
+    {
+     "name": "Stanford white shark tracking, California",
+     "url": "https://doi.org/10.15468/dl.txb7p4",
+     "from": "Stanford University tagging, via the Ocean Tracking Network and GBIF. Cite: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.txb7p4",
+     "used_for": "Tagged white sharks off California, 2006 to 2024; claim C25 and the Story",
+     "license": "CC BY 4.0"
+    },
+    {
      "name": "Bull shark temperature tags, Breede River",
      "url": "https://doi.org/10.5061/dryad.xd2547dn1",
      "from": "Lubitz et al. (2024), Nature Climate Change, via Dryad",
