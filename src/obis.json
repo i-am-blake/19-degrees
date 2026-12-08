@@ -1,5 +1,5 @@
 {
- "fingerprint": "b52175fbf8b6fbf3",
+ "fingerprint": "60399b17c8a63e61",
  "groups": {
   "africa": {
    "bull": {
@@ -7,6 +7,8 @@
     "below": 0,
     "pct_warm": 100.0,
     "min": 19.7,
+    "max": 28.9,
+    "median": 26.1,
     "cells": 16,
     "y0": 2012,
     "y1": 2022,
@@ -19,6 +21,8 @@
     "below": 0,
     "pct_warm": 100.0,
     "min": 19.3,
+    "max": 27.9,
+    "median": 24.2,
     "cells": 8,
     "y0": 2014,
     "y1": 2022,
@@ -29,15 +33,17 @@
   },
   "us": {
    "bull": {
-    "days": 3369,
+    "days": 4030,
     "below": 6,
-    "pct_warm": 99.8,
+    "pct_warm": 99.9,
     "min": 16.5,
-    "cells": 80,
+    "max": 32.4,
+    "median": 26.1,
+    "cells": 81,
     "y0": 1953,
     "y1": 2026,
-    "cell_months": 73440,
-    "cell_months_below": 8044,
+    "cell_months": 74358,
+    "cell_months_below": 8138,
     "cell_months_below_pct": 11
    },
    "tiger": {
@@ -45,12 +51,30 @@
     "below": 49,
     "pct_warm": 94.3,
     "min": 11.6,
+    "max": 31.3,
+    "median": 24.7,
     "cells": 141,
     "y0": 1950,
     "y1": 2026,
     "cell_months": 129438,
     "cell_months_below": 20278,
     "cell_months_below_pct": 16
+   }
+  },
+  "california": {
+   "white": {
+    "days": 760,
+    "below": 760,
+    "pct_warm": 0.0,
+    "min": 8.1,
+    "max": 17.9,
+    "median": 14.0,
+    "cells": 13,
+    "y0": 2006,
+    "y1": 2024,
+    "cell_months": 11934,
+    "cell_months_below": 11866,
+    "cell_months_below_pct": 99
    }
   }
  }
