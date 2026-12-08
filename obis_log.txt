@@ -1,5 +1,5 @@
 ponta_do_ouro: 10419 records
-us_east_gulf bull: 133924 records
+us_east_gulf bull: 135466 records
 us_east_gulf tiger: 1377 records
 us_east_gulf white: 343 records
 us_west bull: 0 records
