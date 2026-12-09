@@ -5,7 +5,7 @@ Stages: Open -> Not testable yet -> First look -> Early result -> Supported -> S
                         direction and p: supports it (predicted direction, p < 0.05), leans toward it (predicted direction,
                         p < 0.20), no clear link (p >= 0.20 or tests disagree), points the other way (opposite, p < 0.05).
   Main test and checks  the claim's main test sets the verdict; further tests can lower it (supports -> leans) but never raise it.
-  Evidence tiers        each tested claim names the kind of data it rests on (EVID below): 1 measured at the shark,
+  Evidence tiers        each tested claim names the kind of data it rests on (EVID below): 0 sea records (for claims about the sea itself), 1 measured at the shark,
                         2 tracked by tag (detections on fixed receivers), 3 catch or survey with effort recorded, 4 stand-in, 5 no denominator
                         (bites, incidents, sightings), 6 projection. Tiers 4 to 6 reach "leans toward it" at most, and
                         "leans the other way" at most when the claim is about sharks rather than the records themselves.
@@ -113,6 +113,11 @@ def g_c30(D):  # nursery: later departure in warmer seasons (main test); more wi
 def g_c31(D):  # seal colonies: incidents within 25 km rise faster after a colony forms than far away (main); 50 km (check)
     c = D.get("newdata", {}).get("c31")
     return c and down(V(c["main"]["ratio"] > 1, c["main"]["p"]), c["check"]["ratio"] > 1)
+def g_c47(D):  # the yearly half-year 19C line moves toward the pole on both the US Atlantic and southeast African coasts
+    c = D.get("lines")
+    if not c: return None
+    u, a = c["US Atlantic"], c["Southeast Africa"]
+    return V(u["trend_km_decade"] > 0 and a["trend_km_decade"] > 0, max(u["p"], a["p"]))
 def g_c45(D): c = D["newclaims"]["c45"]; return V(c["late"]["pct"] > c["early"]["pct"], c["p"])
 def g_c46(D):  # the share must be over half in the full record (main test) and in the last 10 years (check)
     c = D["newclaims"]["c46"]; return down(V(c["all"]["pct_other"] > 50, c["all"]["p"]), c["recent"]["pct_other"] > 50)
@@ -138,13 +143,13 @@ FIXED = {"c4": "look", "c32": "look", "c7": "look", "c8": "nt", "c9": "look", "c
          **{c: "open" for c in ("c10", "c11", "c12", "c13", "c14", "c15", "c17", "c27", "c36", "c38", "c39", "c40", "c41")}, "c42": "look"}
 TESTS = {"c1": g_c1, "c3": g_c3, "c5": g_c5, "c6": g_c6, "c16": g_c16, "c18": g_c18, "c19": g_c19,
          "c23": g_c23, "c24": g_c24, "c25": g_c25, "c26": g_c26, "c28": g_c28, "c29": g_c29, "c43": g_c43,
-         "c44": g_c44, "c45": g_c45, "c30": g_c30, "c31": g_c31, "c46": g_c46, "c33": g_c33, "c34": g_c34, "c35": g_c35}
+         "c44": g_c44, "c45": g_c45, "c30": g_c30, "c31": g_c31, "c47": g_c47, "c46": g_c46, "c33": g_c33, "c34": g_c34, "c35": g_c35}
 
 # Evidence tiers: what kind of data a result rests on, strongest first. The strongest tier a claim has sets how high its
 # grade can go: tiers 1 and 2 up to Strong, tier 3 up to Supported, tiers 4 to 6 no higher than "leans toward it".
-TIER = {1: "measured at the shark", 2: "tracked by tag", 3: "catch or survey with effort recorded",
+TIER = {0: "sea records", 1: "measured at the shark", 2: "tracked by tag", 3: "catch or survey with effort recorded",
         4: "stand-in", 5: "no denominator", 6: "projection"}
-CEILING = {1: "Strong", 2: "Strong", 3: "Supported", 4: 'Early result: leans toward it', 5: 'Early result: leans toward it', 6: 'Early result: leans toward it'}
+CEILING = {0: "Supported", 1: "Strong", 2: "Strong", 3: "Supported", 4: 'Early result: leans toward it', 5: 'Early result: leans toward it', 6: 'Early result: leans toward it'}
 BITES = "Bite records, which follow where and when people are in the water"
 EVID = {
  "c1": ((3, 4), lambda D: "Published catch per unit of effort (Banaghan et al. 2025). This site's own figure is share of catch, a stand-in."),
@@ -161,6 +166,7 @@ EVID = {
  "c28": ((3, 5), lambda D: BITES + ", against rainfall (main test). Queensland shark-control catches against river flow (check)."),
  "c29": ((5,), lambda D: "Incident records against upwelling strength."),
  "c44": ((5,), lambda D: "Bite records with the outcome (injured or died) and, for most injured victims, how severe the wound was. More minor bites are recorded now than decades ago, so the check sets them aside."),
+ "c47": ((0,), lambda D: "Monthly sea surface temperature on a 1° grid (HadISST) along three coasts, 1950 to " + str(D["lines"]["US Atlantic"]["y1"]) + ". Yearly values follow each other, so the p-values are optimistic."),
  "c30": ((2,), lambda D: f'{D["newdata"]["c30"]["sharks"]} young white sharks tracked through {D["newdata"]["c30"]["n"]} full seasons on listening stations off southern California (Logan et al. 2024).'),
  "c31": ((5,), lambda D: "Incident records near and far from new elephant seal colonies, with no count of people in the water; fewer people swim near protected colonies."),
  "c45": ((5,), lambda D: "Hawaii's incident records by month, with no count of people in the water."),

@@ -216,6 +216,15 @@ def smartC16(D):
     peak = sorted(range(12), key=lambda i: -mo[i])[:3]
     return (f'Drumline check (first look): the {s["bull_total"]} bull sharks caught on NSW SMART drumlines from 2020 to 2025 came between {MON[min(on, key=lambda i: (i - 10) % 12)]} and '
             f'{MON[max(on, key=lambda i: (i - 10) % 12)]}, most in {", ".join(MON[i] for i in sorted(peak)[:-1])} and {MON[sorted(peak)[-1]]}. From the Central Coast south, the drumlines caught {b["south"]["bull"]}: {sb}. ({SMARTL}.)')
+def linesC47(D):
+    c = D["lines"]; u, a, e = c["US Atlantic"], c["Southeast Africa"], c["Eastern Australia"]
+    one = lambda name, x: f'{name}, {x["shift_km"]} km ({x["warm_end"]} toward {x["cool_end"]})'
+    return (f'{vd("c47", D)}. In HadISST\'s monthly sea temperature, the half-year 19°C line moved toward the pole along all three coasts between 1950–79 and '
+            f'2015–{str(u["y1"])[2:]}, measured along the coast: ' + one("southeast Africa", a) + "; " + one("eastern Australia", e) + "; " + one("the US Atlantic", u)
+            + f'. The yearly trend is clear for both test coasts ({pf(max(u["p"], a["p"]))}), but the US line barely moves: it sits near Cape Hatteras, where the Gulf Stream turns away from the coast. '
+            f'In {a["capped"]} of {a["years"]} years the whole African coast stayed warm for half the year, so its shift is understated. '
+            'The grid is 1° (about 100 km), coarse near the coast, and yearly values follow each other, so the p-values are optimistic. '
+            f'({A("https://www.metoffice.gov.uk/hadobs/hadisst/", "HadISST")}, Met Office Hadley Centre.)')
 def juvC30(D):
     if "newdata" in D and "c30" in D["newdata"]: return nurC30(D)
     j = D["imos"]["c30"]
@@ -403,7 +412,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "qldC6": (qldC6, ("tigerqld",)), "wkC18": (wkC18, ("exposure", "beachday")), "whaleC5": (whaleC5, ("whales",)),
          "whitecoolC5": (whitecoolC5, ("whitecool",)), "chlC4": (chlC4, ("chlorophyll",)), "tideC24": (tideC24, ("tides",)),
          "tigerC28": (tigerC28, ("tigerqld", "tigerrain")), "upC29": (upC29, ("upwelling",)),
-         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)), "sealC31": (sealC31, ("newdata",)), "smartC1": (smartC1, ("newdata",)), "smartC16": (smartC16, ("newdata",)),
+         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)), "sealC31": (sealC31, ("newdata",)), "linesC47": (linesC47, ("lines",)), "smartC1": (smartC1, ("newdata",)), "smartC16": (smartC16, ("newdata",)),
          "shareC1": (shareC1, ("catchshare",)), "projC3": (projC3, ("proj",)),
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
@@ -508,7 +517,7 @@ QUESTION = {
  "c1": "How far south should shark safety reach?", "c3": "Will Victoria need to plan for bull sharks?",
  "c4": "Does shark season now run into autumn?", "c5": "When do white sharks pass the north coast?",
  "c29": "Can an ocean forecast flag white shark days?", "c30": "When do young white sharks arrive at Stockton Beach?",
- "c31": "Do seal colonies need extra shark watch?", "c16": "When does bull shark season end?",
+ "c31": "Do seal colonies need extra shark watch?", "c47": "Is the 19°C line moving on other coasts too?", "c16": "When does bull shark season end?",
  "c22": "Does the 19°C rule work in other countries?", "c25": "Do tagged sharks follow the 19°C rule too?",
  "c23": "When and where do white sharks gather in California?", "c38": "More bull sharks, or the same sharks moving south?",
  "c42": "Is the whole ocean moving south, not just sharks?", "c43": "Do bull sharks stay in rivers through winter?",
