@@ -292,8 +292,22 @@
      "name": "Stanford white shark tracking, California",
      "url": "https://doi.org/10.15468/dl.txb7p4",
      "from": "Stanford University tagging, via the Ocean Tracking Network and GBIF. Cite: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.txb7p4",
-     "used_for": "Tagged white sharks off California, 2006 to 2024; claim C25 and the Story",
+     "used_for": "Tagged white sharks off California, 2006 to 2024; claim C25",
      "license": "CC BY 4.0"
+    },
+    {
+     "name": "Young white shark tracking, southern California",
+     "url": "https://doi.org/10.5061/dryad.stqjq2cbz",
+     "from": "Logan, R. K. (2024), Data from: Long-term tracking captures the timing of ontogenetic niche shifts in Northeast Pacific white sharks, Dryad. Paper: Logan, R. K. et al. (2024), Ecosphere 15(10), doi:10.1002/ecs2.70034",
+     "used_for": "Daily presence of 27 young white sharks, 2010 to 2023; claim C30",
+     "license": "CC0 1.0"
+    },
+    {
+     "name": "NSW SMART drumline annual reports",
+     "url": "https://www.sharksmart.nsw.gov.au/technology-trials-and-research/smart-drumlines",
+     "from": "NSW Department of Primary Industries and Regional Development, reports for 2020–21 (Ballina to Evans Head) and 2021–22 to 2024–25. This site lists each bull, tiger and white shark capture's month and area from the reports' capture lists",
+     "used_for": "Bull sharks among drumline catches by stretch of coast; claims C1 and C16",
+     "license": "No licence stated; only counts derived by this site are published, cited to the reports"
     },
     {
      "name": "Bull shark temperature tags, Breede River",

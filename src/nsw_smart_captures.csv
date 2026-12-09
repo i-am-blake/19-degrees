@@ -1,0 +1,1998 @@
+report,year,month,species,area,lat
+2022-23,2022,7,white,Kingscliff,-28.26
+2022-23,2022,8,white,Kingscliff,-28.26
+2022-23,2023,4,tiger,Kingscliff,-28.26
+2022-23,2022,7,white,Cabarita,-28.33
+2022-23,2022,8,tiger,Cabarita,-28.33
+2022-23,2022,11,white,Cabarita,-28.33
+2022-23,2022,8,tiger,Kingscliff,-28.26
+2022-23,2022,9,tiger,Cabarita,-28.33
+2022-23,2022,10,white,Cabarita,-28.33
+2022-23,2022,8,white,Lennox,-28.79
+2022-23,2022,8,white,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2023,1,bull,Lennox,-28.79
+2022-23,2023,1,bull,Lennox,-28.79
+2022-23,2022,8,tiger,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2023,2,tiger,Lennox,-28.79
+2022-23,2022,7,white,Lennox,-28.79
+2022-23,2022,10,white,Lennox,-28.79
+2022-23,2022,11,tiger,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2023,1,bull,Lennox,-28.79
+2022-23,2022,8,white,Ballina,-28.86
+2022-23,2022,8,white,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2022,9,white,Lennox,-28.79
+2022-23,2022,10,white,Lennox,-28.79
+2022-23,2022,11,white,Lennox,-28.79
+2022-23,2022,12,white,Lennox,-28.79
+2022-23,2023,3,tiger,Lennox,-28.79
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,8,white,Evans,-29.11
+2022-23,2022,8,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,12,bull,Evans,-29.11
+2022-23,2023,2,bull,Evans,-29.11
+2022-23,2023,2,tiger,Evans,-29.11
+2022-23,2023,2,tiger,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2022,11,white,Evans,-29.11
+2022-23,2022,11,white,Evans,-29.11
+2022-23,2022,11,white,Evans,-29.11
+2022-23,2023,3,bull,Evans,-29.11
+2022-23,2023,4,tiger,Evans,-29.11
+2022-23,2023,6,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,white,Evans,-29.11
+2022-23,2022,7,bull,Evans,-29.11
+2022-23,2022,8,white,Evans,-29.11
+2022-23,2022,8,white,Evans,-29.11
+2022-23,2022,8,tiger,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,9,white,Evans,-29.11
+2022-23,2022,10,white,Evans,-29.11
+2022-23,2023,1,bull,Evans,-29.11
+2022-23,2023,2,tiger,Evans,-29.11
+2022-23,2023,2,tiger,Evans,-29.11
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2022,9,white,Yamba,-29.44
+2022-23,2022,9,white,Yamba,-29.44
+2022-23,2022,11,white,Yamba,-29.44
+2022-23,2023,3,bull,Yamba,-29.44
+2022-23,2023,5,bull,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,10,white,Yamba,-29.44
+2022-23,2023,1,tiger,Yamba,-29.44
+2022-23,2023,4,bull,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2023,2,tiger,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2023,5,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2022,9,white,Yamba,-29.44
+2022-23,2022,10,white,Yamba,-29.44
+2022-23,2022,12,bull,Yamba,-29.44
+2022-23,2023,2,bull,Yamba,-29.44
+2022-23,2023,3,white,Yamba,-29.44
+2022-23,2023,4,bull,Yamba,-29.44
+2022-23,2023,6,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2023,1,bull,Yamba,-29.44
+2022-23,2023,3,bull,Yamba,-29.44
+2022-23,2023,4,bull,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,7,white,Yamba,-29.44
+2022-23,2022,8,white,Yamba,-29.44
+2022-23,2022,10,white,Yamba,-29.44
+2022-23,2022,10,white,Yamba,-29.44
+2022-23,2022,11,bull,Yamba,-29.44
+2022-23,2022,12,bull,Yamba,-29.44
+2022-23,2022,12,white,Yamba,-29.44
+2022-23,2023,1,bull,Yamba,-29.44
+2022-23,2023,2,bull,Yamba,-29.44
+2022-23,2023,3,bull,Yamba,-29.44
+2022-23,2023,3,bull,Yamba,-29.44
+2022-23,2023,5,white,Yamba,-29.44
+2022-23,2023,6,white,Yamba,-29.44
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,tiger,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,11,white,Coffs,-30.3
+2022-23,2022,12,tiger,Coffs,-30.3
+2022-23,2022,12,tiger,Coffs,-30.3
+2022-23,2023,1,tiger,Coffs,-30.3
+2022-23,2023,1,tiger,Coffs,-30.3
+2022-23,2023,1,tiger,Coffs,-30.3
+2022-23,2023,2,tiger,Coffs,-30.3
+2022-23,2023,2,tiger,Coffs,-30.3
+2022-23,2023,2,tiger,Coffs,-30.3
+2022-23,2023,3,tiger,Coffs,-30.3
+2022-23,2023,5,tiger,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,8,tiger,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,11,tiger,Coffs,-30.3
+2022-23,2023,1,tiger,Coffs,-30.3
+2022-23,2023,2,tiger,Coffs,-30.3
+2022-23,2023,3,tiger,Coffs,-30.3
+2022-23,2023,3,white,Coffs,-30.3
+2022-23,2023,3,tiger,Coffs,-30.3
+2022-23,2023,4,tiger,Coffs,-30.3
+2022-23,2023,5,tiger,Coffs,-30.3
+2022-23,2023,6,tiger,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,9,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,12,bull,Coffs,-30.3
+2022-23,2022,12,tiger,Coffs,-30.3
+2022-23,2023,3,tiger,Coffs,-30.3
+2022-23,2023,6,tiger,Coffs,-30.3
+2022-23,2023,6,tiger,Coffs,-30.3
+2022-23,2022,7,white,Coffs,-30.3
+2022-23,2022,7,tiger,Coffs,-30.3
+2022-23,2022,8,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,10,white,Coffs,-30.3
+2022-23,2022,11,tiger,Coffs,-30.3
+2022-23,2022,11,white,Coffs,-30.3
+2022-23,2022,11,bull,Coffs,-30.3
+2022-23,2022,12,tiger,Coffs,-30.3
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,11,white,Port Macquarie,-31.43
+2022-23,2022,11,tiger,Port Macquarie,-31.43
+2022-23,2022,12,tiger,Port Macquarie,-31.43
+2022-23,2023,2,bull,Port Macquarie,-31.43
+2022-23,2023,2,tiger,Port Macquarie,-31.43
+2022-23,2023,2,tiger,Port Macquarie,-31.43
+2022-23,2023,3,tiger,Port Macquarie,-31.43
+2022-23,2023,4,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,tiger,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,10,tiger,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,12,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,tiger,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,12,tiger,Port Macquarie,-31.43
+2022-23,2022,12,tiger,Port Macquarie,-31.43
+2022-23,2023,2,white,Port Macquarie,-31.43
+2022-23,2023,6,tiger,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,11,white,Port Macquarie,-31.43
+2022-23,2022,12,white,Port Macquarie,-31.43
+2022-23,2023,3,bull,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,11,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,9,tiger,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,11,white,Port Macquarie,-31.43
+2022-23,2022,12,tiger,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,8,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,9,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,10,white,Port Macquarie,-31.43
+2022-23,2022,11,tiger,Port Macquarie,-31.43
+2022-23,2023,2,bull,Port Macquarie,-31.43
+2022-23,2023,2,tiger,Port Macquarie,-31.43
+2022-23,2023,3,white,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2023,6,tiger,Port Macquarie,-31.43
+2022-23,2023,6,white,Port Macquarie,-31.43
+2022-23,2022,7,white,Tuncurry,-32.17
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2022,12,tiger,Forster,-32.18
+2022-23,2023,1,bull,Forster,-32.18
+2022-23,2023,4,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2022,11,white,Forster,-32.18
+2022-23,2022,12,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2022,7,white,Forster,-32.18
+2022-23,2022,7,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2022,10,white,Forster,-32.18
+2022-23,2023,3,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2022,7,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2022,9,white,Forster,-32.18
+2022-23,2023,1,white,Forster,-32.18
+2022-23,2023,5,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2022,7,white,Forster,-32.18
+2022-23,2022,8,tiger,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2023,1,white,Forster,-32.18
+2022-23,2023,4,white,Forster,-32.18
+2022-23,2023,6,white,Forster,-32.18
+2022-23,2022,8,white,Forster,-32.18
+2022-23,2022,7,white,Newcastle,-32.93
+2022-23,2022,10,white,Newcastle,-32.93
+2022-23,2023,6,white,Newcastle,-32.93
+2022-23,2023,1,tiger,Newcastle,-32.93
+2022-23,2022,8,white,Newcastle,-32.93
+2022-23,2022,7,white,Newcastle,-32.93
+2022-23,2023,1,tiger,Newcastle,-32.93
+2022-23,2022,7,white,Newcastle,-32.93
+2022-23,2022,10,white,Newcastle,-32.93
+2022-23,2022,12,tiger,Newcastle,-32.93
+2022-23,2023,1,tiger,Newcastle,-32.93
+2022-23,2023,6,white,Newcastle,-32.93
+2022-23,2022,9,white,Lake Macquarie,-33.08
+2022-23,2023,2,tiger,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,11,white,Lake Macquarie,-33.08
+2022-23,2023,1,tiger,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,11,tiger,Lake Macquarie,-33.08
+2022-23,2023,5,white,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,9,white,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,7,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,8,white,Lake Macquarie,-33.08
+2022-23,2022,9,white,Lake Macquarie,-33.08
+2022-23,2022,9,white,Lake Macquarie,-33.08
+2022-23,2022,9,white,Lake Macquarie,-33.08
+2022-23,2022,11,white,Lake Macquarie,-33.08
+2022-23,2022,11,white,Lake Macquarie,-33.08
+2022-23,2023,1,white,Lake Macquarie,-33.08
+2022-23,2023,1,tiger,Lake Macquarie,-33.08
+2022-23,2023,1,tiger,Lake Macquarie,-33.08
+2022-23,2022,9,white,Central Coast,-33.35
+2022-23,2022,8,tiger,Central Coast,-33.35
+2022-23,2023,1,tiger,Central Coast,-33.35
+2022-23,2023,5,tiger,Central Coast,-33.35
+2022-23,2023,6,white,Central Coast,-33.35
+2022-23,2023,3,tiger,Central Coast,-33.35
+2022-23,2023,1,tiger,Central Coast,-33.35
+2022-23,2022,7,white,Central Coast,-33.35
+2022-23,2022,11,white,Central Coast,-33.35
+2022-23,2022,8,white,Central Coast,-33.35
+2022-23,2022,11,white,Central Coast,-33.35
+2022-23,2023,1,tiger,Central Coast,-33.35
+2022-23,2023,2,tiger,Central Coast,-33.35
+2022-23,2023,3,tiger,Central Coast,-33.35
+2022-23,2023,6,white,Central Coast,-33.35
+2022-23,2023,1,tiger,Barrenjoey,-33.58
+2022-23,2023,1,tiger,Barrenjoey,-33.58
+2022-23,2023,1,tiger,Barrenjoey,-33.58
+2022-23,2023,4,tiger,Barrenjoey,-33.58
+2022-23,2023,3,tiger,Barrenjoey,-33.58
+2022-23,2023,2,tiger,Barrenjoey,-33.58
+2022-23,2023,3,tiger,Barrenjoey,-33.58
+2022-23,2023,1,tiger,Manly,-33.8
+2022-23,2023,4,tiger,Manly,-33.8
+2022-23,2023,1,tiger,Manly,-33.8
+2022-23,2023,3,tiger,Manly,-33.8
+2022-23,2022,10,tiger,Manly,-33.8
+2022-23,2022,10,white,Manly,-33.8
+2022-23,2023,3,tiger,Manly,-33.8
+2022-23,2022,7,white,Bondi,-33.89
+2022-23,2022,8,tiger,Bondi,-33.89
+2022-23,2022,11,white,Bondi,-33.89
+2022-23,2022,12,tiger,Bondi,-33.89
+2022-23,2023,2,tiger,Bondi,-33.89
+2022-23,2022,8,tiger,Bondi,-33.89
+2022-23,2023,1,tiger,Bondi,-33.89
+2022-23,2023,1,tiger,Bondi,-33.89
+2022-23,2022,9,white,Bondi,-33.89
+2022-23,2023,1,tiger,Bondi,-33.89
+2022-23,2022,11,white,Sutherland,-34.05
+2022-23,2022,12,tiger,Sutherland,-34.05
+2022-23,2022,7,white,Sutherland,-34.05
+2022-23,2023,1,tiger,Sutherland,-34.05
+2022-23,2023,2,tiger,Sutherland,-34.05
+2022-23,2023,2,tiger,Sutherland,-34.05
+2022-23,2023,1,tiger,Cronulla,-34.05
+2022-23,2023,1,tiger,Cronulla,-34.05
+2022-23,2023,2,tiger,Cronulla,-34.05
+2022-23,2023,4,tiger,Cronulla,-34.05
+2022-23,2022,12,white,Shellharbour,-34.58
+2022-23,2023,1,tiger,Shellharbour,-34.58
+2022-23,2023,1,tiger,Shellharbour,-34.58
+2022-23,2022,7,white,Shellharbour,-34.58
+2022-23,2023,2,tiger,Shellharbour,-34.58
+2022-23,2022,10,white,Shellharbour,-34.58
+2022-23,2023,1,tiger,Shellharbour,-34.58
+2022-23,2023,6,white,Shellharbour,-34.58
+2022-23,2022,8,white,Kiama,-34.67
+2022-23,2022,8,white,Kiama,-34.67
+2022-23,2023,1,tiger,Kiama,-34.67
+2022-23,2023,3,tiger,Kiama,-34.67
+2022-23,2023,6,white,Kiama,-34.67
+2022-23,2023,6,white,Kiama,-34.67
+2022-23,2022,9,white,Kiama,-34.67
+2022-23,2023,2,tiger,Eurobodalla,-35.9
+2022-23,2023,6,tiger,Eurobodalla,-35.9
+2022-23,2023,2,tiger,Eurobodalla,-35.9
+2022-23,2023,5,white,Eurobodalla,-35.9
+2022-23,2023,6,white,Eurobodalla,-35.9
+2022-23,2023,6,white,Eurobodalla,-35.9
+2022-23,2022,8,white,Merimbula,-36.9
+2022-23,2022,12,white,Merimbula,-36.9
+2022-23,2023,1,white,Merimbula,-36.9
+2022-23,2023,2,tiger,Merimbula,-36.9
+2022-23,2023,2,white,Merimbula,-36.9
+2022-23,2023,2,white,Merimbula,-36.9
+2022-23,2023,4,tiger,Merimbula,-36.9
+2022-23,2023,5,white,Merimbula,-36.9
+2022-23,2023,1,white,Merimbula,-36.9
+2022-23,2023,2,tiger,Merimbula,-36.9
+2022-23,2023,4,white,Merimbula,-36.9
+2022-23,2023,4,white,Merimbula,-36.9
+2022-23,2023,4,white,Merimbula,-36.9
+2022-23,2022,9,white,Merimbula,-36.9
+2022-23,2023,2,tiger,Merimbula,-36.9
+2022-23,2023,3,white,Merimbula,-36.9
+2022-23,2023,3,tiger,Merimbula,-36.9
+2022-23,2023,5,white,Merimbula,-36.9
+2022-23,2023,6,white,Merimbula,-36.9
+2022-23,2022,12,white,Merimbula,-36.9
+2022-23,2023,2,tiger,Merimbula,-36.9
+2023-24,2023,7,white,Ballina,-28.86
+2023-24,2023,12,tiger,Ballina,-28.86
+2023-24,2023,7,white,Ballina,-28.86
+2023-24,2024,6,tiger,Ballina,-28.86
+2023-24,2024,6,tiger,Ballina,-28.86
+2023-24,2023,7,white,Ballina,-28.86
+2023-24,2023,8,white,Ballina,-28.86
+2023-24,2023,12,white,Ballina,-28.86
+2023-24,2024,2,bull,Ballina,-28.86
+2023-24,2024,3,bull,Ballina,-28.86
+2023-24,2024,4,bull,Ballina,-28.86
+2023-24,2023,7,bull,Ballina,-28.86
+2023-24,2023,8,white,Ballina,-28.86
+2023-24,2023,11,white,Ballina,-28.86
+2023-24,2024,2,bull,Ballina,-28.86
+2023-24,2023,7,tiger,Ballina,-28.86
+2023-24,2023,9,tiger,Ballina,-28.86
+2023-24,2023,9,white,Ballina,-28.86
+2023-24,2023,9,white,Ballina,-28.86
+2023-24,2023,10,white,Ballina,-28.86
+2023-24,2023,11,tiger,Ballina,-28.86
+2023-24,2023,11,white,Ballina,-28.86
+2023-24,2024,5,white,Ballina,-28.86
+2023-24,2024,6,white,Ballina,-28.86
+2023-24,2023,7,tiger,Ballina,-28.86
+2023-24,2023,7,tiger,Ballina,-28.86
+2023-24,2023,11,white,Ballina,-28.86
+2023-24,2024,3,tiger,Ballina,-28.86
+2023-24,2024,4,bull,Ballina,-28.86
+2023-24,2024,6,tiger,Ballina,-28.86
+2023-24,2023,7,white,Ballina,-28.86
+2023-24,2023,7,white,Ballina,-28.86
+2023-24,2023,10,white,Ballina,-28.86
+2023-24,2024,1,bull,Ballina,-28.86
+2023-24,2024,2,bull,Ballina,-28.86
+2023-24,2024,3,tiger,Barrenjoey,-33.58
+2023-24,2024,6,white,Barrenjoey,-33.58
+2023-24,2024,6,tiger,Barrenjoey,-33.58
+2023-24,2023,7,tiger,Barrenjoey,-33.58
+2023-24,2023,10,white,Barrenjoey,-33.58
+2023-24,2024,1,tiger,Barrenjoey,-33.58
+2023-24,2023,8,white,Central Coast,-33.35
+2023-24,2024,1,tiger,Central Coast,-33.35
+2023-24,2023,8,white,Central Coast,-33.35
+2023-24,2024,1,tiger,Central Coast,-33.35
+2023-24,2024,5,white,Central Coast,-33.35
+2023-24,2023,10,white,Central Coast,-33.35
+2023-24,2024,5,white,Central Coast,-33.35
+2023-24,2024,6,white,Central Coast,-33.35
+2023-24,2023,8,tiger,Central Coast,-33.35
+2023-24,2023,10,white,Central Coast,-33.35
+2023-24,2024,1,tiger,Central Coast,-33.35
+2023-24,2024,6,bull,Central Coast,-33.35
+2023-24,2023,7,white,Coffs,-30.3
+2023-24,2023,7,white,Coffs,-30.3
+2023-24,2023,7,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,10,white,Coffs,-30.3
+2023-24,2024,1,tiger,Coffs,-30.3
+2023-24,2024,2,tiger,Coffs,-30.3
+2023-24,2024,2,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2023,11,white,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2023,8,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,10,white,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2023,8,white,Coffs,-30.3
+2023-24,2023,8,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2024,5,white,Coffs,-30.3
+2023-24,2024,5,white,Coffs,-30.3
+2023-24,2024,6,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2024,5,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2023,9,tiger,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,9,white,Coffs,-30.3
+2023-24,2023,12,white,Coffs,-30.3
+2023-24,2023,12,white,Coffs,-30.3
+2023-24,2024,1,white,Coffs,-30.3
+2023-24,2024,5,tiger,Coffs,-30.3
+2023-24,2024,5,tiger,Coffs,-30.3
+2023-24,2024,6,tiger,Coffs,-30.3
+2023-24,2024,2,tiger,Eurobodalla,-35.9
+2023-24,2024,5,white,Eurobodalla,-35.9
+2023-24,2024,5,white,Eurobodalla,-35.9
+2023-24,2023,8,white,Eurobodalla,-35.9
+2023-24,2023,9,white,Eurobodalla,-35.9
+2023-24,2024,5,white,Eurobodalla,-35.9
+2023-24,2023,10,white,Eurobodalla,-35.9
+2023-24,2023,11,white,Eurobodalla,-35.9
+2023-24,2023,8,white,Eurobodalla,-35.9
+2023-24,2023,9,white,Eurobodalla,-35.9
+2023-24,2024,3,tiger,Eurobodalla,-35.9
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,10,white,Evans,-29.11
+2023-24,2023,11,white,Evans,-29.11
+2023-24,2023,11,white,Evans,-29.11
+2023-24,2024,5,tiger,Evans,-29.11
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,10,white,Evans,-29.11
+2023-24,2023,11,white,Evans,-29.11
+2023-24,2023,11,white,Evans,-29.11
+2023-24,2024,3,tiger,Evans,-29.11
+2023-24,2024,6,tiger,Evans,-29.11
+2023-24,2023,7,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,8,white,Evans,-29.11
+2023-24,2023,9,tiger,Evans,-29.11
+2023-24,2023,9,white,Evans,-29.11
+2023-24,2023,11,white,Evans,-29.11
+2023-24,2023,12,white,Evans,-29.11
+2023-24,2024,2,tiger,Evans,-29.11
+2023-24,2024,4,white,Evans,-29.11
+2023-24,2024,6,white,Evans,-29.11
+2023-24,2024,6,white,Evans,-29.11
+2023-24,2023,10,white,Evans,-29.11
+2023-24,2024,4,white,Evans,-29.11
+2023-24,2024,6,tiger,Evans,-29.11
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2024,1,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,10,white,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,8,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,10,tiger,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2024,2,tiger,Forster,-32.18
+2023-24,2024,5,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2023,12,white,Forster,-32.18
+2023-24,2024,6,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,7,white,Forster,-32.18
+2023-24,2023,8,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,9,white,Forster,-32.18
+2023-24,2023,10,white,Forster,-32.18
+2023-24,2023,10,white,Forster,-32.18
+2023-24,2023,10,white,Forster,-32.18
+2023-24,2023,11,white,Forster,-32.18
+2023-24,2023,12,white,Forster,-32.18
+2023-24,2024,1,white,Forster,-32.18
+2023-24,2024,3,bull,Forster,-32.18
+2023-24,2024,4,tiger,Forster,-32.18
+2023-24,2024,5,white,Forster,-32.18
+2023-24,2024,5,white,Forster,-32.18
+2023-24,2024,6,white,Forster,-32.18
+2023-24,2024,6,white,Forster,-32.18
+2023-24,2024,6,white,Forster,-32.18
+2023-24,2024,1,tiger,Kiama,-34.67
+2023-24,2024,2,tiger,Kiama,-34.67
+2023-24,2024,5,white,Kiama,-34.67
+2023-24,2023,7,tiger,Kiama,-34.67
+2023-24,2024,6,tiger,Kingscliff,-28.26
+2023-24,2023,8,tiger,Kingscliff,-28.26
+2023-24,2023,9,tiger,Kingscliff,-28.26
+2023-24,2024,5,white,Kingscliff,-28.26
+2023-24,2023,9,tiger,Kingscliff,-28.26
+2023-24,2024,6,tiger,Kingscliff,-28.26
+2023-24,2024,2,tiger,Kingscliff,-28.26
+2023-24,2024,6,tiger,Kingscliff,-28.26
+2023-24,2023,8,white,Kingscliff,-28.26
+2023-24,2024,3,tiger,Kingscliff,-28.26
+2023-24,2023,8,white,Kingscliff,-28.26
+2023-24,2024,2,tiger,Kingscliff,-28.26
+2023-24,2024,6,white,Kingscliff,-28.26
+2023-24,2023,7,white,Kingscliff,-28.26
+2023-24,2023,9,white,Kingscliff,-28.26
+2023-24,2024,1,tiger,Kingscliff,-28.26
+2023-24,2024,1,tiger,Kingscliff,-28.26
+2023-24,2024,6,tiger,Kingscliff,-28.26
+2023-24,2024,6,white,Kingscliff,-28.26
+2023-24,2023,7,white,Kingscliff,-28.26
+2023-24,2024,6,white,Kingscliff,-28.26
+2023-24,2024,3,tiger,Manly,-33.8
+2023-24,2024,4,tiger,Manly,-33.8
+2023-24,2023,9,tiger,Manly,-33.8
+2023-24,2024,4,tiger,Manly,-33.8
+2023-24,2024,2,tiger,Manly,-33.8
+2023-24,2024,1,tiger,Manly,-33.8
+2023-24,2024,1,tiger,Manly,-33.8
+2023-24,2023,8,white,Merimbula,-36.9
+2023-24,2024,2,tiger,Merimbula,-36.9
+2023-24,2024,3,white,Merimbula,-36.9
+2023-24,2024,5,white,Merimbula,-36.9
+2023-24,2024,5,white,Merimbula,-36.9
+2023-24,2024,5,white,Merimbula,-36.9
+2023-24,2024,6,white,Merimbula,-36.9
+2023-24,2024,6,white,Merimbula,-36.9
+2023-24,2024,3,tiger,Merimbula,-36.9
+2023-24,2023,9,white,Merimbula,-36.9
+2023-24,2023,12,white,Merimbula,-36.9
+2023-24,2024,2,tiger,Merimbula,-36.9
+2023-24,2024,4,tiger,Merimbula,-36.9
+2023-24,2024,4,tiger,Merimbula,-36.9
+2023-24,2024,4,white,Merimbula,-36.9
+2023-24,2024,4,tiger,Merimbula,-36.9
+2023-24,2024,4,white,Merimbula,-36.9
+2023-24,2024,6,white,Merimbula,-36.9
+2023-24,2024,6,white,Merimbula,-36.9
+2023-24,2023,8,tiger,Merimbula,-36.9
+2023-24,2024,4,white,Merimbula,-36.9
+2023-24,2024,6,white,Merimbula,-36.9
+2023-24,2023,12,white,Merimbula,-36.9
+2023-24,2024,3,tiger,Merimbula,-36.9
+2023-24,2024,5,white,Merimbula,-36.9
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2024,1,tiger,Newcastle,-32.93
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2024,6,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,10,tiger,Newcastle,-32.93
+2023-24,2024,6,white,Newcastle,-32.93
+2023-24,2023,7,tiger,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,7,tiger,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,10,white,Newcastle,-32.93
+2023-24,2023,10,white,Newcastle,-32.93
+2023-24,2023,11,white,Newcastle,-32.93
+2023-24,2023,12,white,Newcastle,-32.93
+2023-24,2023,12,white,Newcastle,-32.93
+2023-24,2024,1,tiger,Newcastle,-32.93
+2023-24,2024,3,white,Newcastle,-32.93
+2023-24,2024,3,white,Newcastle,-32.93
+2023-24,2024,5,white,Newcastle,-32.93
+2023-24,2024,6,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2024,2,tiger,Newcastle,-32.93
+2023-24,2024,5,tiger,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,10,white,Newcastle,-32.93
+2023-24,2023,12,white,Newcastle,-32.93
+2023-24,2023,12,tiger,Newcastle,-32.93
+2023-24,2024,2,white,Newcastle,-32.93
+2023-24,2024,3,white,Newcastle,-32.93
+2023-24,2024,6,white,Newcastle,-32.93
+2023-24,2024,6,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,9,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,7,white,Newcastle,-32.93
+2023-24,2023,8,white,Newcastle,-32.93
+2023-24,2023,10,white,Newcastle,-32.93
+2023-24,2023,12,white,Newcastle,-32.93
+2023-24,2023,7,tiger,Shellharbour,-34.58
+2023-24,2023,9,white,Shellharbour,-34.58
+2023-24,2024,3,white,Shellharbour,-34.58
+2023-24,2024,5,white,Shellharbour,-34.58
+2023-24,2023,11,tiger,Shellharbour,-34.58
+2023-24,2024,1,tiger,Shellharbour,-34.58
+2023-24,2024,2,tiger,Shellharbour,-34.58
+2023-24,2024,6,tiger,Shellharbour,-34.58
+2023-24,2024,5,tiger,Shellharbour,-34.58
+2023-24,2023,7,white,Sutherland,-34.05
+2023-24,2023,11,tiger,Sutherland,-34.05
+2023-24,2024,6,white,Bondi,-33.89
+2023-24,2024,6,tiger,Bondi,-33.89
+2023-24,2024,1,tiger,Bondi,-33.89
+2023-24,2024,2,tiger,Bondi,-33.89
+2023-24,2024,3,tiger,Bondi,-33.89
+2023-24,2024,3,tiger,Bondi,-33.89
+2023-24,2024,4,tiger,Bondi,-33.89
+2023-24,2024,5,tiger,Bondi,-33.89
+2023-24,2024,6,tiger,Bondi,-33.89
+2023-24,2023,8,white,Wollongong,-34.43
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2024,6,white,Yamba,-29.44
+2023-24,2024,6,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,7,tiger,Yamba,-29.44
+2023-24,2023,7,tiger,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2024,2,bull,Yamba,-29.44
+2023-24,2024,3,tiger,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,11,white,Yamba,-29.44
+2023-24,2024,2,bull,Yamba,-29.44
+2023-24,2024,2,bull,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,tiger,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,tiger,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,11,white,Yamba,-29.44
+2023-24,2023,12,white,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2024,3,bull,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,7,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,9,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,10,white,Yamba,-29.44
+2023-24,2023,12,tiger,Yamba,-29.44
+2023-24,2023,12,white,Yamba,-29.44
+2023-24,2024,2,bull,Yamba,-29.44
+2023-24,2024,4,bull,Yamba,-29.44
+2023-24,2024,4,white,Yamba,-29.44
+2023-24,2024,5,white,Yamba,-29.44
+2023-24,2024,5,bull,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,8,white,Yamba,-29.44
+2023-24,2023,11,white,Yamba,-29.44
+2023-24,2024,1,bull,Yamba,-29.44
+2023-24,2024,6,tiger,Yamba,-29.44
+2024-25,2024,7,white,Merimbula,-36.9
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,tiger,Coffs,-30.3
+2024-25,2024,7,white,Coffs,-30.3
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,tiger,Coffs,-30.3
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Central Coast,-33.35
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Evans,-29.11
+2024-25,2024,7,tiger,Kiama,-34.67
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Newcastle,-32.93
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Newcastle,-32.93
+2024-25,2024,7,white,Shellharbour,-34.58
+2024-25,2024,7,white,Shellharbour,-34.58
+2024-25,2024,7,white,Coffs,-30.3
+2024-25,2024,7,tiger,Kingscliff,-28.26
+2024-25,2024,7,tiger,Coffs,-30.3
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,tiger,Coffs,-30.3
+2024-25,2024,7,tiger,Evans,-29.11
+2024-25,2024,7,white,Central Coast,-33.35
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Coffs,-30.3
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Kingscliff,-28.26
+2024-25,2024,7,white,Coffs,-30.3
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Newcastle,-32.93
+2024-25,2024,7,white,Newcastle,-32.93
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,tiger,Sutherland,-34.05
+2024-25,2024,7,white,Merimbula,-36.9
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Barrenjoey,-33.58
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,7,white,Shellharbour,-34.58
+2024-25,2024,7,white,Evans,-29.11
+2024-25,2024,7,white,Central Coast,-33.35
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Evans,-29.11
+2024-25,2024,7,white,Lake Macquarie,-33.08
+2024-25,2024,7,white,Port Macquarie,-31.43
+2024-25,2024,7,white,Kingscliff,-28.26
+2024-25,2024,7,white,Evans,-29.11
+2024-25,2024,7,white,Newcastle,-32.93
+2024-25,2024,7,white,Central Coast,-33.35
+2024-25,2024,7,white,Evans,-29.11
+2024-25,2024,7,white,Forster,-32.18
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,7,white,Yamba,-29.44
+2024-25,2024,8,white,Barrenjoey,-33.58
+2024-25,2024,8,white,Newcastle,-32.93
+2024-25,2024,8,white,Lake Macquarie,-33.08
+2024-25,2024,8,white,Sutherland,-34.05
+2024-25,2024,8,white,Lake Macquarie,-33.08
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Coffs,-30.3
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Yamba,-29.44
+2024-25,2024,8,tiger,Bondi,-33.89
+2024-25,2024,8,white,Wollongong,-34.43
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Coffs,-30.3
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Merimbula,-36.9
+2024-25,2024,8,white,Coffs,-30.3
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,tiger,Port Macquarie,-31.43
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Coffs,-30.3
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Central Coast,-33.35
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Sutherland,-34.05
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Lake Macquarie,-33.08
+2024-25,2024,8,white,Yamba,-29.44
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,white,Yamba,-29.44
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Forster,-32.18
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Yamba,-29.44
+2024-25,2024,8,white,Sutherland,-34.05
+2024-25,2024,8,white,Ballina,-28.86
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Yamba,-29.44
+2024-25,2024,8,white,Port Macquarie,-31.43
+2024-25,2024,8,tiger,Port Macquarie,-31.43
+2024-25,2024,8,white,Evans,-29.11
+2024-25,2024,8,white,Newcastle,-32.93
+2024-25,2024,9,tiger,Ballina,-28.86
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,white,Sutherland,-34.05
+2024-25,2024,9,white,Forster,-32.18
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Lake Macquarie,-33.08
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Forster,-32.18
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,tiger,Evans,-29.11
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,tiger,Coffs,-30.3
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,tiger,Port Macquarie,-31.43
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Kingscliff,-28.26
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Sutherland,-34.05
+2024-25,2024,9,white,Kiama,-34.67
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,tiger,Lake Macquarie,-33.08
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Coffs,-30.3
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Ballina,-28.86
+2024-25,2024,9,white,Coffs,-30.3
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,9,white,Evans,-29.11
+2024-25,2024,9,white,Port Macquarie,-31.43
+2024-25,2024,9,white,Yamba,-29.44
+2024-25,2024,10,white,Coffs,-30.3
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,tiger,Bondi,-33.89
+2024-25,2024,10,white,Sutherland,-34.05
+2024-25,2024,10,white,Kingscliff,-28.26
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Manly,-33.8
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Kingscliff,-28.26
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,white,Evans,-29.11
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,tiger,Central Coast,-33.35
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,tiger,Manly,-33.8
+2024-25,2024,10,tiger,Bondi,-33.89
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,white,Bondi,-33.89
+2024-25,2024,10,white,Evans,-29.11
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,tiger,Barrenjoey,-33.58
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Ballina,-28.86
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Yamba,-29.44
+2024-25,2024,10,white,Forster,-32.18
+2024-25,2024,10,white,Port Macquarie,-31.43
+2024-25,2024,10,tiger,Forster,-32.18
+2024-25,2024,11,white,Kingscliff,-28.26
+2024-25,2024,11,white,Forster,-32.18
+2024-25,2024,11,white,Newcastle,-32.93
+2024-25,2024,11,white,Newcastle,-32.93
+2024-25,2024,11,white,Lake Macquarie,-33.08
+2024-25,2024,11,tiger,Central Coast,-33.35
+2024-25,2024,11,tiger,Coffs,-30.3
+2024-25,2024,11,white,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Shellharbour,-34.58
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Shellharbour,-34.58
+2024-25,2024,11,tiger,Evans,-29.11
+2024-25,2024,11,tiger,Shellharbour,-34.58
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Shellharbour,-34.58
+2024-25,2024,11,white,Central Coast,-33.35
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Lake Macquarie,-33.08
+2024-25,2024,11,tiger,Shellharbour,-34.58
+2024-25,2024,11,white,Forster,-32.18
+2024-25,2024,11,white,Forster,-32.18
+2024-25,2024,11,tiger,Barrenjoey,-33.58
+2024-25,2024,11,tiger,Coffs,-30.3
+2024-25,2024,11,bull,Ballina,-28.86
+2024-25,2024,11,white,Ballina,-28.86
+2024-25,2024,11,white,Forster,-32.18
+2024-25,2024,11,white,Lake Macquarie,-33.08
+2024-25,2024,11,white,Evans,-29.11
+2024-25,2024,11,white,Newcastle,-32.93
+2024-25,2024,11,tiger,Eurobodalla,-35.9
+2024-25,2024,11,white,Ballina,-28.86
+2024-25,2024,11,tiger,Port Macquarie,-31.43
+2024-25,2024,11,tiger,Coffs,-30.3
+2024-25,2024,11,tiger,Coffs,-30.3
+2024-25,2024,11,tiger,Central Coast,-33.35
+2024-25,2024,11,white,Port Macquarie,-31.43
+2024-25,2024,11,white,Lake Macquarie,-33.08
+2024-25,2024,12,tiger,Central Coast,-33.35
+2024-25,2024,12,tiger,Central Coast,-33.35
+2024-25,2024,12,tiger,Shellharbour,-34.58
+2024-25,2024,12,bull,Yamba,-29.44
+2024-25,2024,12,tiger,Newcastle,-32.93
+2024-25,2024,12,tiger,Lake Macquarie,-33.08
+2024-25,2024,12,white,Port Macquarie,-31.43
+2024-25,2024,12,white,Port Macquarie,-31.43
+2024-25,2024,12,tiger,Manly,-33.8
+2024-25,2024,12,bull,Yamba,-29.44
+2024-25,2024,12,white,Evans,-29.11
+2024-25,2024,12,tiger,Newcastle,-32.93
+2024-25,2024,12,white,Evans,-29.11
+2024-25,2024,12,tiger,Barrenjoey,-33.58
+2024-25,2024,12,tiger,Central Coast,-33.35
+2024-25,2024,12,tiger,Sutherland,-34.05
+2024-25,2024,12,tiger,Shellharbour,-34.58
+2024-25,2024,12,tiger,Kiama,-34.67
+2024-25,2024,12,tiger,Lake Macquarie,-33.08
+2024-25,2024,12,tiger,Kiama,-34.67
+2024-25,2024,12,white,Forster,-32.18
+2024-25,2024,12,tiger,Sutherland,-34.05
+2024-25,2024,12,white,Forster,-32.18
+2024-25,2024,12,tiger,Eurobodalla,-35.9
+2024-25,2024,12,bull,Yamba,-29.44
+2024-25,2024,12,white,Ballina,-28.86
+2024-25,2024,12,white,Forster,-32.18
+2024-25,2024,12,bull,Yamba,-29.44
+2024-25,2024,12,white,Ballina,-28.86
+2024-25,2024,12,tiger,Manly,-33.8
+2024-25,2024,12,white,Port Macquarie,-31.43
+2024-25,2024,12,tiger,Kiama,-34.67
+2024-25,2024,12,tiger,Eurobodalla,-35.9
+2024-25,2024,12,white,Shellharbour,-34.58
+2024-25,2024,12,tiger,Lake Macquarie,-33.08
+2024-25,2024,12,tiger,Merimbula,-36.9
+2024-25,2024,12,tiger,Merimbula,-36.9
+2024-25,2024,12,tiger,Yamba,-29.44
+2024-25,2024,12,tiger,Kingscliff,-28.26
+2024-25,2024,12,tiger,Yamba,-29.44
+2024-25,2024,12,tiger,Central Coast,-33.35
+2024-25,2024,12,tiger,Bondi,-33.89
+2024-25,2024,12,tiger,Lake Macquarie,-33.08
+2024-25,2024,12,tiger,Lake Macquarie,-33.08
+2024-25,2024,12,tiger,Shellharbour,-34.58
+2024-25,2025,1,tiger,Shellharbour,-34.58
+2024-25,2025,1,tiger,Sutherland,-34.05
+2024-25,2025,1,tiger,Ballina,-28.86
+2024-25,2025,1,tiger,Ballina,-28.86
+2024-25,2025,1,tiger,Newcastle,-32.93
+2024-25,2025,1,tiger,Merimbula,-36.9
+2024-25,2025,1,tiger,Eurobodalla,-35.9
+2024-25,2025,1,tiger,Yamba,-29.44
+2024-25,2025,1,bull,Coffs,-30.3
+2024-25,2025,1,white,Evans,-29.11
+2024-25,2025,1,tiger,Lake Macquarie,-33.08
+2024-25,2025,1,tiger,Kingscliff,-28.26
+2024-25,2025,1,tiger,Coffs,-30.3
+2024-25,2025,1,tiger,Kiama,-34.67
+2024-25,2025,1,tiger,Bondi,-33.89
+2024-25,2025,1,tiger,Port Macquarie,-31.43
+2024-25,2025,1,tiger,Shellharbour,-34.58
+2024-25,2025,1,tiger,Coffs,-30.3
+2024-25,2025,1,white,Port Macquarie,-31.43
+2024-25,2025,1,tiger,Port Macquarie,-31.43
+2024-25,2025,1,bull,Yamba,-29.44
+2024-25,2025,1,tiger,Bondi,-33.89
+2024-25,2025,1,tiger,Bondi,-33.89
+2024-25,2025,1,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Manly,-33.8
+2024-25,2025,2,tiger,Newcastle,-32.93
+2024-25,2025,2,tiger,Port Macquarie,-31.43
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,bull,Yamba,-29.44
+2024-25,2025,2,white,Ballina,-28.86
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Barrenjoey,-33.58
+2024-25,2025,2,bull,Evans,-29.11
+2024-25,2025,2,bull,Yamba,-29.44
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,tiger,Bondi,-33.89
+2024-25,2025,2,bull,Eurobodalla,-35.9
+2024-25,2025,2,bull,Yamba,-29.44
+2024-25,2025,2,bull,Yamba,-29.44
+2024-25,2025,2,tiger,Manly,-33.8
+2024-25,2025,2,white,Merimbula,-36.9
+2024-25,2025,2,tiger,Barrenjoey,-33.58
+2024-25,2025,2,tiger,Newcastle,-32.93
+2024-25,2025,2,tiger,Manly,-33.8
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Shellharbour,-34.58
+2024-25,2025,2,tiger,Lake Macquarie,-33.08
+2024-25,2025,2,tiger,Lake Macquarie,-33.08
+2024-25,2025,2,bull,Port Macquarie,-31.43
+2024-25,2025,2,white,Merimbula,-36.9
+2024-25,2025,2,bull,Yamba,-29.44
+2024-25,2025,2,white,Forster,-32.18
+2024-25,2025,2,tiger,Merimbula,-36.9
+2024-25,2025,2,tiger,Shellharbour,-34.58
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,bull,Shellharbour,-34.58
+2024-25,2025,2,tiger,Sutherland,-34.05
+2024-25,2025,2,tiger,Coffs,-30.3
+2024-25,2025,2,tiger,Eurobodalla,-35.9
+2024-25,2025,2,tiger,Shellharbour,-34.58
+2024-25,2025,2,bull,Ballina,-28.86
+2024-25,2025,2,white,Merimbula,-36.9
+2024-25,2025,2,white,Port Macquarie,-31.43
+2024-25,2025,3,white,Merimbula,-36.9
+2024-25,2025,3,tiger,Sutherland,-34.05
+2024-25,2025,3,white,Sutherland,-34.05
+2024-25,2025,3,tiger,Shellharbour,-34.58
+2024-25,2025,3,bull,Evans,-29.11
+2024-25,2025,3,tiger,Eurobodalla,-35.9
+2024-25,2025,3,bull,Ballina,-28.86
+2024-25,2025,3,bull,Evans,-29.11
+2024-25,2025,3,bull,Coffs,-30.3
+2024-25,2025,3,tiger,Manly,-33.8
+2024-25,2025,3,tiger,Bondi,-33.89
+2024-25,2025,3,tiger,Ballina,-28.86
+2024-25,2025,3,tiger,Merimbula,-36.9
+2024-25,2025,3,white,Merimbula,-36.9
+2024-25,2025,3,tiger,Merimbula,-36.9
+2024-25,2025,3,tiger,Coffs,-30.3
+2024-25,2025,3,tiger,Port Macquarie,-31.43
+2024-25,2025,3,tiger,Central Coast,-33.35
+2024-25,2025,3,white,Lake Macquarie,-33.08
+2024-25,2025,3,tiger,Eurobodalla,-35.9
+2024-25,2025,4,tiger,Ballina,-28.86
+2024-25,2025,4,tiger,Coffs,-30.3
+2024-25,2025,4,tiger,Coffs,-30.3
+2024-25,2025,4,white,Port Macquarie,-31.43
+2024-25,2025,4,white,Merimbula,-36.9
+2024-25,2025,4,tiger,Port Macquarie,-31.43
+2024-25,2025,4,tiger,Port Macquarie,-31.43
+2024-25,2025,4,tiger,Evans,-29.11
+2024-25,2025,4,bull,Forster,-32.18
+2024-25,2025,4,bull,Port Macquarie,-31.43
+2024-25,2025,4,bull,Yamba,-29.44
+2024-25,2025,4,bull,Yamba,-29.44
+2024-25,2025,4,tiger,Eurobodalla,-35.9
+2024-25,2025,4,bull,Ballina,-28.86
+2024-25,2025,4,bull,Ballina,-28.86
+2024-25,2025,4,white,Merimbula,-36.9
+2024-25,2025,4,white,Merimbula,-36.9
+2024-25,2025,4,bull,Coffs,-30.3
+2024-25,2025,5,tiger,Eurobodalla,-35.9
+2024-25,2025,5,bull,Evans,-29.11
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,white,Port Macquarie,-31.43
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,white,Newcastle,-32.93
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,bull,Yamba,-29.44
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,tiger,Merimbula,-36.9
+2024-25,2025,5,tiger,Kingscliff,-28.26
+2024-25,2025,5,tiger,Eurobodalla,-35.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,5,white,Kingscliff,-28.26
+2024-25,2025,5,white,Newcastle,-32.93
+2024-25,2025,5,white,Bondi,-33.89
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,white,Lake Macquarie,-33.08
+2024-25,2025,5,tiger,Coffs,-30.3
+2024-25,2025,5,white,Sutherland,-34.05
+2024-25,2025,5,white,Lake Macquarie,-33.08
+2024-25,2025,5,white,Eurobodalla,-35.9
+2024-25,2025,5,white,Merimbula,-36.9
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,white,Merimbula,-36.9
+2024-25,2025,6,tiger,Evans,-29.11
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,white,Sutherland,-34.05
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Yamba,-29.44
+2024-25,2025,6,white,Barrenjoey,-33.58
+2024-25,2025,6,white,Evans,-29.11
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,white,Central Coast,-33.35
+2024-25,2025,6,bull,Evans,-29.11
+2024-25,2025,6,white,Manly,-33.8
+2024-25,2025,6,white,Barrenjoey,-33.58
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Kingscliff,-28.26
+2024-25,2025,6,white,Barrenjoey,-33.58
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,tiger,Lake Macquarie,-33.08
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Bondi,-33.89
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,white,Forster,-32.18
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Bondi,-33.89
+2024-25,2025,6,tiger,Manly,-33.8
+2024-25,2025,6,tiger,Newcastle,-32.93
+2024-25,2025,6,tiger,Yamba,-29.44
+2024-25,2025,6,tiger,Manly,-33.8
+2024-25,2025,6,white,Barrenjoey,-33.58
+2024-25,2025,6,white,Port Macquarie,-31.43
+2024-25,2025,6,white,Port Macquarie,-31.43
+2024-25,2025,6,tiger,Ballina,-28.86
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Barrenjoey,-33.58
+2024-25,2025,6,white,Port Macquarie,-31.43
+2024-25,2025,6,tiger,Kingscliff,-28.26
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,white,Eurobodalla,-35.9
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,tiger,Bondi,-33.89
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,white,Central Coast,-33.35
+2024-25,2025,6,tiger,Sutherland,-34.05
+2024-25,2025,6,tiger,Evans,-29.11
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,tiger,Coffs,-30.3
+2024-25,2025,6,tiger,Ballina,-28.86
+2024-25,2025,6,tiger,Kingscliff,-28.26
+2024-25,2025,6,white,Forster,-32.18
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,tiger,Shellharbour,-34.58
+2024-25,2025,6,tiger,Ballina,-28.86
+2024-25,2025,6,tiger,Port Macquarie,-31.43
+2024-25,2025,6,tiger,Newcastle,-32.93
+2024-25,2025,6,tiger,Lake Macquarie,-33.08
+2024-25,2025,6,white,Central Coast,-33.35
+2024-25,2025,6,white,Newcastle,-32.93
+2024-25,2025,6,white,Central Coast,-33.35
+2024-25,2025,6,white,Lake Macquarie,-33.08
+2024-25,2025,6,white,Barrenjoey,-33.58
+2024-25,2025,6,white,Newcastle,-32.93
+2021-22,2022,2,bull,Kingscliff,-28.26
+2021-22,2022,6,white,Kingscliff,-28.26
+2021-22,2021,11,tiger,Cabarita,-28.33
+2021-22,2021,11,tiger,Cabarita,-28.33
+2021-22,2022,3,bull,Cabarita,-28.33
+2021-22,2022,3,bull,Cabarita,-28.33
+2021-22,2022,6,bull,Cabarita,-28.33
+2021-22,2022,2,bull,Kingscliff,-28.26
+2021-22,2022,6,tiger,Kingscliff,-28.26
+2021-22,2022,6,tiger,Kingscliff,-28.26
+2021-22,2021,12,tiger,Kingscliff,-28.26
+2021-22,2022,3,bull,Kingscliff,-28.26
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,10,white,Lennox,-28.79
+2021-22,2022,3,bull,Lennox,-28.79
+2021-22,2021,8,tiger,Lennox,-28.79
+2021-22,2021,9,white,Lennox,-28.79
+2021-22,2021,12,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,tiger,Lennox,-28.79
+2021-22,2021,9,tiger,Lennox,-28.79
+2021-22,2022,2,tiger,Lennox,-28.79
+2021-22,2022,4,bull,Lennox,-28.79
+2021-22,2021,7,white,Lennox,-28.79
+2021-22,2021,7,white,Lennox,-28.79
+2021-22,2021,7,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,9,white,Lennox,-28.79
+2021-22,2021,10,white,Lennox,-28.79
+2021-22,2021,11,tiger,Lennox,-28.79
+2021-22,2021,11,tiger,Lennox,-28.79
+2021-22,2021,12,bull,Lennox,-28.79
+2021-22,2021,12,white,Lennox,-28.79
+2021-22,2021,12,bull,Lennox,-28.79
+2021-22,2022,2,bull,Lennox,-28.79
+2021-22,2022,2,bull,Lennox,-28.79
+2021-22,2022,2,bull,Lennox,-28.79
+2021-22,2022,2,bull,Lennox,-28.79
+2021-22,2022,2,tiger,Lennox,-28.79
+2021-22,2022,2,tiger,Lennox,-28.79
+2021-22,2022,3,bull,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,9,tiger,Lennox,-28.79
+2021-22,2021,9,white,Lennox,-28.79
+2021-22,2021,12,tiger,Lennox,-28.79
+2021-22,2022,1,bull,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,10,white,Lennox,-28.79
+2021-22,2021,11,tiger,Lennox,-28.79
+2021-22,2021,12,bull,Lennox,-28.79
+2021-22,2022,2,tiger,Lennox,-28.79
+2021-22,2022,5,white,Lennox,-28.79
+2021-22,2021,8,white,Lennox,-28.79
+2021-22,2021,10,white,Lennox,-28.79
+2021-22,2021,11,tiger,Lennox,-28.79
+2021-22,2021,11,tiger,Lennox,-28.79
+2021-22,2022,2,bull,Lennox,-28.79
+2021-22,2021,7,white,Ballina,-28.86
+2021-22,2021,7,white,Ballina,-28.86
+2021-22,2021,8,white,Ballina,-28.86
+2021-22,2021,9,white,Ballina,-28.86
+2021-22,2021,9,white,Ballina,-28.86
+2021-22,2021,10,white,Ballina,-28.86
+2021-22,2021,10,white,Ballina,-28.86
+2021-22,2021,10,white,Ballina,-28.86
+2021-22,2021,10,white,Ballina,-28.86
+2021-22,2021,11,white,Ballina,-28.86
+2021-22,2022,1,bull,Ballina,-28.86
+2021-22,2022,3,bull,Ballina,-28.86
+2021-22,2022,3,bull,Ballina,-28.86
+2021-22,2022,4,bull,Ballina,-28.86
+2021-22,2022,5,white,Ballina,-28.86
+2021-22,2022,6,white,Ballina,-28.86
+2021-22,2022,6,white,Ballina,-28.86
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,tiger,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,tiger,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2022,2,tiger,Evans,-29.11
+2021-22,2022,2,tiger,Evans,-29.11
+2021-22,2022,4,tiger,Evans,-29.11
+2021-22,2022,5,tiger,Evans,-29.11
+2021-22,2022,5,tiger,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2022,6,tiger,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,8,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,10,tiger,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2022,1,bull,Evans,-29.11
+2021-22,2022,3,bull,Evans,-29.11
+2021-22,2022,4,bull,Evans,-29.11
+2021-22,2022,4,bull,Evans,-29.11
+2021-22,2022,4,bull,Evans,-29.11
+2021-22,2022,6,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,7,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,9,white,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,10,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2021,11,white,Evans,-29.11
+2021-22,2021,12,bull,Evans,-29.11
+2021-22,2021,12,white,Evans,-29.11
+2021-22,2022,1,bull,Evans,-29.11
+2021-22,2022,3,bull,Evans,-29.11
+2021-22,2022,4,tiger,Evans,-29.11
+2021-22,2022,4,tiger,Evans,-29.11
+2021-22,2022,5,tiger,Evans,-29.11
+2021-22,2022,5,tiger,Evans,-29.11
+2021-22,2022,6,tiger,Evans,-29.11
+2021-22,2022,3,tiger,Yamba,-29.44
+2021-22,2022,3,tiger,Yamba,-29.44
+2021-22,2022,5,tiger,Yamba,-29.44
+2021-22,2022,5,tiger,Yamba,-29.44
+2021-22,2022,5,white,Yamba,-29.44
+2021-22,2022,5,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,bull,Yamba,-29.44
+2021-22,2022,1,bull,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,1,bull,Yamba,-29.44
+2021-22,2022,2,bull,Yamba,-29.44
+2021-22,2022,2,bull,Yamba,-29.44
+2021-22,2022,3,bull,Yamba,-29.44
+2021-22,2022,5,tiger,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2022,6,white,Yamba,-29.44
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2022,4,tiger,Coffs,-30.3
+2021-22,2022,4,bull,Coffs,-30.3
+2021-22,2022,5,white,Coffs,-30.3
+2021-22,2022,6,white,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2022,1,bull,Coffs,-30.3
+2021-22,2022,3,bull,Coffs,-30.3
+2021-22,2022,3,tiger,Coffs,-30.3
+2021-22,2022,6,white,Coffs,-30.3
+2021-22,2022,6,tiger,Coffs,-30.3
+2021-22,2021,11,white,Coffs,-30.3
+2021-22,2022,4,tiger,Coffs,-30.3
+2021-22,2022,6,tiger,Coffs,-30.3
+2021-22,2021,11,white,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2022,1,tiger,Coffs,-30.3
+2021-22,2022,2,bull,Coffs,-30.3
+2021-22,2022,5,tiger,Coffs,-30.3
+2021-22,2022,5,bull,Coffs,-30.3
+2021-22,2022,6,white,Coffs,-30.3
+2021-22,2022,6,tiger,Coffs,-30.3
+2021-22,2021,11,white,Coffs,-30.3
+2021-22,2021,11,white,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2022,3,bull,Coffs,-30.3
+2021-22,2022,5,white,Coffs,-30.3
+2021-22,2021,11,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2021,12,tiger,Coffs,-30.3
+2021-22,2022,3,tiger,Coffs,-30.3
+2021-22,2022,3,bull,Coffs,-30.3
+2021-22,2022,3,tiger,Coffs,-30.3
+2021-22,2022,4,tiger,Coffs,-30.3
+2021-22,2022,5,tiger,Coffs,-30.3
+2021-22,2022,4,white,Port Macquarie,-31.43
+2021-22,2022,5,white,Port Macquarie,-31.43
+2021-22,2022,5,white,Port Macquarie,-31.43
+2021-22,2022,5,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,bull,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,4,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,4,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,4,bull,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2022,6,white,Port Macquarie,-31.43
+2021-22,2021,11,white,Tuncurry,-32.17
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,2,white,Forster,-32.18
+2021-22,2022,2,white,Forster,-32.18
+2021-22,2022,4,bull,Forster,-32.18
+2021-22,2022,4,bull,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,4,white,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,11,white,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,tiger,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,5,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2021,11,tiger,Forster,-32.18
+2021-22,2021,12,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,1,white,Forster,-32.18
+2021-22,2022,2,white,Forster,-32.18
+2021-22,2022,4,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2022,6,white,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2021,12,tiger,Forster,-32.18
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,5,white,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,6,tiger,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,6,white,Newcastle,-32.93
+2021-22,2022,5,white,Lake Macquarie,-33.08
+2021-22,2022,6,white,Lake Macquarie,-33.08
+2021-22,2022,6,white,Lake Macquarie,-33.08
+2021-22,2022,6,white,Lake Macquarie,-33.08
+2021-22,2022,6,white,Central Coast,-33.35
+2021-22,2022,5,white,Central Coast,-33.35
+2021-22,2022,6,white,Central Coast,-33.35
+2021-22,2022,6,white,Central Coast,-33.35
+2021-22,2022,5,tiger,Central Coast,-33.35
+2021-22,2022,6,white,Central Coast,-33.35
+2021-22,2022,6,white,Central Coast,-33.35
+2021-22,2022,5,tiger,Barrenjoey,-33.58
+2021-22,2022,5,tiger,Manly,-33.8
+2021-22,2022,6,tiger,Manly,-33.8
+2021-22,2022,4,tiger,Manly,-33.8
+2021-22,2022,6,tiger,Manly,-33.8
+2021-22,2022,5,tiger,Manly,-33.8
+2021-22,2022,3,tiger,Bondi,-33.89
+2021-22,2022,4,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Bondi,-33.89
+2021-22,2022,3,tiger,Bondi,-33.89
+2021-22,2022,4,tiger,Bondi,-33.89
+2021-22,2022,5,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Bondi,-33.89
+2021-22,2022,5,tiger,Bondi,-33.89
+2021-22,2022,5,tiger,Bondi,-33.89
+2021-22,2022,5,tiger,Bondi,-33.89
+2021-22,2022,5,white,Bondi,-33.89
+2021-22,2022,5,tiger,Bondi,-33.89
+2021-22,2022,6,tiger,Sutherland,-34.05
+2021-22,2022,6,white,Sutherland,-34.05
+2021-22,2022,4,tiger,Wollongong,-34.43
+2021-22,2022,4,tiger,Wollongong,-34.43
+2021-22,2022,5,tiger,Wollongong,-34.43
+2021-22,2022,6,white,Shellharbour,-34.58
+2021-22,2022,4,tiger,Shellharbour,-34.58
+2021-22,2022,6,white,Shellharbour,-34.58
+2021-22,2022,3,tiger,Kiama,-34.67
+2021-22,2022,5,white,Kiama,-34.67
+2021-22,2022,5,tiger,Kiama,-34.67
+2021-22,2022,5,tiger,Kiama,-34.67
+2021-22,2022,6,tiger,Kiama,-34.67
+2021-22,2022,4,white,Eurobodalla,-35.9
+2021-22,2022,6,white,Eurobodalla,-35.9
+2021-22,2022,5,tiger,Eurobodalla,-35.9
+2021-22,2022,6,white,Eurobodalla,-35.9
+2021-22,2022,2,tiger,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,4,white,Merimbula,-36.9
+2021-22,2022,4,white,Merimbula,-36.9
+2021-22,2022,2,white,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,4,white,Merimbula,-36.9
+2021-22,2022,5,white,Merimbula,-36.9
+2021-22,2022,6,white,Merimbula,-36.9
+2021-22,2022,2,tiger,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,6,white,Merimbula,-36.9
+2021-22,2022,6,white,Merimbula,-36.9
+2021-22,2022,3,white,Merimbula,-36.9
+2021-22,2022,6,white,Merimbula,-36.9
+2020-21 (Ballina to Evans Head),2020,7,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,8,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,8,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,8,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,8,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,9,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,10,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,10,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,10,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,10,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,10,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,2,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,7,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,7,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,9,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,11,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,11,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,12,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,2,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,3,bull,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,4,bull,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,5,white,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,6,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2021,6,tiger,Lennox,-28.79
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,12,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,3,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,4,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,4,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,12,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,1,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,1,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,2,bull,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,2,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,4,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,4,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,1,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,4,bull,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,5,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,12,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,3,bull,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,5,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,5,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,5,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,7,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,8,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,8,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,8,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,9,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,9,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,10,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,10,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2021,1,bull,Evans,-29.11
+2020-21 (Ballina to Evans Head),2021,2,bull,Evans,-29.11
+2020-21 (Ballina to Evans Head),2021,3,tiger,Evans,-29.11
+2020-21 (Ballina to Evans Head),2021,6,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,8,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2020,8,white,Evans,-29.11
+2020-21 (Ballina to Evans Head),2021,6,tiger,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,11,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,12,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,5,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2021,6,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,7,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,8,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,9,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86
+2020-21 (Ballina to Evans Head),2020,10,white,Ballina,-28.86

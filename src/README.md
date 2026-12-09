@@ -201,3 +201,5 @@ python3 -I iod19.py asid.csv iod_dmi_hadisst.txt iod.json
 python3 -I coastpop19.py asid.csv population_coastal_ghsl.csv coastpop.json
 python3 -I turtles19.py imos turtles.json
 ```
+
+`newdata19.py` runs claims C30 (young white sharks off southern California, from `logan_jws_presence.csv.gz`, against NOAA OISST off Santa Barbara), C31 (California white shark incidents near the three mainland elephant seal colonies founded since 1975) and the NSW SMART drumline first look on C1 and C16 (from `nsw_smart_captures.csv`). It writes `newdata.json`.
