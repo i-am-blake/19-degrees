@@ -179,7 +179,45 @@ def stationsC16(D):
         end = " So part of the shift may come from where receivers sat, not when sharks left. A full deployment history would settle it."
     return f'Holding the listening stations fixed: {s1}. {s2}{end}'
 
+LOGAN = A("https://doi.org/10.5061/dryad.stqjq2cbz", "Logan et al. 2024, Dryad, CC0")
+SMARTL = A("https://www.sharksmart.nsw.gov.au/technology-trials-and-research/smart-drumlines", "NSW DPIRD SMART drumline annual reports")
+def vd(cid, D):
+    lab = G.show(G.grade(cid, D)[1])
+    return "Early result (exploratory): " + {"Unclear": "no clear link", "Leans yes": "leans toward it", "Early yes": "supports it", "Leans no": "leans the other way", "Early no": "points the other way"}.get(lab, lab.lower())
+def rho(x): return f"{x:.2f}".replace("-", "−")
+NUMW = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
+def seas(x): return x.replace("-", "–")
+MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+def nurC30(D):
+    c = D["newdata"]["c30"]
+    return (f'{vd("c30", D)}. {c["all_sharks"]} young white sharks were tagged off southern California and tracked daily on listening stations ({LOGAN}). '
+            f'In the {c["n"]} seasons where a shark was tracked from August to March ({c["sharks"]} sharks, {c["y0"]}–{c["y1"]}), how late it stayed at the nursery '
+            f'(ρ = {rho(c["last_rho"])}, {pf(c["last_p"])}) and how much of the winter it spent there (ρ = {rho(c["winter_rho"])}, {pf(c["winter_p"])}) didn\'t follow '
+            'how warm the water was off Santa Barbara from July to December (NOAA OISST). Many of these sharks stay all year, and most seasons fall in 2017–2022, so the test is weak. '
+            'The NSW nurseries at Port Stephens and Stockton Beach are still untested: their tagging data isn\'t public.')
+def sealC31(D):
+    c = D["newdata"]["c31"]; m, k = c["main"], c["check"]; pr = k["colonies"]["Point Reyes"]
+    return (f'{vd("c31", D)}. Northern elephant seals founded three new mainland colonies in California: Año Nuevo (1975), Point Reyes (1981) and Piedras Blancas (1992). '
+            f'Within 25 km of them, white shark incidents didn\'t rise faster in the 20 years after each colony formed than incidents more than 100 km from any colony '
+            f'({m["near"]} incidents near them; {pf(m["p"])}). Within 50 km they rose more slowly ({pf(k["p"])}), mostly because the Point Reyes area had '
+            f'{pr["near_before"]} incidents in the 20 years before 1981 and {pr["near_after"]} after. Fewer people swim near protected colonies, which can explain that on its own. '
+            '(California Department of Fish and Wildlife incidents; colony founding years from the National Park Service and the Año Nuevo census.)')
+def _smart(D):
+    s = D["newdata"]["smart"]; b = s["bands"]
+    sb = "; ".join(f'{x["area"]} ({MON[x["month"] - 1]} {x["year"]})' for x in s["south_bull"])
+    return s, b, sb
+def smartC1(D):
+    s, b, sb = _smart(D)
+    return (f'First look, NSW: on SMART drumlines, which record how many days each area was fished, {b["north"]["pct"]:.0f}% of the bull, tiger and white sharks caught '
+            f'from Tweed to Yamba were bull sharks, {b["mid"]["pct"]:.0f}% from Coffs Harbour to Newcastle, and {b["south"]["bull"]} of {b["south"]["target"]} from the Central Coast south '
+            f'({seas(s["seasons"][0])} to {seas(s["seasons"][-1])}): {sb}. {NUMW.get(len(s["seasons"]), len(s["seasons"]))} seasons are too few for a trend; they set a baseline. ({SMARTL}.)')
+def smartC16(D):
+    s, b, sb = _smart(D); mo = s["bull_months"]; on = [i for i, v in enumerate(mo) if v]
+    peak = sorted(range(12), key=lambda i: -mo[i])[:3]
+    return (f'Drumline check (first look): the {s["bull_total"]} bull sharks caught on NSW SMART drumlines from 2020 to 2025 came between {MON[min(on, key=lambda i: (i - 10) % 12)]} and '
+            f'{MON[max(on, key=lambda i: (i - 10) % 12)]}, most in {", ".join(MON[i] for i in sorted(peak)[:-1])} and {MON[sorted(peak)[-1]]}. From the Central Coast south, the drumlines caught {b["south"]["bull"]}: {sb}. ({SMARTL}.)')
 def juvC30(D):
+    if "newdata" in D and "c30" in D["newdata"]: return nurC30(D)
     j = D["imos"]["c30"]
     return ('First look: the public data can\'t test this yet. ' + A("https://researchdata.edu.au/imos-animal-tracking-2007-ongoing/3961802", "IMOS Animal Tracking")
             + f' has {j["all_white"]} tagged white sharks in all. {j["sharks"]} young ones (under 3 m) were picked up off the Central Coast and Newcastle, '
@@ -365,7 +403,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "qldC6": (qldC6, ("tigerqld",)), "wkC18": (wkC18, ("exposure", "beachday")), "whaleC5": (whaleC5, ("whales",)),
          "whitecoolC5": (whitecoolC5, ("whitecool",)), "chlC4": (chlC4, ("chlorophyll",)), "tideC24": (tideC24, ("tides",)),
          "tigerC28": (tigerC28, ("tigerqld", "tigerrain")), "upC29": (upC29, ("upwelling",)),
-         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)),
+         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)), "sealC31": (sealC31, ("newdata",)), "smartC1": (smartC1, ("newdata",)), "smartC16": (smartC16, ("newdata",)),
          "shareC1": (shareC1, ("catchshare",)), "projC3": (projC3, ("proj",)),
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),

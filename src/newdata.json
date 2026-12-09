@@ -1,0 +1,132 @@
+{
+ "c30": {
+  "n": 28,
+  "sharks": 17,
+  "all_sharks": 27,
+  "y0": 2014,
+  "y1": 2022,
+  "last_rho": 0.08,
+  "last_p": 0.6869106009659981,
+  "winter_rho": -0.18,
+  "winter_p": 0.3513723830566711
+ },
+ "c31": {
+  "main": {
+   "km": 25,
+   "ratio": 0.57,
+   "p": 0.3678341387725641,
+   "colonies": {
+    "A\u00f1o Nuevo": {
+     "year": 1975,
+     "near_before": 3,
+     "near_after": 7,
+     "far_before": 4,
+     "far_after": 20
+    },
+    "Point Reyes": {
+     "year": 1981,
+     "near_before": 1,
+     "near_after": 1,
+     "far_before": 8,
+     "far_after": 16
+    },
+    "Piedras Blancas": {
+     "year": 1992,
+     "near_before": 0,
+     "near_after": 1,
+     "far_before": 14,
+     "far_after": 34
+    }
+   },
+   "near": 13
+  },
+  "check": {
+   "km": 50,
+   "ratio": 0.32,
+   "p": 0.013538225488145202,
+   "colonies": {
+    "A\u00f1o Nuevo": {
+     "year": 1975,
+     "near_before": 4,
+     "near_after": 8,
+     "far_before": 4,
+     "far_after": 20
+    },
+    "Point Reyes": {
+     "year": 1981,
+     "near_before": 11,
+     "near_after": 5,
+     "far_before": 8,
+     "far_after": 16
+    },
+    "Piedras Blancas": {
+     "year": 1992,
+     "near_before": 1,
+     "near_after": 1,
+     "far_before": 14,
+     "far_after": 34
+    }
+   },
+   "near": 30
+  },
+  "n": 179,
+  "last": 2022
+ },
+ "smart": {
+  "seasons": [
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25"
+  ],
+  "bands": {
+   "north": {
+    "bull": 98,
+    "target": 619,
+    "pct": 15.8
+   },
+   "mid": {
+    "bull": 24,
+    "target": 727,
+    "pct": 3.3
+   },
+   "south": {
+    "bull": 3,
+    "target": 468,
+    "pct": 0.6
+   }
+  },
+  "south_bull": [
+   {
+    "area": "Central Coast",
+    "year": 2024,
+    "month": 6
+   },
+   {
+    "area": "Eurobodalla",
+    "year": 2025,
+    "month": 2
+   },
+   {
+    "area": "Shellharbour",
+    "year": 2025,
+    "month": 2
+   }
+  ],
+  "bull_months": [
+   19,
+   34,
+   28,
+   24,
+   5,
+   5,
+   2,
+   0,
+   0,
+   0,
+   3,
+   12
+  ],
+  "bull_total": 132
+ }
+}

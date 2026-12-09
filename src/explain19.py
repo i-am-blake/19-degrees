@@ -125,15 +125,29 @@ def e_c43(D):
              f'<br><b>Against it.</b> Away from the Clarence River there {"is" if wc == 1 else "are"} {wc} shark-day{"" if wc == 1 else "s"} for a shark still under 150 cm, so what small sharks do in winter is known from one river. Large sharks are not absent in winter: {lg["winter_sharks"]} of {lg["sharks"]} were detected at least once.',
              'The result is strong and the checks agree, but it rests on one river, and the test was chosen after seeing that river\'s data. That holds it at "Leans yes".',
              "Winter tracking of small bull sharks in a second river, with sizes recorded. Lengths for the Manatee River sharks in Florida (claim C25) would test it on another continent.")
+def e_c30(D):
+    c = D["newdata"]["c30"]
+    return t("Whether young white sharks stay later at southern California nurseries, or spend more of the winter there, in seasons when the water off Santa Barbara is warmer than usual.",
+             f'<b>For the claim.</b> Nothing clear: across {c["n"]} full seasons of {c["sharks"]} tagged young sharks ({c["y0"]}–{c["y1"]}), the last day at the nursery barely moved with the July–December water temperature (ρ = {c["last_rho"]}, {pv(c["last_p"])}).'
+             f'<br><b>Against it.</b> The share of winter days spent at the nursery moved slightly the other way (ρ = {c["winter_rho"]}, {pv(c["winter_p"])}). Many of these sharks stay at the nursery all year, which leaves little room for a later departure to show.',
+             "Tracking by tag is strong evidence, but the test was chosen after seeing the data and covers few seasons, most of them 2017 to 2022.",
+             "More seasons, including cold ones, and the same test at the NSW nurseries at Port Stephens and Stockton Beach, whose tagging data isn't public.")
+def e_c31(D):
+    c = D["newdata"]["c31"]; m, k = c["main"], c["check"]; pr = m["colonies"]["Point Reyes"]; pr5 = k["colonies"]["Point Reyes"]
+    return t("Whether white shark incidents near California's three new mainland elephant seal colonies (Año Nuevo 1975, Point Reyes 1981, Piedras Blancas 1992) rose faster after each colony formed than incidents far from any colony, over the same 20 years before and after.",
+             f'<b>For the claim.</b> Nothing: within 25 km, {m["near"]} incidents in all, and the change after each colony formed was no larger than elsewhere ({pv(m["p"])}).'
+             f'<br><b>Against it.</b> Within 50 km incidents rose more slowly near the colonies than far away ({pv(k["p"])}), mostly because the Point Reyes area had {pr5["near_before"]} incidents in the 20 years before 1981 and {pr5["near_after"]} in the 20 after.',
+             "Incident records have no count of people in the water, and people mostly stay away from protected colonies, so fewer incidents near them may mean fewer swimmers rather than fuller sharks. The numbers near each colony are small.",
+             "A place where seals and swimmers share the same beaches, such as Cape Cod, with counts of people in the water.")
 def e_c44(D):
     c = D["newclaims"]["c44"]; e, l, s = c["early"], c["late"], c["species"]; d = {x["decade"]: x for x in c["decades"]}
     return t("Whether more people injured in an unprovoked shark bite in Australia survive than in past decades.",
              f'<b>For the claim.</b> {e["pct"]}% of injured victims died in 1960–1989 ({e["fatal"]} of {e["n"]}), against {l["pct"]}% from 2000 to {c["last_year"]} ({l["fatal"]} of {l["n"]}). ' + chance(c["p"]) +
              f' Tiger shark bites fell from {s["tiger"]["early"]["pct"]}% to {s["tiger"]["late"]["pct"]}%.'
              f'<br><b>Against it.</b> White shark bites went from {s["white"]["early"]["pct"]}% to {s["white"]["late"]["pct"]}% and bull shark bites from {s["bull"]["early"]["pct"]}% to {s["bull"]["late"]["pct"]}%. '
-             f'Deaths per decade haven\'t fallen ({d[2010]["fatal"]} in the 2010s, {d[max(d)]["fatal"]} so far in the 2020s), while recorded injuries rose from {d[1960]["injured"]} in the 1960s to {d[2010]["injured"]} in the 2010s.',
-             "The overall drop is real in the records, but it doesn't show for the two sharks behind most deaths, and more minor bites being recorded can lower the share on its own. Bite records also reach \"Leans yes\" at most.",
-             "A measure of how severe each wound was, so like can be compared with like, and the time it took to stop the bleeding (see C9 and C12).")
+             f'Deaths per decade haven\'t fallen ({d[2010]["fatal"]} in the 2010s, {d[max(d)]["fatal"]} so far in the 2020s), while recorded injuries rose from {d[1960]["injured"]} in the 1960s to {d[2010]["injured"]} in the 2010s.' + (f' Setting minor bites aside, {c["nominor"]["early"]["pct"]}% died in 1960–1989 and {c["nominor"]["late"]["pct"]}% since 2000 ({pv(c["nominor"]["p"])}), so the drop is not only more minor bites being recorded.' if "nominor" in c else ''),
+             "The overall drop is real in the records and holds with minor bites set aside, but it doesn't show for the two sharks behind most deaths. Bite records also reach \"Leans yes\" at most.",
+             "Wound details and the time it took to stop the bleeding (see C9 and C12), so survival can be compared bite by bite.")
 def e_c45(D):
     c = D["newclaims"]["c45"]; e, l = c["early"], c["late"]
     return t("Whether Hawaii's tiger shark incidents are becoming more concentrated in September to November.",
