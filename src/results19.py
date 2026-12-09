@@ -279,7 +279,14 @@ def survC44(D):
             f'and {l["pct"]}% from 2000 to {c["last_year"]} ({l["fatal"]} of {l["n"]}; {pf(c["p"])}). By shark, tiger shark bites went from {sp("tiger")}, '
             f'but white shark bites went from {sp("white")} and bull shark bites from {sp("bull")}. Deaths per decade haven\'t fallen: {d[2010]["fatal"]} in the 2010s and '
             f'{d[max(d)]["fatal"]} so far in the 2020s, while recorded injuries rose from {d[1960]["injured"]} in the 1960s to {d[2010]["injured"]} in the 2010s. '
-            f'More minor bites being recorded can lower the share on its own. ({ASIDL}, CC BY 4.0.)')
+            f'More minor bites being recorded can lower the share on its own. ' + nominorC44(c) + f'({ASIDL}, CC BY 4.0.)')
+def nominorC44(c):
+    m = c.get("nominor")
+    if not m: return ""
+    e, l, t = m["early"], m["late"], m["tiger"]
+    went = "still fell" if l["pct"] < e["pct"] and m["p"] < 0.05 else "no longer clearly fell"
+    return (f'Leaving out minor cuts, teeth marks and grazes, the share {went}: {e["pct"]}% of injured victims died in 1960–1989 ({e["fatal"]} of {e["n"]}) '
+            f'and {l["pct"]}% since 2000 ({l["fatal"]} of {l["n"]}; {pf(m["p"])}); after tiger shark bites, {t["early"]["pct"]}% to {t["late"]["pct"]}%. ')
 def absC18(D):
     a = D["abspop"]; e, l = a["early"], a["late"]
     went = "rose" if l["rate"] > e["rate"] else "fell"
