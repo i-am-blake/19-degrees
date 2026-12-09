@@ -103,10 +103,11 @@ def g_c25(D):
     if "daily" in D:  # the stricter daily test, with its rule set in advance: under 5% of US shark-days below 19°C
         v = down(v, D["daily"]["us"]["bull"]["below19_pct"] < D["daily"]["rule"]["supports_below_pct"])
     return v
-def g_c44(D):  # survival: main test on all bites; the drop must also show for white and bull shark bites
+def g_c44(D):  # survival: main test on all bites; the drop must also show for white and bull shark bites, and with minor bites set aside
     c = D["newclaims"]["c44"]; e, l = c["early"], c["late"]
     same = all(c["species"][s]["late"]["pct"] < c["species"][s]["early"]["pct"] for s in ("white", "tiger", "bull"))
-    return down(V(l["pct"] < e["pct"], c["p"]), same)
+    m = c.get("nominor"); serious = not m or (m["late"]["pct"] < m["early"]["pct"] and m["p"] < 0.05)
+    return down(V(l["pct"] < e["pct"], c["p"]), same and serious)
 def g_c45(D): c = D["newclaims"]["c45"]; return V(c["late"]["pct"] > c["early"]["pct"], c["p"])
 def g_c46(D):  # the share must be over half in the full record (main test) and in the last 10 years (check)
     c = D["newclaims"]["c46"]; return down(V(c["all"]["pct_other"] > 50, c["all"]["p"]), c["recent"]["pct_other"] > 50)

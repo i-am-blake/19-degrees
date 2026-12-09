@@ -1,7 +1,8 @@
 """Claims C44 (survival), C45 (Hawaii tiger shark season), C46 (what shark-control gear catches) and the El Nino check on C32.
 Usage: python3 -I newclaims19.py <asid.csv> <hawaii_incidents.csv> <scp-numbers-caught.xlsx> <sst_dir> [newclaims.json]
 C44  Australian Shark-Incident Database: share of injured victims of unprovoked bites who died, 1960-1989 against 2000 on
-     (Fisher's exact test), by decade and for white, tiger and bull sharks.
+     (Fisher's exact test), by decade and for white, tiger and bull sharks; again with minor bites set aside (injured victims
+     whose wound is recorded as minor lacerations, teeth marks, abrasion or a surface wound, or not recorded).
 C45  Hawaii DLNR incident list: share of tiger shark incidents in September-November, against a quarter of the year
      (binomial), and up to 2010 against after (Fisher's exact test).
 C46  Queensland Shark Control Program catch: tiger, bull and white sharks (the three this site studies) against every
@@ -22,8 +23,10 @@ def ym(r):
 rows = [r for r in csv.DictReader(open(asid, encoding="utf-8")) if r.get("Provoked/unprovoked", "").strip() == "unprovoked"]
 hurt = [r for r in rows if ym(r) and r.get("Victim.injury", "").strip().lower() in ("injured", "fatal")]
 fatal = lambda r: r["Victim.injury"].strip().lower() == "fatal"
-def grp(lo, hi, sp=None):
-    s = [r for r in hurt if lo <= ym(r)[0] < hi and (sp is None or sp in r.get("Shark.common.name", "").lower())]
+MINOR = {"minor lacerations", "other: teeth marks", "abrasion", "surface wound", ""}
+def grp(lo, hi, sp=None, nominor=False):
+    s = [r for r in hurt if lo <= ym(r)[0] < hi and (sp is None or sp in r.get("Shark.common.name", "").lower())
+         and not (nominor and not fatal(r) and r.get("Injury.severity", "").strip().lower() in MINOR)]
     f = sum(map(fatal, s)); return dict(n=len(s), fatal=f, pct=round(100 * f / len(s)) if s else None)
 dec = collections.defaultdict(lambda: [0, 0])
 for r in hurt:
@@ -34,7 +37,11 @@ early, late = grp(1960, 1990), grp(2000, last + 1)
 D["c44"] = dict(early=early, late=late, last_year=last,
                 p=float(stats.fisher_exact([[early["fatal"], early["n"] - early["fatal"]], [late["fatal"], late["n"] - late["fatal"]]])[1]),
                 decades=[dict(decade=d, injured=n, fatal=f, pct=round(100 * f / n)) for d, (n, f) in sorted(dec.items())],
-                species={sp: dict(early=grp(1960, 1990, sp), late=grp(2000, last + 1, sp)) for sp in ("white", "tiger", "bull")})
+                species={sp: dict(early=grp(1960, 1990, sp), late=grp(2000, last + 1, sp)) for sp in ("white", "tiger", "bull")},
+                nominor=dict(early=grp(1960, 1990, nominor=True), late=grp(2000, last + 1, nominor=True),
+                             tiger=dict(early=grp(1960, 1990, "tiger", True), late=grp(2000, last + 1, "tiger", True))))
+_m = D["c44"]["nominor"]; _e, _l = _m["early"], _m["late"]
+_m["p"] = float(stats.fisher_exact([[_e["fatal"], _e["n"] - _e["fatal"]], [_l["fatal"], _l["n"] - _l["fatal"]]])[1])
 
 # ---- C45: Hawaii tiger shark season ----
 def hd(r):
