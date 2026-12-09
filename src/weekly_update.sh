@@ -55,6 +55,7 @@ python3 -I attention19.py asid.csv hawaii.json attention.json || warn "Attention
 # Claims C44 (survival), C45 (Hawaii tiger season), C46 (gear catch) and the El Nino check on C32
 { [ -n "$HI" ] && [ -s ocean/scp-numbers-caught.xlsx ] && python3 -I newclaims19.py asid.csv "$HI" ocean/scp-numbers-caught.xlsx sst newclaims.json; } || warn "C44-C46 step failed, page keeps last numbers"
 { f=$(ls ocean/california_*.xlsx 2>/dev/null | head -n 1); [ -n "$f" ] && [ -s ocean/oisst_california_santa_barbara.csv ] && python3 -I newdata19.py ocean/oisst_california_santa_barbara.csv "$f" newdata.json; } || warn "C30, C31 and drumline step failed, page keeps last numbers"
+python3 -I lines19.py lines.json || warn "C47 step failed, page keeps last numbers"
 # Claims C32, C33, C34, C35, C42 and C45 (sea temperature): tested monthly by fetch-freetests.yml, saved on ocean-data
 [ -s ocean/freetests.json ] && cp ocean/freetests.json . || warn "free-data tests not on ocean-data yet, page keeps last numbers"
 # C34 counts bites, so it must use this week's database version, like the rest of the page. If a newer version came out after

@@ -1,0 +1,44 @@
+{
+ "Eastern Australia": {
+  "length_km": 1761,
+  "trend_km_decade": 37,
+  "p": 1.0779509968778669e-13,
+  "early_km": 1107,
+  "late_km": 1326,
+  "shift_km": 219,
+  "capped": 0,
+  "years": 76,
+  "y0": 1950,
+  "y1": 2025,
+  "warm_end": "Fraser Island",
+  "cool_end": "Wilsons Promontory"
+ },
+ "US Atlantic": {
+  "length_km": 2120,
+  "trend_km_decade": 4,
+  "p": 0.006668881726346769,
+  "early_km": 1342,
+  "late_km": 1374,
+  "shift_km": 32,
+  "capped": 0,
+  "years": 76,
+  "y0": 1950,
+  "y1": 2025,
+  "warm_end": "southern Florida",
+  "cool_end": "Cape Cod"
+ },
+ "Southeast Africa": {
+  "length_km": 2038,
+  "trend_km_decade": 65,
+  "p": 9.729969831907696e-17,
+  "early_km": 1620,
+  "late_km": 1949,
+  "shift_km": 329,
+  "capped": 16,
+  "years": 76,
+  "y0": 1950,
+  "y1": 2025,
+  "warm_end": "southern Mozambique",
+  "cool_end": "Cape Agulhas"
+ }
+}

@@ -139,6 +139,13 @@ def e_c31(D):
              f'<br><b>Against it.</b> Within 50 km incidents rose more slowly near the colonies than far away ({pv(k["p"])}), mostly because the Point Reyes area had {pr5["near_before"]} incidents in the 20 years before 1981 and {pr5["near_after"]} in the 20 after.',
              "Incident records have no count of people in the water, and people mostly stay away from protected colonies, so fewer incidents near them may mean fewer swimmers rather than fuller sharks. The numbers near each colony are small.",
              "A place where seals and swimmers share the same beaches, such as Cape Cod, with counts of people in the water.")
+def e_c47(D):
+    c = D["lines"]; u, a, e = c["US Atlantic"], c["Southeast Africa"], c["Eastern Australia"]
+    return t(f'Whether the line where the sea is 19°C or warmer for at least half the year has moved toward the pole since {u["y0"]} along the US Atlantic coast and the southeast African coast, as it has off eastern Australia.',
+             f'<b>For the claim.</b> It moved on both: about {a["trend_km_decade"]} km a decade off southeast Africa and {u["trend_km_decade"]} km a decade off the US Atlantic ({pv(max(u["p"], a["p"]))}), against {e["trend_km_decade"]} km a decade off eastern Australia.'
+             f'<br><b>Against it.</b> The US shift is small, {u["shift_km"]} km between 1950–79 and the last decade, because the line sits near Cape Hatteras, where the Gulf Stream turns away from the coast. The African coast stayed warm for half the year end to end in {a["capped"]} of {a["years"]} years, so the line there sometimes has nowhere further to go.',
+             "Measured sea temperature is the claim's own measure, but the grid is coarse near the coast, the test was chosen after seeing the data, and yearly values follow each other, which makes the p-values optimistic.",
+             "Finer coastal temperature (such as NOAA OISST at 0.25°), and the same test on the coasts of Brazil and western Australia.")
 def e_c44(D):
     c = D["newclaims"]["c44"]; e, l, s = c["early"], c["late"], c["species"]; d = {x["decade"]: x for x in c["decades"]}
     return t("Whether more people injured in an unprovoked shark bite in Australia survive than in past decades.",
