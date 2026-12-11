@@ -248,8 +248,8 @@ def maC25(D):
            + f'<line x1="{left}" x2="{left + 12 * band - 18}" y1="{y0 + h}" y2="{y0 + h}" stroke="currentColor" opacity=".4"/><text x="4" y="{y0 + h + 34}" fill="currentColor" opacity=".7">Sea °C</text>'
            f'<text x="60" y="275" fill="currentColor" opacity=".7">Orange: months at 19°C or warmer; blue: cooler (2021–2024 average). Detections, all receivers combined.</text></svg>')
     return (f'<b>Off Massachusetts, white sharks are detected most in the warmest months.</b> Of {tot:,} acoustic detections of tagged white sharks on receivers along the '
-            f'Massachusetts coast in 2021–2024, {round(100 * m["warm_det"] / tot)}% came in months when the sea averaged 19°C or warmer (July to September), although only '
-            f'{m["inwater_warm"]} of the {m["inwater_months"]} months receivers were in the water (May to January) were that warm. Detections peaked in {MON[pk]}, at a monthly '
+            f'Massachusetts coast in 2021–2024, {round(100 * m["warm_det"] / tot)}% came in months when the sea averaged 19°C or warmer (July to September), although only about a third of the months '
+            f'receivers were in the water (late April to January; {m["inwater_warm"]} of the {m["inwater_months"]} full months from May) were that warm. Detections peaked in {MON[pk]}, at a monthly '
             f'average of {m["sst"][pk]:.1f}°C, stayed high into October, at {m["sst"][9]:.1f}°C, and had all but stopped by January ({m["det"][0]} detections), while the receivers '
             'were still listening. A detection is logged each time a tagged shark passes a receiver, so a few sharks that stay near one receiver count many times. '
             f'(Data: Massachusetts Division of Marine Fisheries and Atlantic White Shark Conservancy, {LOGBOOK}. Sea temperature: HadISST.)' + svg)
