@@ -296,6 +296,13 @@
      "license": "CC BY 4.0"
     },
     {
+     "name": "Massachusetts white shark detections",
+     "url": "https://shiny.atlanticwhiteshark.org/logbook/",
+     "from": "Massachusetts Division of Marine Fisheries and Atlantic White Shark Conservancy, White Shark Logbook (monthly detections shared with this site)",
+     "used_for": "Monthly detections of tagged white sharks, all receivers combined, 2021 to 2024; claim C25",
+     "license": "Shown with the Conservancy's permission; no data file is published"
+    },
+    {
      "name": "Young white shark tracking, southern California",
      "url": "https://doi.org/10.5061/dryad.stqjq2cbz",
      "from": "Logan, R. K. (2024), Data from: Long-term tracking captures the timing of ontogenetic niche shifts in Northeast Pacific white sharks, Dryad. Paper: Logan, R. K. et al. (2024), Ecosphere 15(10), doi:10.1002/ecs2.70034",

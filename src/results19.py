@@ -225,6 +225,34 @@ def linesC47(D):
             f'In {a["capped"]} of {a["years"]} years the whole African coast stayed warm for half the year, so its shift is understated. '
             'The grid is 1° (about 100 km), coarse near the coast, and yearly values follow each other, so the p-values are optimistic. '
             f'({A("https://www.metoffice.gov.uk/hadobs/hadisst/", "HadISST")}, Met Office Hadley Centre.)')
+# Massachusetts white shark detections, 2021-2024 (Massachusetts Division of Marine Fisheries and Atlantic White Shark
+# Conservancy, shared with this site). At the Conservancy's request no data file is published: only the totals shown on
+# the site, all receivers combined, are kept here. Sea temperature: HadISST, mean of three 1-degree cells off Massachusetts.
+MA = dict(months=["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+          det=[17, 0, 0, 0, 1478, 13885, 61506, 202374, 152193, 159024, 82250, 9846],
+          sst=[7.3, 5.7, 5.5, 7.7, 11.1, 16.6, 20.4, 21.4, 19.5, 16.0, 12.8, 9.4],
+          warm_det=416073, inwater_months=36, inwater_warm=12)
+LOGBOOK = A("https://shiny.atlanticwhiteshark.org/logbook/", "White Shark Logbook")
+def maC25(D):
+    m = MA; tot = sum(m["det"]); pk = max(range(12), key=lambda i: m["det"][i])
+    peak = max(m["det"]); left, y0, h, band, bw = 60, 40, 170, 52, 34
+    bars = []
+    for i in range(12):
+        hh = m["det"][i] / peak * h; warm = m["sst"][i] >= 19; x = left + i * band
+        bars.append(f'<rect x="{x}" y="{y0 + h - hh:.1f}" width="{bw}" height="{hh:.1f}" fill="{"var(--warm)" if warm else "var(--cold)"}"><title>{m["months"][i]}: {m["det"][i]:,} detections; sea {m["sst"][i]:.1f}°C</title></rect>')
+        if m["det"][i] >= 50000: bars.append(f'<text x="{x + bw / 2}" y="{y0 + h - hh - 5:.1f}" text-anchor="middle" fill="currentColor">{round(m["det"][i] / 1000)}k</text>')
+        bars.append(f'<text x="{x + bw / 2}" y="{y0 + h + 16}" text-anchor="middle" fill="currentColor" opacity=".7">{m["months"][i]}</text>'
+                    f'<text x="{x + bw / 2}" y="{y0 + h + 34}" text-anchor="middle" fill="currentColor" opacity="{1 if warm else .7}">{m["sst"][i]:.1f}°</text>')
+    svg = (f'<svg viewBox="0 0 700 290" role="img" aria-label="Massachusetts white shark detections by month" style="display:block;width:100%;max-width:700px;margin:14px 0 4px;font-size:12px">'
+           f'<text x="60" y="22" font-size="15" font-weight="600" fill="currentColor">Most detections came in the warmest months</text>' + "".join(bars)
+           + f'<line x1="{left}" x2="{left + 12 * band - 18}" y1="{y0 + h}" y2="{y0 + h}" stroke="currentColor" opacity=".4"/><text x="4" y="{y0 + h + 34}" fill="currentColor" opacity=".7">Sea °C</text>'
+           f'<text x="60" y="275" fill="currentColor" opacity=".7">Orange: months at 19°C or warmer; blue: cooler (2021–2024 average). Detections, all receivers combined.</text></svg>')
+    return (f'<b>Off Massachusetts, white sharks are detected most in the warmest months.</b> Of {tot:,} acoustic detections of tagged white sharks on receivers along the '
+            f'Massachusetts coast in 2021–2024, {round(100 * m["warm_det"] / tot)}% came in months when the sea averaged 19°C or warmer (July to September), although only '
+            f'{m["inwater_warm"]} of the {m["inwater_months"]} months receivers were in the water (May to January) were that warm. Detections peaked in {MON[pk]}, at a monthly '
+            f'average of {m["sst"][pk]:.1f}°C, stayed high into October, at {m["sst"][9]:.1f}°C, and had all but stopped by January ({m["det"][0]} detections), while the receivers '
+            'were still listening. A detection is logged each time a tagged shark passes a receiver, so a few sharks that stay near one receiver count many times. '
+            f'(Data: Massachusetts Division of Marine Fisheries and Atlantic White Shark Conservancy, {LOGBOOK}. Sea temperature: HadISST.)' + svg)
 def juvC30(D):
     if "newdata" in D and "c30" in D["newdata"]: return nurC30(D)
     j = D["imos"]["c30"]
@@ -412,7 +440,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "qldC6": (qldC6, ("tigerqld",)), "wkC18": (wkC18, ("exposure", "beachday")), "whaleC5": (whaleC5, ("whales",)),
          "whitecoolC5": (whitecoolC5, ("whitecool",)), "chlC4": (chlC4, ("chlorophyll",)), "tideC24": (tideC24, ("tides",)),
          "tigerC28": (tigerC28, ("tigerqld", "tigerrain")), "upC29": (upC29, ("upwelling",)),
-         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)), "sealC31": (sealC31, ("newdata",)), "linesC47": (linesC47, ("lines",)), "smartC1": (smartC1, ("newdata",)), "smartC16": (smartC16, ("newdata",)),
+         "stationsC16": (stationsC16, ("imos",)), "juvC30": (juvC30, ("imos",)), "sealC31": (sealC31, ("newdata",)), "linesC47": (linesC47, ("lines",)), "maC25": (maC25, ()), "smartC1": (smartC1, ("newdata",)), "smartC16": (smartC16, ("newdata",)),
          "shareC1": (shareC1, ("catchshare",)), "projC3": (projC3, ("proj",)),
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
