@@ -1,41 +1,41 @@
 {
  "c34": {
-  "ramps": 2967,
-  "beaches": 7807,
+  "ramps": 2986,
+  "beaches": 7829,
   "all": {
-   "n": 812,
-   "closer": 400,
-   "pct": 49,
-   "p": 0.6995,
-   "bite_km": 1.7,
-   "beach_km": 1.6
+   "n": 830,
+   "closer": 402,
+   "pct": 48,
+   "p": 0.3855,
+   "bite_km": 1.8,
+   "beach_km": 1.7
   },
   "bull": {
    "n": 177,
-   "closer": 101,
-   "pct": 57,
-   "p": 0.0709,
+   "closer": 104,
+   "pct": 59,
+   "p": 0.0239,
    "bite_km": 0.8,
    "beach_km": 1.0
   },
   "open_coast": {
-   "n": 578,
-   "closer": 264,
-   "pct": 46,
-   "p": 0.0414,
+   "n": 596,
+   "closer": 278,
+   "pct": 47,
+   "p": 0.1101,
    "bite_km": 2.0,
    "beach_km": 1.7
   },
   "bull_open_coast": {
    "n": 33,
-   "closer": 9,
-   "pct": 27,
-   "p": 0.0135,
+   "closer": 12,
+   "pct": 36,
+   "p": 0.1628,
    "bite_km": 2.2,
-   "beach_km": 1.5
+   "beach_km": 1.8
   },
-  "asid_record": "22262542",
-  "updated": "2026-11-25"
+  "asid_record": "24814427",
+  "updated": "2026-12-14"
  },
  "c42": {
   "periods": [
@@ -43,26 +43,26 @@
     "years": "1995\u20132004",
     "species": 10,
     "records": 93,
-    "effort": 93311,
+    "effort": 93334,
     "median_limit": -29.0
    },
    {
     "years": "2005\u20132014",
     "species": 10,
-    "records": 1225,
-    "effort": 372521,
+    "records": 1226,
+    "effort": 372543,
     "median_limit": -34.0
    },
    {
     "years": "2015\u20132025",
     "species": 10,
-    "records": 4568,
-    "effort": 201144,
+    "records": 4570,
+    "effort": 201415,
     "median_limit": -36.0
    }
   ],
   "species": 10,
-  "updated": "2026-11-25"
+  "updated": "2026-12-14"
  },
  "c32": {
   "models": [
@@ -94,20 +94,20 @@
   "updated": "2026-11-24"
  },
  "c45": {
-  "n": 74,
+  "n": 77,
   "warm": {
-   "n": 34,
-   "son": 16,
-   "pct": 47
+   "n": 37,
+   "son": 17,
+   "pct": 46
   },
   "cool": {
    "n": 40,
    "son": 13,
    "pct": 32
   },
-  "p": 0.2375,
-  "years": 23,
-  "updated": "2026-11-25"
+  "p": 0.2508,
+  "years": 24,
+  "updated": "2026-12-14"
  },
  "c35": {
   "built": {
@@ -140,7 +140,7 @@
    "pct": 43
   },
   "p": 0.5557,
-  "updated": "2026-11-25"
+  "updated": "2026-12-14"
  },
  "c33": {
   "areas": [
@@ -256,6 +256,6 @@
   "rise_more_cleared": 1.0150000000000001,
   "rise_less_cleared": 1.68,
   "rises": 7,
-  "updated": "2026-11-25"
+  "updated": "2026-12-14"
  }
 }
