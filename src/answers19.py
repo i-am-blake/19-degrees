@@ -186,7 +186,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={},
                   "- [Research](https://19-degrees.org/research): every claim, its grade, data, method and history",
                   "- [Story](https://19-degrees.org/story): the 19°C line explained with charts",
                   "- [Safety](https://19-degrees.org/safety): what the evidence says about shark safety products and programs",
-                  "- [Open data](https://19-degrees.org/data/): the data files behind the charts", "- [Season and rain](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches",
+                  "- [Open data](https://19-degrees.org/data/): the data files behind the charts", "- [Season Watch](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches",
                   "- [Incidents](https://19-degrees.org/incidents/): news-reported incidents in context, without names", "- [Sources](https://19-degrees.org/sources): every data source and its license",
                   "- [Answers as data](https://19-degrees.org/questions/answers.json)", ""]
         open(os.path.join(out, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
