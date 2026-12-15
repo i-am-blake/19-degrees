@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def build(write, page):
     S = json.load(open(os.path.join(HERE, "season.json"), encoding="utf-8"))
     to = max(v["data_to"] for v in S.values())
-    body = CSS + """  <p class="lead">Pick a beach to see when the sea is warm enough for bull sharks, then and now, and how much rain fell this week on the river behind it.</p>
+    body = CSS + """  <p class="lead"><b>Shark season and rain at your beach.</b> Pick a beach to see when the sea is warm enough for bull sharks, then and now, and how much rain fell this week on the river behind it.</p>
   <div class="seas">
    <div class="chips" id="pick" role="group" aria-label="Beach"></div>
    <div class="srgrid">
@@ -59,7 +59,7 @@ fetch("/data/rain-watch.json").then(r=>r.json()).then(j=>{R=j.beaches||{};rain(c
   </script>
 """
     body = body.replace("__J__", json.dumps(S, ensure_ascii=False)).replace("__TO__", f"{int(to[8:10])} {['January','February','March','April','May','June','July','August','September','October','November','December'][int(to[5:7]) - 1]} {to[:4]}")
-    return [write("season", page("season", "Shark season and rain at your beach", "Tools", body,
+    return [write("season", page("season", "Season Watch", "Tools", body,
                   desc="When the sea off ten NSW and Gold Coast beaches is warm enough for bull sharks, compared with the 1980s, and this week's rain in the river behind each beach."))]
 
 CSS = """  <style>
