@@ -128,7 +128,7 @@ python3 -I check19.py 19-degrees.html asid.csv
 mkdir -p pub/launch pub/fonts
 for f in favicon.ico favicon.svg apple-touch-icon.png icon-32.png icon-192.png icon-512.png site.webmanifest LICENSE; do cp "$R/$f" pub/launch/; done
 cp launch/head.html pub/launch/head.html; cp -r "$R/fonts/." pub/fonts/
-python3 -I export19.py 19-degrees.html pub; python3 -I classroom19.py 19-degrees.html pub; python3 -I notebook19.py pub
+python3 -I export19.py 19-degrees.html pub; python3 -I classroom19.py 19-degrees.html pub; python3 -I notebook19.py pub 19-degrees.html
 python3 -I share19.py 19-degrees.html pub/share || { warn "share images skipped, keeping last week's"; rm -rf pub/share; cp -r "$R/share" pub/share; }
 # the LinkedIn carousel, from this week's numbers
 python3 -I carousel19.py 19-degrees.html pub/share || warn "LinkedIn carousel skipped, keeping last week's"
