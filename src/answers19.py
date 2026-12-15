@@ -109,6 +109,41 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={},
         li = "".join(f'<li><a href="/claims/{c}"><b>{CLAIMS[c]["label"]}:</b> {esc(CLAIMS[c]["title"])}</a></li>'
                      for c in a["claims"] if c in CLAIMS)
         return f'<ul class="qclaims">{li}</ul>' if li else ""
+    def came_out(c):
+        """The claim's own result, from its card: the first sentence and any check that cuts against it."""
+        m = re.search(r"<dt>What came out</dt><dd>(.*?)</dd>", CLAIMS[c].get("body", ""), re.S)
+        if not m: return ""
+        parts = re.split(r"(?<=[.?!])\s+(?=[A-Z])", text(m.group(1)))
+        keep = parts[:1] + [x for x in parts[1:] if x.startswith("Check:")]
+        return " ".join(keep)
+    def evidence(a):
+        """Each claim behind the answer, with its grade today and what its test found."""
+        li = ""
+        for c in a["claims"]:
+            if c not in CLAIMS: continue
+            g = CLAIMS[c]["grade"]; r = came_out(c)
+            li += (f'<li><a href="/claims/{c}"><b>{CLAIMS[c]["label"]}:</b> {esc(CLAIMS[c]["title"])}</a> <span class="{CLAIMS[c]["cls"]}">{esc(g)}</span>'
+                   + (f'<span class="qres">{esc(r)}</span>' if r else '<span class="qres">Not tested yet.</span>' if g == "Not yet tested" else "") + "</li>")
+        return f'<ul class="qclaims">{li}</ul>' if li else ""
+    def numbers(a):
+        """A small table of the figures behind a counted answer: from the page's own data where it has them, else from the answer's file."""
+        t = a.get("table")
+        if a["id"] == "common_au" and D.get("ratio"):
+            r = D["ratio"]; w = r["window"]; ym = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
+            t = {"head": ["", f"{ym(w['start'])} to {ym(w['end'])}"], "rows": [["Coastal drowning deaths", f"{r['drown']:,}"], ["Deaths from shark bites", f"{r['shark']:,}"],
+                 ["Drownings for every shark death", f"about {round(r['drown'] / r['shark'])}"]]}
+        if not t: return ""
+        return ('  <h2>The numbers</h2>\n  <div class="tbl"><table><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in t["head"]) + "</tr></thead><tbody>"
+                + "".join("<tr>" + "".join(f"<td>{esc(x)}</td>" for x in row) + "</tr>" for row in t["rows"]) + "</tbody></table></div>\n")
+    HOW = {"fact": "This is a count from the sources named on this page, not a test. It is updated when they publish new figures, and the line under the answer says what period it covers.",
+           "lean": "This answer rests on the claims listed on this page. They have some evidence behind them but are still being tested. If a claim's grade changes, the answer is taken down until it has been reviewed.",
+           "open": "The evidence here is early: the data is thin, or the tests don't agree. Read the answer as the best reading so far, not a settled one.",
+           "none": "No one has published the data that would answer this. This page says what data would."}
+    def related(a):
+        """Three other questions: ones that share a claim first, then the same region, then the rest, in search order."""
+        key = lambda b: (0 if set(b["claims"]) & set(a["claims"]) else 1, 0 if b.get("region") == a.get("region") else 1)
+        rest = sorted((b for b in A if b["id"] != a["id"]), key=key)[:3]
+        return "".join(f'<li><a href="/questions/{b.get("long_page") or b["slug"]}">{esc(b["q"])}</a></li>' for b in rest)
     def card(a, n, where_extra=""):
         url = f'/questions/{a.get("long_page") or a["slug"]}'
         ul = "".join(f"<li>{x}</li>" for x in a["detail"])
@@ -157,13 +192,15 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={},
     for a in A:
         if a.get("long_page"): continue
         secs = ""
+        secs += numbers(a)
         if a["detail"]: secs += "  <h2>What we know</h2>\n  <ul>" + "".join(f"<li>{x}</li>" for x in a["detail"]) + "</ul>\n"
-        if a["claims"]: secs += "  <h2>The evidence</h2>\n  <p>Each claim is tested on the Research page, with its data, method and limits.</p>\n  " + claims_ul(a) + "\n"
+        if a["claims"]: secs += "  <h2>The evidence</h2>\n  <p>Each claim behind this answer, its grade today and what its test found. The full data, method and limits are on each claim's page.</p>\n  " + evidence(a) + "\n"
+        secs += f'  <h2>How sure is this?</h2>\n  <p>{_chip(a["status"], a["cls"])} {HOW[a["cls"]]}</p>\n'
         if a.get("see"): secs += f'  <p><a href="{a["see"][1]}">{esc(a["see"][0])}</a></p>\n'
         if a.get("need"): secs += "  <h2>Still to find out</h2>\n  " + need(a["need"]) + "\n"
         if a.get("src"): secs += f"  <h2>Sources</h2>\n  <p>{esc(a['src'])}</p>\n"
         secs += f'  <h2>Cite this</h2>\n  <p class="note">19 Degrees ({built[:4]}). {esc(a["q"])} https://19-degrees.org/questions/{a["slug"]} (updated {built}). Free to reuse with credit (CC BY 4.0).</p>\n'
-        secs += '  <h2>More questions</h2>\n  <p><a href="/questions/">What people ask about sharks, answered</a></p>\n'
+        secs += f'  <h2>Related questions</h2>\n  <ul>{related(a)}</ul>\n  <p><a href="/questions/">All the questions →</a></p>\n'
         body = (f'  <p class="answer">{a["a"]}</p>\n  <p class="meta">{esc(a["status"])}' + (f' · {esc(a["asof"])}' if a.get("asof") else "") + "</p>\n" + secs
                 + '  <p class="note">General information only, not safety, medical or professional advice. Follow lifesavers, beach signs and local authorities. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["q"], "description": text(a["a"])[:300], "dateModified": D.get("built", "")[:10],

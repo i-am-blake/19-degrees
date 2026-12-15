@@ -195,13 +195,40 @@
    "status": "Counted",
    "cls": "fact",
    "a": "Not in recent years. Confirmed unprovoked bites worldwide were 69 in 2023, 47 in 2024 and 65 in 2025, close to the 2020–2024 average of 61 a year.",
-   "detail": [],
+   "detail": [
+    "The count moved between 47 and 69 over these three years, so one year up or down is not a trend.",
+    "A count of bites is not a rate: it doesn't account for how many people were in the water."
+  ],
    "claims": [],
    "src": "International Shark Attack File, 2023, 2024 and 2025 summaries",
    "slug": "are-shark-attacks-increasing",
    "fresh": {
     "text": "worldwide figures for 2023 to 2025",
     "next": "2027-02-28"
+   },
+   "table": {
+    "head": [
+     "Year",
+     "Confirmed unprovoked bites worldwide"
+    ],
+    "rows": [
+     [
+      "2023",
+      "69"
+     ],
+     [
+      "2024",
+      "47"
+     ],
+     [
+      "2025",
+      "65"
+     ],
+     [
+      "2020–2024 average",
+      "61 a year"
+     ]
+    ]
    }
   },
   {
