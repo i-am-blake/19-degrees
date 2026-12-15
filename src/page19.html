@@ -549,6 +549,7 @@ table.dt thead th{color:var(--muted);font-weight:600}
 .dneed .dc{display:inline-block;margin-left:4px;font-family:var(--f-data);font-size:12px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
 .dsteps{margin:6px 0 0;padding-left:22px;font-size:15.5px}.dsteps li{margin:8px 0}
 .dbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.savechart{margin:14px 0 0}.savechart .ghbtn{background:none;font:inherit;font-weight:600;font-size:14px;cursor:pointer;min-height:40px;padding:8px 14px}.savechart .ghbtn:hover{border-color:#3395BE;background:rgba(51,149,190,.18)}
 .ghbtn{display:inline-block;padding:11px 16px;border:1px solid currentColor;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none}
 
 .sharegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:-4px}
@@ -2809,3 +2810,66 @@ try{const pt=[...document.querySelectorAll("#panel-works td .cstat")],w=document
 try{document.querySelector(".ftop").addEventListener("click",()=>{const r=matchMedia("(prefers-reduced-motion: reduce)").matches;scrollTo({top:0,behavior:r?"auto":"smooth"});const t=document.querySelector('[role=tab][aria-selected="true"]');if(t)t.focus({preventScroll:true});});}catch(e){console.error(e)}
 </script>
 
+<script>
+/* Save a chart as an image: the Story's three main charts, each with its heading, source and the site address drawn in,
+   so a shared picture still says where it came from. Fonts are embedded so the saved image matches the page. */
+(function(){
+  const rowsEl=document.getElementById("rows"), histEl=document.getElementById("hist"), zEl=document.getElementById("zmap");
+  if(!rowsEl&&!histEl&&!zEl) return;
+  const INK="#E8F1F2", MUTED="#8DADBD", SEA="#0B2C46", W=1200, PAD=56, CW=W-2*PAD;
+  let D={}; try{D=JSON.parse(document.getElementById("n19-data").textContent)}catch(e){}
+  const MONS="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+  const upTo=(v=>!v?"":typeof v==="string"?MONS[+v.slice(5,7)-1]+" "+v.slice(0,4):MONS[v.month-1]+" "+v.year)(D.asid_last);
+  const SRC_BITES="Australian Shark-Incident Database, 1900 to "+(upTo||"now"), SRC_SEA=SRC_BITES+" · HadISST sea temperature";
+  let fontCss=null;
+  async function fonts(){ if(fontCss!==null) return fontCss;
+    try{ const b64=async u=>{const r=await fetch(u); const a=new Uint8Array(await r.arrayBuffer()); let s=""; for(let i=0;i<a.length;i+=8192) s+=String.fromCharCode.apply(null,a.subarray(i,i+8192)); return btoa(s);};
+      const f=[["Bricolage Grotesque","400 800","bricolage.woff"],["Figtree","400 600","figtree.woff"],["Martian Mono","400 500","martian-mono.woff"]];
+      fontCss=(await Promise.all(f.map(async([n,w,file])=>`@font-face{font-family:"${n}";font-weight:${w};src:url(data:font/woff;base64,${await b64("/fonts/"+file)}) format("woff")}`))).join("");
+    }catch(e){ fontCss=""; } return fontCss; }
+  const PROPS=["fill","stroke","stroke-width","stroke-dasharray","stroke-linecap","stroke-linejoin","opacity","fill-opacity","stroke-opacity","font-family","font-size","font-weight","letter-spacing","text-anchor","dominant-baseline","visibility","display"];
+  async function svgImage(svg){
+    const bb=svg.getBoundingClientRect(), c=svg.cloneNode(true), src=[svg,...svg.querySelectorAll("*")], dst=[c,...c.querySelectorAll("*")];
+    src.forEach((e,i)=>{ if(!(e instanceof SVGElement)) return; const cs=getComputedStyle(e); let st=""; PROPS.forEach(p=>{const v=cs.getPropertyValue(p); if(v) st+=p+":"+v+";"}); dst[i].setAttribute("style",st); });
+    c.setAttribute("xmlns","http://www.w3.org/2000/svg"); c.setAttribute("width",bb.width); c.setAttribute("height",bb.height);
+    if(!c.getAttribute("viewBox")) c.setAttribute("viewBox",`0 0 ${bb.width} ${bb.height}`);
+    const st=document.createElementNS("http://www.w3.org/2000/svg","style"); st.textContent=await fonts(); c.insertBefore(st,c.firstChild);
+    const img=new Image(); img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(new XMLSerializer().serializeToString(c));
+    await img.decode(); return {img,w:bb.width,h:bb.height};
+  }
+  function wrap(ctx,text,maxW){ const out=[]; let line=""; text.split(/\s+/).forEach(w=>{ const t=line?line+" "+w:w; if(ctx.measureText(t).width>maxW&&line){out.push(line);line=w}else line=t; }); if(line) out.push(line); return out; }
+  async function build(o){
+    await document.fonts.ready;
+    const parts=[]; for(const p of o.parts){ const im=await svgImage(p.svg); const s=Math.min(CW/im.w, p.maxScale||3); parts.push({label:p.label,img:im.img,w:im.w*s,h:im.h*s}); }
+    const m=document.createElement("canvas").getContext("2d");
+    const F={title:'800 40px "Bricolage Grotesque",system-ui,sans-serif', sub:'400 22px "Figtree",system-ui,sans-serif', label:'600 20px "Figtree",system-ui,sans-serif', foot:'500 15px "Martian Mono",ui-monospace,monospace', brand:'800 26px "Bricolage Grotesque",system-ui,sans-serif'};
+    m.font=F.title; const tl=wrap(m,o.title,CW); m.font=F.sub; const sl=o.sub?wrap(m,o.sub,CW):[]; m.font=F.foot; const fl=(o.note?wrap(m,o.note,CW).concat([""]):[]).concat(wrap(m,"Source: "+o.source,CW));
+    let H=PAD+44+tl.length*46+(sl.length?12+sl.length*30:0)+20; parts.forEach(p=>{H+=(p.label?34:0)+p.h+22}); H+=18+fl.length*24+PAD-10;
+    const cv=document.createElement("canvas"), k=2; cv.width=W*k; cv.height=Math.ceil(H)*k; const x=cv.getContext("2d"); x.scale(k,k);
+    x.fillStyle=SEA; x.fillRect(0,0,W,H); x.textBaseline="top";
+    x.font=F.brand; x.fillStyle=INK; x.fillText("19 Degrees",PAD,PAD-14); x.font=F.foot; x.fillStyle=MUTED; x.textAlign="right"; x.fillText("19-degrees.org/story",W-PAD,PAD-6); x.textAlign="left";
+    let y=PAD+44; x.font=F.title; x.fillStyle=INK; tl.forEach(t=>{x.fillText(t,PAD,y); y+=46});
+    if(sl.length){ y+=12; x.font=F.sub; x.fillStyle="#C9DCE3"; sl.forEach(t=>{x.fillText(t,PAD,y); y+=30}); }
+    y+=20; parts.forEach(p=>{ if(p.label){x.font=F.label; x.fillStyle=INK; x.fillText(p.label,PAD,y); y+=34} x.drawImage(p.img,PAD,y,p.w,p.h); y+=p.h+22; });
+    y+=18; x.font=F.foot; x.fillStyle=MUTED; fl.forEach(t=>{x.fillText(t,PAD,y); y+=24});
+    return new Promise(r=>cv.toBlob(r,"image/png"));
+  }
+  async function save(o,btn){
+    const t=btn.textContent; btn.disabled=true; btn.textContent="Making image…";
+    try{ const blob=await build(o), name="19-degrees-"+o.name+".png", file=new File([blob],name,{type:"image/png"});
+      if(matchMedia("(pointer:coarse)").matches&&navigator.canShare&&navigator.canShare({files:[file]})){ try{ await navigator.share({files:[file],title:o.title}); }catch(e){} }
+      else{ const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),4000); }
+      btn.textContent="Saved";
+    }catch(e){ btn.textContent="Could not make the image"; }
+    setTimeout(()=>{btn.textContent=t; btn.disabled=false},1800);
+  }
+  function add(after,get){ if(!after) return; const p=document.createElement("p"); p.className="savechart"; const b=document.createElement("button"); b.type="button"; b.className="ghbtn"; b.textContent="Save chart as image";
+    b.addEventListener("click",()=>{ const o=get(); if(o&&o.parts.length) save(o,b); }); p.appendChild(b); after.insertAdjacentElement("afterend",p); }
+  const txt=e=>e?e.textContent.replace(/\s+/g," ").trim():"";
+  add(rowsEl,()=>{ const sec=rowsEl.closest("section");
+    return {name:"the-19-degree-line", title:txt(sec&&sec.querySelector("h2")), sub:"Each dot is one bite in Australia since 1900, placed at that month's sea temperature where it happened.", source:SRC_SEA,
+      parts:[...rowsEl.querySelectorAll(".row")].map(r=>({label:txt(r.querySelector(".nm"))+": "+txt(r.querySelector(".ct")), svg:r.querySelector(":scope > div:last-child svg")})).filter(p=>p.svg)}; });
+  add(histEl,()=>({name:"bull-shark-bites-by-decade", title:txt(document.getElementById("h-hist")), sub:txt(document.getElementById("histSub")), source:SRC_BITES, note:txt(document.getElementById("histNote")), parts:[{label:"Lighter bars: coastal waters. Darker bars: estuary, harbor or river.", svg:histEl.querySelector("svg")}].filter(p=>p.svg)}));
+  add(zEl&&zEl.closest(".zonewrap"),()=>({name:"where-the-bites-are", title:txt(zEl.closest("section")&&zEl.closest("section").querySelector("h2")), sub:txt(document.getElementById("zcap")), source:SRC_SEA, parts:[{svg:zEl,maxScale:1.5}]}));
+})();
+</script>

@@ -47,6 +47,8 @@ dl.kv{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:8px 18px;ma
 .cstat.ruled{background:#8A3B2E;border-color:#D97A66;color:#fff}
 .ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px;margin-right:6px}.ast.fact{color:#7FD1AE}.ast.lean{color:var(--warm)}.ast.open{color:var(--cold)}.ast.none{color:var(--muted)}
 .qclaims{padding-left:20px;display:grid;gap:12px}.qclaims .cstat{margin-left:6px}.qres{display:block;margin-top:4px;color:#C9DCE3;font-size:15px}
+.sharerow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0}.sharerow .shl{font:500 12px/1.6 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.sharerow a,.sharerow button{font:600 14px/1 var(--f-body);color:var(--ink);background:none;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;min-height:36px;text-decoration:none;cursor:pointer}.sharerow a:hover,.sharerow button:hover{border-color:#3395BE;background:rgba(51,149,190,.18)}
 .agres,.note{color:#C9DCE3}.note{font-size:15px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin:16px 0;padding:0;list-style:none}
 .cards>li,.cards>a{border:1px solid var(--rule);padding:16px 18px;display:block;color:#C9DCE3;text-decoration:none;max-width:none}
@@ -102,6 +104,25 @@ def _tables(body):
     def num(m):
         n[0] += 1; return one(m).replace('aria-label="Table: ', f'aria-label="Table {n[0]}: ')
     return re.sub(r'<div class="tbl">', num, body)
+
+def share_row(path, line, heading="Share this"):
+    """A row of share links for one page: the same networks as the main pages' Share menu, plus copy buttons.
+    line: one plain sentence that goes with the link (the answer, or the claim and its grade)."""
+    import urllib.parse
+    url = SITE + path
+    q = lambda x: urllib.parse.quote(x, safe="")
+    ref = lambda n: q(url + "?ref=" + n)
+    nets = (("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + ref("linkedin")),
+            ("X", "https://x.com/intent/post?text=" + q(line) + "&url=" + ref("x")),
+            ("Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + ref("facebook")),
+            ("WhatsApp", "https://wa.me/?text=" + q(line + " " + url + "?ref=whatsapp")))
+    links = "".join(f'<a href="{html.escape(u, quote=True)}" target="_blank" rel="noopener">{n}</a>' for n, u in nets)
+    return (f'  <div class="sharerow" role="group" aria-label="{html.escape(heading, quote=True)}"><span class="shl">{html.escape(heading)}</span>{links}'
+            f'<button type="button" data-copy="{html.escape(url, quote=True)}">Copy link</button>'
+            f'<button type="button" data-copy="{html.escape(line + " " + url, quote=True)}">Copy text</button></div>\n'
+            '  <script>document.querySelectorAll(".sharerow button[data-copy]").forEach(function(b){b.addEventListener("click",function(){var t=b.textContent;'
+            'function done(ok){b.textContent=ok?"Copied":"Could not copy";setTimeout(function(){b.textContent=t},1600)}'
+            'try{navigator.clipboard.writeText(b.dataset.copy).then(function(){done(true)},function(){done(false)})}catch(e){done(false)}})});</script>\n')
 
 def page(path, title, kicker, body, h1=None, desc=None, jsonld=None, crumbs=None, head_extra=""):
     """path: the page's address without the leading slash ("sources.html", "claims/c16"). desc: the search and

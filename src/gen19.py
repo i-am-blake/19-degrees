@@ -279,6 +279,7 @@ for c in ordered:
             + trail(c)
             + '  <h2>Help test it</h2>\n  <p>Every claim says in advance what would support it and what would rule it out. Have data, a method or a result? '
             + f'<a href="/#contact">Get in touch</a>; whoever tests a claim is credited here and on the <a href="/research#{c["id"]}">Research page</a>. How grades work: <a href="/research#h-agenda">the grade key</a>.</p>\n'
+            + shell19.share_row(f'claims/{c["id"]}', f'Claim {c["label"]} on 19 Degrees, graded "{c["grade"]}": {c["title"]}', "Share this claim")
             + f'  <p class="foot" style="margin-top:28px">{nav}</p>\n')
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f'{c["label"]}: {c["title"]}', "dateModified": BUILT, "publisher": ORG,
           "isPartOf": {"@type": "WebSite", "@id": SITE + "#site"}}

@@ -64,6 +64,19 @@ check("index.html: tested-claims breakdown matches the cards", f'<span id="hcYes
 check("questions: only the chosen region's list shows", ".qlist[hidden]{display:none}" in read("questions/index.html"))
 _y, _u, _n = _g(("Leans yes", "Early yes", "Supported", "Strong")), _g(("Unclear",)), _g(("Ruled out", "Early no", "Leans no"))
 check("research.html: 'Where the claims stand' matches the cards", f"Where the claims stand. {_y + _u + _n} of {len(cards)} tested so far: {_y} lean yes, {_u} unclear, {_n} came back no. {_g(('Not yet tested',))} are still waiting" in text(read("research.html")))
+for _p in pages:  # search: one clean address per page, titles that fit a search result, the update feed announced everywhere
+    _s = read(_p); _c = re.search(r'<link rel="canonical" href="([^"]+)"', _s)
+    if _c: check(f"{_p}: address ends in .html", not _c.group(1).endswith(".html"))
+    if _p.startswith("claims/c") and _c:
+        _t = re.search(r"<title>(.*?) · 19 Degrees</title>", _s)
+        check(f"{_p}: title too long for a search result", bool(_t) and len(html.unescape(_t.group(1))) <= 60)
+    if _c and "noindex" not in _s: check(f"{_p}: update feed not announced", 'type="application/atom+xml"' in _s)
+for _p in ("story.html", "safety.html", "research.html"):
+    check(f"{_p}: data date and page data", re.search(r'class="upd">data updated \d{1,2} [A-Z][a-z]+ \d{4}<', read(_p)) is not None and '"@type":"Article"' in read(_p))
+check("about.html: exists and is linked from the footer", os.path.exists(os.path.join(root, "about.html")) and 'href="/about"' in read("index.html"))
+for _p in pages:
+    if _p.startswith("questions/") and _p != "questions/index.html" and "How sure is this?" in read(_p):
+        check(f"{_p}: share row and related questions", 'class="sharerow"' in read(_p) and "<h2>Related questions</h2>" in read(_p))
 check("index.html: open-claim count matches the cards", f'id="wayOpen">{_g(("Not yet tested",))}</span> open claims' in _ix)
 for _p in ("index.html", "story.html", "safety.html", "research.html"):
     check(f"{_p}: exactly one level-one heading", len(re.findall(r"<h1[ >]", read(_p))) == 1)
