@@ -200,6 +200,8 @@ if "islands" in D:
 # Western Australia's bull shark jump (chart data) and population
 w = D["wa_spike"]
 if not w["post"] > w["pre"]: bad.append(f"WA: page says more bull shark bites since 2020 than in the 120 years before, data has {w['post']} vs {w['pre']}")
+for m in find("WA story angle counts", r"More bull shark bites since 2020 \((\d+)\) than in the previous 120 years combined \((\d+)\)"):
+    check("WA story angle counts", (int(m[1]), int(m[2])), (w["post"], w["pre"]))
 pm = D["pop_mid"]
 if not pm[max(pm, key=int)] / pm["1900"] > 6: bad.append("population: page says more than sixfold since 1900")
 

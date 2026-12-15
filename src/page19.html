@@ -1694,7 +1694,7 @@ body:has(#panel-students:not([hidden])) .depth{display:none}
     <h3 class="blockh" style="margin-top:12px">Story angles</h3>
     <div class="cards">
       <article class="card"><h3>More sharks doesn't explain it</h3><p>A growing shark population would not move bites later into the year and out of rivers into coastal waters. The story is where and when people and sharks now meet.</p></article>
-      <article class="card"><h3>Western Australia's bull shark jump</h3><p>More bull shark bites since 2020 than in the previous 120 years combined, very unlikely to be chance. Half were in the tropical north, half around Perth.</p></article>
+      <article class="card"><h3>Western Australia's bull shark jump</h3><p>More bull shark bites since 2020 (<span id="waPost">10</span>) than in the previous 120 years combined (<span id="waPre">9</span>), very unlikely to be chance. Half were in the tropical north, half around Perth.</p></article>
       <article class="card"><h3>Out of the rivers</h3><p>Bull shark bites used to happen in harbors and rivers. Most now happen in coastal waters, often after heavy rain.</p></article>
       <article class="card"><h3>Sydney in 2050</h3><p>At the pace of warming since 1980, the sea off Sydney would be warm enough for bull sharks almost all year by 2050.</p></article>
     </div>
@@ -1832,7 +1832,7 @@ try{
     {const O=D.bull_open.aus.eras, f=O[0], l=O[O.length-1]; ($id("tk4")||{}).textContent=`Before 1960, ${f[1]} of ${f[0]} bull shark bites in Australia were in coastal waters; the rest were in estuaries, harbors and rivers. Since 2015, ${l[1]} of ${l[0]} have been in coastal waters. Rivers and harbors after rain are still risky, but so now are nearby beaches.`;}
     ($id("tk5")||{}).textContent=A?`Months that were unusually warm for their time of year had about the same number of bites as unusually cool ones (ratio ${A.ratio.toFixed(2)}, range ${A.lo.toFixed(2)} to ${A.hi.toFixed(2)}). What has changed is how long the warm season lasts.`:"";
     const Zt=D.zones; if(Zt) ($id("tk7")||{}).textContent=`The stretch of coast where the sea is 19°C or more for half the year now reaches about ${Math.round((Zt.line[0]-Zt.line[Zt.line.length-1])*111)} km further south than in ${Zt.eras[0][0]}–${String(Zt.eras[0][1]).slice(2)}, from near Jervis Bay to near Eden. At the pace since 1980 it passes the Victorian border by about 2050.`;
-    const w=D.wa_spike; if(w) ($id("tk6")||{}).textContent=`Bull shark bites were close to unknown in the west: ${w.pre} from 1900 to 2019. There have been ${w.post} since 2020, and bull sharks went from ${Math.round(w.bull_0019/w.all_0019*100)}% of the state's shark bites to ${Math.round(w.post/w.all_post*100)}%. That is very unlikely to be chance.`;
+    const w=D.wa_spike; if(w&&$id("waPost")){$id("waPost").textContent=w.post;$id("waPre").textContent=w.pre;} if(w) ($id("tk6")||{}).textContent=`Bull shark bites were close to unknown in the west: ${w.pre} from 1900 to 2019. There have been ${w.post} since 2020, and bull sharks went from ${Math.round(w.bull_0019/w.all_0019*100)}% of the state's shark bites to ${Math.round(w.post/w.all_post*100)}%. That is very unlikely to be chance.`;
   }catch(e){console.error(e)}
   const W=D.species.white;
   ($id("whiteNote")||{}).textContent=`${W.below} of ${W.n} white shark bites since 1900 were in water below 19°C. The 19° line tells you nothing about them.`;
