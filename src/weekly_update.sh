@@ -7,14 +7,29 @@ warn(){ echo "::warning::$*"; }
 LOG="$W/run.log"; exec > >(tee -a "$LOG") 2>&1
 trap 'echo "::error::Stopped at line $LINENO ($BASH_COMMAND): $(tail -n 12 "$LOG" | tr "\n" "|" | cut -c1-900)"' ERR
 
-# 1. Newest Australian Shark-Incident Database from Zenodo
-python3 - <<'PY'
+REPO_URL="https://x-access-token:${GH_TOKEN:-}@github.com/${GITHUB_REPOSITORY:-i-am-blake/19-degrees}.git"
+# 1. Newest Australian Shark-Incident Database from Zenodo: three tries, then the copy saved on the asid-cache branch
+asid_get(){ python3 - <<'PY'
 import json, urllib.request
 h = json.load(urllib.request.urlopen("https://zenodo.org/api/records/18752301/versions?sort=version&size=1", timeout=60))["hits"]["hits"][0]
 f = next(x for x in h["files"] if x["key"].endswith(".xlsx"))
-urllib.request.urlretrieve(f["links"]["self"], "asid.xlsx")
+urllib.request.urlretrieve(f["links"]["self"], "asid.xlsx.part")
+import os; os.replace("asid.xlsx.part", "asid.xlsx")
 open("asid_version.txt", "w").write(str(h["id"]) + "\n"); print("database record", h["id"], h["metadata"].get("version", ""))
 PY
+}
+ASID_OK=0; for n in 1 2 3; do asid_get && { ASID_OK=1; break; }; warn "Zenodo try $n of 3 failed"; [ "$n" -lt 3 ] && sleep 30; done
+if [ "$ASID_OK" = 0 ]; then
+  git -C "$R" fetch -q origin asid-cache && git -C "$R" show origin/asid-cache:asid.xlsx > asid.xlsx && git -C "$R" show origin/asid-cache:asid_version.txt > asid_version.txt \
+    && warn "Zenodo unreachable: using the saved copy of the incident database (record $(cat asid_version.txt))" \
+    || { echo "::error::Zenodo unreachable and no saved copy of the incident database"; exit 1; }
+elif ! git -C "$R" fetch -q origin asid-cache 2>/dev/null || [ "$(git -C "$R" show origin/asid-cache:asid_version.txt 2>/dev/null)" != "$(cat asid_version.txt)" ]; then
+  # a new version of the database: save it for the weeks Zenodo doesn't answer
+  C="$W/asidcache"; rm -rf "$C"; mkdir -p "$C"; cp asid.xlsx asid_version.txt "$C/"
+  ( cd "$C" && git init -q && git checkout -q -b asid-cache && git add -A \
+    && git -c user.name="Blake Erickson" -c user.email="323228245+i-am-blake@users.noreply.github.com" commit -qm "Incident database saved $(date -u +%Y-%m-%d)" \
+    && git push -qf "$REPO_URL" HEAD:asid-cache ) || warn "could not save the incident database copy"
+fi
 python3 -I asid_to_csv.py asid.xlsx asid.csv
 NEWDB=0; cmp -s asid_version.txt "$R/src/asid_version.txt" 2>/dev/null || NEWDB=1
 
@@ -24,7 +39,6 @@ NEWDB=0; cmp -s asid_version.txt "$R/src/asid_version.txt" 2>/dev/null || NEWDB=
 retry(){ local n; for n in 1 2 3; do timeout 180 "$@" && return 0; warn "try $n of 3 failed: $*"; [ "$n" -lt 3 ] && sleep 30; done; return 1; }
 # Every good download is saved to the sst-cache branch. If NOAA can't be reached after 3 tries, the build reuses that saved copy
 # (and says so), so an outage never blocks page changes; with no saved copy at all, the run stops as before.
-REPO_URL="https://x-access-token:${GH_TOKEN:-}@github.com/${GITHUB_REPOSITORY:-i-am-blake/19-degrees}.git"
 save_sst(){ local C="$W/sstcache"; rm -rf "$C"; mkdir -p "$C"; tar -czf "$C/sst.tgz" sst beach_sst; date -u +%Y-%m-%d > "$C/saved.txt"
   ( cd "$C" && git init -q && git checkout -q -b sst-cache && git add -A \
     && git -c user.name="Blake Erickson" -c user.email="323228245+i-am-blake@users.noreply.github.com" commit -qm "Sea temperature saved $(cat saved.txt)" \
