@@ -139,7 +139,7 @@ def build(T, D, CLAIMS, out, write, page, relink, esc, text, BUILT, long_date, y
       ("Perspective", f'<p>For every shark death on Australia\'s coast, about {round(D["ratio"]["drown"] / D["ratio"]["shark"])} people drown ({D["ratio"]["drown"]:,} coastal drownings and {D["ratio"]["shark"]} fatal shark bites, {ym(D["ratio"]["window"]["start"])} to {ym(D["ratio"]["window"]["end"])}).</p>'),
       ("Limits", "<ul><li>Nobody counts how many people are in the water, so coastal population stands in for beach use.</li>"
                  "<li>Minor bites are more likely to be reported now than a century ago, which inflates recent counts.</li>"
-                 "<li>Shark numbers worldwide have fallen; rising bites in some places are about where and when people and sharks meet, not more sharks.</li></ul>"),
+                 "<li>Open-ocean shark numbers have fallen about 71% since 1970, and trends for coastal sharks vary by region. Rising bites in some places are about where and when people and sharks meet.</li></ul>"),
       ("Claims that test it", claims("c18", "c44", "c19", "c6")),
       ("Sources", src(ASID, ("Australian Bureau of Statistics, population", "https://www.abs.gov.au/statistics/people/population"), ("National Coastal Safety Report 2025, Surf Life Saving Australia", "https://www.surflifesaving.com.au/")))],
      ["are-sharks-moving-south", "do-shark-nets-work", "do-shark-deterrents-work"]))
