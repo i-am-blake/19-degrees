@@ -61,6 +61,8 @@ check("index.html: intro counts every claim", f"is one of {len(cards)} claims th
 _ix = read("index.html"); _g = lambda ls: sum(1 for v in grade_of.values() if v in ls)
 check("index.html: tested-claims breakdown matches the cards", f'<span id="hcYes">{_g(("Leans yes", "Early yes", "Supported", "Strong"))}</span> lean yes · <span id="hcUnc">{_g(("Unclear",))}</span> unclear · <span id="hcNo">{_g(("Ruled out", "Early no", "Leans no"))}</span> came back no' in _ix)
 check("questions: only the chosen region's list shows", ".qlist[hidden]{display:none}" in read("questions/index.html"))
+_y, _u, _n = _g(("Leans yes", "Early yes", "Supported", "Strong")), _g(("Unclear",)), _g(("Ruled out", "Early no", "Leans no"))
+check("research.html: 'Where the claims stand' matches the cards", f"Where the claims stand. {_y + _u + _n} of {len(cards)} tested so far: {_y} lean yes, {_u} unclear, {_n} came back no. {_g(('Not yet tested',))} are still waiting" in text(read("research.html")))
 check("index.html: open-claim count matches the cards", f'id="wayOpen">{_g(("Not yet tested",))}</span> open claims' in _ix)
 for _p in ("index.html", "story.html", "safety.html", "research.html"):
     check(f"{_p}: exactly one level-one heading", len(re.findall(r"<h1[ >]", read(_p))) == 1)
