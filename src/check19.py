@@ -200,7 +200,7 @@ if "islands" in D:
 # Western Australia's bull shark jump (chart data) and population
 w = D["wa_spike"]
 if not w["post"] > w["pre"]: bad.append(f"WA: page says more bull shark bites since 2020 than in the 120 years before, data has {w['post']} vs {w['pre']}")
-for m in find("WA story angle counts", r"More bull shark bites since 2020 \((\d+)\) than in the previous 120 years combined \((\d+)\)"):
+for m in find("WA story angle counts", r"More bull shark bites since 2020 \(\s*(\d+)\s*\) than in the previous 120 years combined \(\s*(\d+)\s*\)"):
     check("WA story angle counts", (int(m[1]), int(m[2])), (w["post"], w["pre"]))
 pm = D["pop_mid"]
 if not pm[max(pm, key=int)] / pm["1900"] > 6: bad.append("population: page says more than sixfold since 1900")
@@ -222,7 +222,7 @@ for _a in re.finditer(r'<article class="claim" id="(c\d+)" data-status="(\w+)">'
 cards = page.count('class="claim"')
 early = sum(page.count(f'data-status="{s}"') for s in ("early", "ruled", "supported", "strong"))
 for lab, pat, want in (("claims", r"Testable claims (\d+)", cards),
-                       ("open claims", r"Pick one of the (\d+) open claims", len(re.findall(r'<article class="claim" id="c\d+" data-status="open"', page))),
+                       ("open claims", r"Pick one of the (\d+) open claims", len(re.findall(r'<article class="claim" id="c\d+" data-status="(?:open|nt)"', page))),
                        ("claims tested", r"Tested so far (\d+)", early)):
     for m in find(lab, pat, True): check(f"number of {lab} ('{m[0]}')", int(m[1]), want)
 # The same count written out in words ("Forty-three claims")
