@@ -44,6 +44,7 @@ for p in ("story.html", "safety.html", "research.html", "schools.html", "media.h
     s = read(p); slug = p[:-5]
     check(f"{p}: address", f'<link rel="canonical" href="https://19-degrees.org/{slug}">' in s)
     check(f"{p}: has its own content only", s.count('data-elsewhere="1"') == 5)
+check("questions: only the chosen region's list shows", ".qlist[hidden]{display:none}" in read("questions/index.html"))
 check("index.html: has the home content only", read("index.html").count('data-elsewhere="1"') == 5)
 # 4. claim pages match the claim cards on the Research page
 R = read("research.html")
