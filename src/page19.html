@@ -465,7 +465,7 @@ footer .copy{justify-self:start;text-align:left;color:var(--ink)}
 /* researchers: help test this, claim cards, contributions */
 .ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
 @media (max-width:860px){.ways{grid-template-columns:1fr}}
-.way{border:1px solid var(--rule);padding:22px;display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.03)}
+.waylink{font-size:15px;align-self:flex-start}.way{border:1px solid var(--rule);padding:22px;display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.03)}
 .way h3{margin:0;font-size:19px}.way p{margin:0;color:var(--muted);font-size:15px}
 .wn{font-family:var(--f-display);font-weight:800;font-size:28px;line-height:1;color:var(--warm)}
 .ctabtn{align-self:flex-start;margin-top:auto;font:inherit;font-weight:700;font-size:15px;color:#041A2C;background:var(--warm);border:0;border-radius:10px;padding:11px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:filter .15s,transform .15s}
@@ -1064,8 +1064,7 @@ body:has(#panel-students:not([hidden])) .depth{display:none}
     <div class="kicker">The invitation</div>
     <h2 id="h-ways">The next result could be yours.</h2>
     <div class="stats4">
-      <article class="way"><h3 class="blockh">Researchers</h3><p class="sub">Pick one of the <span class="num" id="wayOpen">14</span> open claims, still waiting for their first data test. Each already says what would prove it wrong.</p><a class="ctabtn" href="#h-agenda" data-tab="research">See the claims →</a></article>
-      <article class="way"><h3 class="blockh">Data holders</h3><p class="sub">Hold the data that would settle a claim? Share it openly, as summaries, or under your own agreement. Credited by name.</p><a class="ctabtn" href="#h-data" data-tab="research">Offer data →</a></article>
+      <article class="way"><h3 class="blockh">Researchers and data holders</h3><p class="sub">Test one of the <span class="num" id="wayOpen">14</span> open claims, or share the data that would settle one. Credited by name.</p><a class="ctabtn" href="#h-agenda" data-tab="research">See the claims →</a><a class="waylink" href="#h-data" data-tab="research">or offer data →</a></article>
       <article class="way"><h3 class="blockh">Supporters</h3><p class="sub">Keep the tests independent and the data updated, and fund the next stage: more countries and independent product trials.</p><a class="ctabtn donatelink" data-from="home" href="https://ko-fi.com/19degrees" target="_blank" rel="noopener">Support →</a></article>
       <article class="way"><h3 class="blockh">Teachers</h3><p class="sub">Free real-data lessons for ages 8 to 18, built from the live data.</p><a class="ctabtn" href="#students" data-tab="students">Get the sheets →</a></article>
       <article class="way"><h3 class="blockh">Councils and lifesavers</h3><p class="sub">See your coast's bull shark season and what heavy rain changes, built from open data and updated weekly.</p><a class="ctabtn" href="/season">See the season tool →</a></article>
