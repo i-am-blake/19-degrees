@@ -2867,7 +2867,8 @@ try{document.querySelector(".ftop").addEventListener("click",()=>{const r=matchM
     b.addEventListener("click",()=>{ const o=get(); if(o&&o.parts.length) save(o,b); }); p.appendChild(b); after.insertAdjacentElement("afterend",p); }
   const txt=e=>e?e.textContent.replace(/\s+/g," ").trim():"";
   add(rowsEl,()=>{ const sec=rowsEl.closest("section");
-    return {name:"the-19-degree-line", title:txt(sec&&sec.querySelector("h2")), sub:"Each dot is one bite in Australia since 1900, placed at that month's sea temperature where it happened.", source:SRC_SEA,
+    const bl=D.species&&D.species.bull;  // the image leads with the count while it holds; if a bite below 19°C is ever recorded it falls back to the section heading
+    return {name:"the-19-degree-line", title:bl&&bl.below===0?bl.n+" bull shark bites. Not one below 19°C.":txt(sec&&sec.querySelector("h2")), sub:"Each dot is one bite in Australia since 1900, placed at that month's sea temperature where it happened.", source:SRC_SEA,
       parts:[...rowsEl.querySelectorAll(".row")].map(r=>({label:txt(r.querySelector(".nm"))+": "+txt(r.querySelector(".ct")), svg:r.querySelector(":scope > div:last-child svg")})).filter(p=>p.svg)}; });
   add(histEl,()=>({name:"bull-shark-bites-by-decade", title:txt(document.getElementById("h-hist")), sub:txt(document.getElementById("histSub")), source:SRC_BITES, note:txt(document.getElementById("histNote")), parts:[{label:"Lighter bars: coastal waters. Darker bars: estuary, harbor or river.", svg:histEl.querySelector("svg")}].filter(p=>p.svg)}));
   add(zEl&&zEl.closest(".zonewrap"),()=>({name:"where-the-bites-are", title:txt(zEl.closest("section")&&zEl.closest("section").querySelector("h2")), sub:txt(document.getElementById("zcap")), source:SRC_SEA, parts:[{svg:zEl,maxScale:1.5}]}));
