@@ -219,6 +219,7 @@ h2{font-family:var(--f-display);font-weight:700;font-size:clamp(26px,4.4vw,44px)
 .atile{display:grid;gap:8px;align-content:start;border-top:2px solid var(--rule);padding-top:12px}
 .atile .lab{font-family:var(--f-data);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .atile .big{display:block;font-family:var(--f-display);font-weight:800;font-size:clamp(24px,3.4vw,34px);line-height:1.1;letter-spacing:-.02em}
+.atile .note{font-size:14px;line-height:1.4;color:var(--muted)}
 .atile .big small{font-family:var(--f-body);font-weight:400;font-size:15px;letter-spacing:0;color:var(--muted)}
 .atile .cap{display:block;margin-top:6px;color:var(--muted);font-size:15px;line-height:1.45}
 .abar{position:relative;height:16px;background:var(--sea)}
@@ -1032,12 +1033,11 @@ body:has(#panel-students:not([hidden])) .depth{display:none}
     <div class="kicker">The credibility · updated weekly</div>
     <h2 id="h-evidence">Every claim can be challenged.</h2>
     <div class="stats4">
-      <div class="atile"><span class="lab">Testable claims</span><span class="big" id="hcClaims">45</span></div>
-      <div class="atile"><span class="lab">Tested so far</span><span class="big" id="hcEarly">23</span></div>
-      <div class="atile"><span class="lab">Data sources joined</span><span class="big">32</span></div>
-      <div class="atile"><span class="lab">Products checked</span><span class="big">26</span></div>
+      <div class="atile"><span class="lab">Testable claims</span><span class="big" id="hcClaims">45</span><span class="note">Each says in advance what would support it and what would rule it out.</span></div>
+      <div class="atile"><span class="lab">Tested so far</span><span class="big" id="hcEarly">23</span><span class="note"><span id="hcYes">11</span> lean yes · <span id="hcUnc">7</span> unclear · <span id="hcNo">5</span> came back no</span></div>
+      <div class="atile"><span class="lab">Data sources joined</span><span class="big">32</span><span class="note">From agencies, universities and open archives.</span></div>
+      <div class="atile"><span class="lab">Products checked</span><span class="big">26</span><span class="note">Against published, independent tests.</span></div>
     </div>
-    <p class="sub" style="margin-top:18px">Forty-five claims, tested in public. Each says in advance what would support it and what would rule it out.</p>
     <div id="wk" class="wkwrap"></div>
   </section>
 
@@ -2452,7 +2452,7 @@ try{const w=D.zones.species.white, f=w[0], l=w[w.length-1], km=Math.round((l.mid
 try{
   const cl=document.querySelectorAll("#panel-research article.claim");
   const wo=$id("wayOpen"); if(wo&&cl.length) wo.textContent=[...cl].filter(c=>c.dataset.status==="open").length;
-  if(cl.length){$id("hcClaims").textContent=cl.length;$id("hcEarly").textContent=[...cl].filter(c=>["early","ruled","supported","strong"].includes(c.dataset.status)).length;}
+  if(cl.length){$id("hcClaims").textContent=cl.length;const _g=l=>[...cl].filter(c=>c.dataset.status==="early"||c.dataset.status==="ruled"||c.dataset.status==="supported"||c.dataset.status==="strong").filter(c=>l.includes((c.querySelector(".cstat")||{}).textContent)).length;if($id("hcYes")){$id("hcYes").textContent=_g(["Leans yes","Early yes","Supported","Strong"]);$id("hcUnc").textContent=_g(["Unclear"]);$id("hcNo").textContent=_g(["Ruled out","Early no","Leans no"]);}$id("hcEarly").textContent=[...cl].filter(c=>["early","ruled","supported","strong"].includes(c.dataset.status)).length;}
 }catch(e){console.error(e)}
 </script>
 <script>
