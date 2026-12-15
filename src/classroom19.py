@@ -5,6 +5,7 @@ and classroom-senior.html (ages 16 and up). Each sheet has a data map of the eas
 prints on its own sheet. All numbers come from the page data, so the sheets stay current with the weekly update."""
 import sys, re, json, os
 page, out = sys.argv[1:3]
+NCLAIMS = open(page, encoding="utf-8").read().count('class="claim"')  # so the sheet always matches the page
 d = json.loads(re.search(r'id="n19-data">(.*?)</script>', open(page).read(), re.S).group(1))
 os.makedirs(out, exist_ok=True)
 logo = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "logo_shark19.svg")).read()
@@ -185,7 +186,7 @@ senior = page("Testing a climate claim with real data", "19 Degrees · classroom
 <li><b>Rate, not count.</b> WA had {W['pre']} bull shark bites in 120 years and {W['post']} in {W['years_post']} years. Work out both yearly rates and how many times larger the recent rate is. Why compare rates rather than totals?{L()}</li>
 <li><b>Chance or change?</b> The page reports p = {W['p_fisher']:.3f} for the WA bull shark share of all shark bites. In one sentence, explain what that p-value means, and one thing it does not tell you.{L(3)}</li>
 <li><b>Other explanations.</b> List three things besides warming that could explain bites moving into coastal waters (see "Could something else explain it?" in the page's Researchers tab). For each, describe evidence that would rule it in or out.{L(4)}</li>
-<li><b>Design a test.</b> Pick one of the forty-five testable claims in the page's Researchers tab. State the claim, the data you would need, who holds it, what result would support it and what would prove it wrong.{L(4)}</li>
+<li><b>Design a test.</b> Pick one of the {NCLAIMS} testable claims in the page's Researchers tab. State the claim, the data you would need, who holds it, what result would support it and what would prove it wrong.{L(4)}</li>
 <li><b>Communicate.</b> Write a 40-word social post that is accurate, not scary, and includes one number and one safety action.{L(2)}</li></ol>
 <div class="ans">{TEACH(T_SENIOR)}<b>Answer guide.</b> 1: {W['pre']}/120 ≈ {W['pre']/120:.2f} a year against {W['post']}/{W['years_post']} ≈ {W['post']/W['years_post']:.2f} a year, about {W['post']/W['years_post']/(W['pre']/120):.0f} times higher; rates allow for periods of different length. 2: if nothing had really changed, a difference this big would turn up by chance only about {max(1,round(W['p_fisher']*1000))} times in 1,000; it does not say why the change happened or how big it matters. 3: identification (early river bites were labeled bull sharks partly by place), beach nets since the 1930s, rain and runoff plumes, more people surfing and spearfishing; test with confirmed-species bites, net locations, rainfall and river-mouth distance. 4: any claim with a measurable, falsifiable outcome. 5: for example, "Bull sharks never bite in water below 19°C, and that water now lasts 3 months longer off Sydney. Stay out of murky water after heavy rain and swim between the flags."</div>""")
 
