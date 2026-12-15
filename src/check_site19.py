@@ -60,6 +60,9 @@ check("research.html: title counts every claim", f"<title>{len(cards)} testable 
 check("index.html: intro counts every claim", f"is one of {len(cards)} claims this site tests in public" in read("index.html"))
 _ix = read("index.html"); _g = lambda ls: sum(1 for v in grade_of.values() if v in ls)
 check("index.html: tested-claims breakdown matches the cards", f'<span id="hcYes">{_g(("Leans yes", "Early yes", "Supported", "Strong"))}</span> lean yes · <span id="hcUnc">{_g(("Unclear",))}</span> unclear · <span id="hcNo">{_g(("Ruled out", "Early no", "Leans no"))}</span> came back no' in _ix)
+check("index.html: open-claim count matches the cards", f'id="wayOpen">{_g(("Not yet tested",))}</span> open claims' in _ix)
+for _p in ("index.html", "story.html", "safety.html", "research.html"):
+    check(f"{_p}: exactly one level-one heading", len(re.findall(r"<h1[ >]", read(_p))) == 1)
 check("claims/index.html lists every claim", all(f'href="/claims/{c}"' in read("claims/index.html") for c in grade_of))
 # 5. claim grades quoted on question pages match the cards
 for p in [p for p in pages if p.startswith("questions/")]:
