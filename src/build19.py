@@ -387,6 +387,10 @@ html = results19.decisions(html)  # each claim's question on the card face
 _ns = sum(len(g.get("sources", g.get("items", []))) for g in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.json"), encoding="utf-8"))["groups"])
 html, _k = re.subn(r'(<span class="lab">Data sources joined</span><span class="big">)\d+(<)', lambda m: m.group(1) + str(_ns) + m.group(2), html)
 assert _k == 1, "Data sources tile not found"
+# the media page shows the date of the newest changelog entry
+_lt = re.search(r'<ol class="chlog"><li><time>(.*?)</time>', html)
+html, _k = re.subn(r'(<span id="mediaLatest">).*?(</span>)', lambda m: m.group(1) + _lt.group(1) + m.group(2), html)
+assert _lt and _k == 1, "media latest-update line not found"
 pat = re.compile(r'(<script type="application/json" id="n19-data">)(.*?)(</script>)', re.S)
 assert pat.search(html), "data block not found"
 open(OUT, "w").write(pat.sub(lambda m: m.group(1) + blob + m.group(3), html, count=1))

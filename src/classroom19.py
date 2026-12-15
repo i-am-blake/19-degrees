@@ -121,7 +121,7 @@ T_PRIMARY = dict(big="Living things depend on the conditions of their habitat. C
  ac="AC9S5U01 (structural features and behaviours that let living things survive in their habitats); AC9S6U01 (how changing physical conditions affect the growth and survival of living things). Mathematics: reading maps and simple data, subtraction.",
  ngss="3-LS4-3 (in a particular habitat some organisms survive well, some less well, and some not at all).",
  seq=[("Engage","5 min","Ask: what makes a beach safe or unsafe? Share ideas."),("Explore","15 min","Read the facts and the map together; answer questions 1–2 in pairs."),("Explain","10 min","Discuss why some animals live only where the water is warm enough."),("Elaborate","15 min","Questions 3–4; compare shark and drowning numbers."),("Evaluate","10 min","Draw the safety poster (question 5); share two posters.")],
- mat="Printed sheet (2 pages; print the teacher notes separately), coloured pencils. Optional: the 19 Degrees page on a projector to show today's sea temperatures.",
+ mat="Printed sheet (2 pages; print the teacher notes separately), colored pencils. Optional: the 19 Degrees page on a projector to show today's sea temperatures.",
  sup="Read the text aloud, pair readers with non-readers, and give a number line for question 3.",
  ext="Use the 19 Degrees page to pick another beach and compare its warm months now and a century ago.",
  assess="Use the answer guide on the next page. Questions 1–3 check map and number skills; question 5 shows understanding of beach safety.")
