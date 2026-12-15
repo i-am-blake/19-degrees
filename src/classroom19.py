@@ -197,5 +197,6 @@ hub = page("Classroom sheets", "19 Degrees · for teachers", f"""<p>Three printa
 <a class="card" href="classroom-senior.html"><span class="k">Ages 16 and up · 1–2 lessons</span><h3>Testing a climate claim</h3><span>Rates, p-values, other explanations and designing a test with real data.</span><span class="k">Climate change · statistics · designing a test</span></a>
 </div>{MAP}</div>""")
 for name, html in (("classroom.html", hub), ("classroom-primary.html", primary), ("classroom-middle.html", middle), ("classroom-senior.html", senior)):
+    html = html.replace("</head>", f'<link rel="canonical" href="https://19-degrees.org/{name[:-5]}"></head>', 1)  # one address per page
     open(os.path.join(out, name), "w").write(html)
 print("wrote classroom sheets to", out)

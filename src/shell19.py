@@ -105,7 +105,7 @@ def page(path, title, kicker, body, h1=None, desc=None, jsonld=None, crumbs=None
     """path: the page's address without the leading slash ("sources.html", "claims/c16"). desc: the search and
     link-preview description (one or two sentences). jsonld: a schema.org object or list. crumbs: [(label, url)]."""
     if _LOGO is None: raise RuntimeError("call shell19.load(index_html) first")
-    url = SITE + path
+    url = SITE + (path[:-5] if path.endswith(".html") else path)  # one address per page: the clean form, as GitHub Pages serves it
     cur = "/" + path.split("/")[0].replace(".html", "")
     nav = "".join(f'<a href="{u}"' + (' aria-current="page"' if u == cur else "") + f">{n}</a>" for u, n in NAV)
     meta = ""
@@ -131,7 +131,8 @@ def page(path, title, kicker, body, h1=None, desc=None, jsonld=None, crumbs=None
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · 19 Degrees</title>
-{meta}<link rel="icon" href="/favicon.ico" sizes="any">
+{meta}<link rel="alternate" type="application/atom+xml" title="19 Degrees: what has changed" href="/changes.xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">

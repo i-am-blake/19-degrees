@@ -112,6 +112,13 @@ def write(doc, out):
                 d, k = re.subn(pat, lambda m: m.group(1) + html.escape(title), d, count=1); n += k
             d = re.sub(r'<!-- Search engines:[^\n]*-->\n<script type="application/ld\+json">.*?</script>\n?', "", d, count=1, flags=re.S)  # the site's description stays on the home page
             if n != 6 or f'href="{SITE}{slug}"' not in d: sys.exit("could not set the address and description for " + slug)
+            # page data for search engines and answer tools: what the page is, who publishes it, when its data was last updated
+            built = json.loads(re.search(r'id="n19-data">(.*?)</script>', doc, re.S).group(1)).get("built", "")[:10]
+            org = {"@type": "Organization", "@id": SITE + "#org", "name": "19 Degrees"}
+            ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": built,
+                  "author": org, "publisher": {"@id": SITE + "#org"}, "mainEntityOfPage": SITE + slug, "inLanguage": "en-US"}
+            d, k = re.subn(r'</head>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + '</script>\n</head>', d, count=1)
+            if k != 1 or not built: sys.exit("could not add page data for " + slug)
         open(os.path.join(out, (slug or "index") + ".html"), "w", encoding="utf-8").write(d)
 
 if __name__ == "__main__":

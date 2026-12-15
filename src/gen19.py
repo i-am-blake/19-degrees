@@ -169,7 +169,7 @@ body = f"""  <p class="lead">Every change to a claim, newest first. Follow along
 """
 WRITTEN.append(write("changes", page("changes", "What has changed", "Change log", body, h1="Results as they come in",
     desc="Every new result, grade change and new claim on 19 Degrees, newest first, with the reason for each change. Also available as an Atom feed.",
-    head_extra='<link rel="alternate" type="application/atom+xml" title="19 Degrees: what has changed" href="/changes.xml">\n')))
+)))
 def absolute(h): return re.sub(r'href="/', f'href="{SITE}', h)
 feed = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
         "  <title>19 Degrees: what has changed</title>", f'  <link href="{SITE}changes.xml" rel="self"/>', f'  <link href="{SITE}changes"/>',
@@ -230,11 +230,45 @@ def trail(c):
 
 # ---- /claims/ and /claims/cNN --------------------------------------------------------------------------------------------
 ordered = sorted(CLAIMS.values(), key=lambda c: c["n"])
+# Short names for claim page titles: search results cut a title at about 60 characters, so the full claim stays as the
+# page heading and this goes in the browser title and link previews. A new claim needs a line here (the build stops if not).
+SHORT = {
+ "c1": "Bull shark catches at the southernmost beaches", "c3": "The 19°C line and the Victorian border by 2050",
+ "c4": "Baitfish runs and the longer bull shark season", "c5": "White shark bites and the humpback migration",
+ "c6": "Bull shark bites, river mouths and heavy rain", "c7": "WA bull shark bites and the Leeuwin Current",
+ "c8": "Turtle movements and tiger shark arrivals", "c9": "Shark-bite deaths and bleeding control",
+ "c10": "Drones that spot sharks in murky water", "c11": "A tourniquet built into a surf leash",
+ "c12": "Bleeding kits, patrols and bite survival", "c13": "Fast-warming beaches and how prepared they are",
+ "c14": "Bite-resistant wetsuits and bull sharks", "c15": "Lights under surfboards as a shark deterrent",
+ "c16": "Is the NSW bull shark season getting longer?", "c17": "Tropical fish in the diet of NSW sharks",
+ "c18": "Southern NSW bites versus beach use", "c19": "Hot spells, people and sharks",
+ "c20": "Do shark nets reduce bull shark bites?", "c21": "SMART drumlines at dawn, dusk and night",
+ "c22": "Bull shark bites and 19°C outside Australia", "c23": "California white shark incidents moving north",
+ "c24": "Shark bites and the full or new moon", "c25": "Tagged bull sharks and 19°C outside Australia",
+ "c26": "WA shark bites and the Indian Ocean Dipole", "c27": "Shark feeding, cage diving and nearby beaches",
+ "c28": "Heavy rain and tiger sharks near shore", "c29": "Cold upwelling and white sharks near shore",
+ "c30": "White shark nurseries in warm years", "c31": "Seal colonies and white sharks at beaches",
+ "c32": "Emissions and Sydney's extra warm months", "c33": "Cleared catchments, high rivers and bull sharks",
+ "c34": "Bites near boat ramps and fish-cleaning tables", "c35": "Canal estates and year-round bull sharks",
+ "c36": "Baitfish fishing and sharks near beaches", "c38": "Young bull sharks in southern nurseries",
+ "c39": "Tagged shark detections before a bite", "c40": "Do people stay out after a closure or rain?",
+ "c41": "Mangrove and seagrass loss and young bull sharks", "c42": "Other warm-water species moving south",
+ "c43": "Small bull sharks wintering in rivers", "c44": "Survival after a shark bite in Australia",
+ "c45": "Hawaii's tiger shark bite season", "c46": "What Queensland's shark-control gear catches",
+ "c47": "The 19°C line on other coasts",
+}
 for c in ordered:
     lede = re.search(r"<dt>What came out</dt><dd>(.*?)</dd>", c["body"], re.S)
     supports = re.search(r"<dt>Supports it if</dt><dd>(.*?)</dd>", c["body"], re.S)
     desc = (f'{c["label"]}, graded "{c["grade"]}": ' + (text(lede.group(1)) if lede else ("Supports it if " + text(supports.group(1)) if supports else "")))
-    desc = desc if len(desc) <= 300 else desc[:297].rsplit(" ", 1)[0] + "…"
+    if len(desc) > 158:  # search results show about 155 characters: keep whole sentences where they fit
+        keep = ""
+        for part in re.split(r"(?<=[.?!])\s+", desc):
+            if len(keep) + len(part) + 1 > 158: break
+            keep = (keep + " " + part).strip()
+        desc = keep if len(keep) >= 60 else desc[:155].rsplit(" ", 1)[0] + "…"
+    if c["id"] not in SHORT: sys.exit(f'::error::claim {c["label"]} has no short name for its page title (add one to SHORT in gen19.py)')
+    short = f'{c["label"]}: {SHORT[c["id"]]}'
     n0 = ordered.index(c)
     prev, nxt = ordered[n0 - 1] if n0 else None, ordered[n0 + 1] if n0 + 1 < len(ordered) else None
     nav = " · ".join(x for x in ((f'<a href="/claims/{prev["id"]}">← {prev["label"]}</a>' if prev else ""), '<a href="/claims/">All claims</a>',
@@ -248,7 +282,7 @@ for c in ordered:
             + f'  <p class="foot" style="margin-top:28px">{nav}</p>\n')
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f'{c["label"]}: {c["title"]}', "dateModified": BUILT, "publisher": ORG,
           "isPartOf": {"@type": "WebSite", "@id": SITE + "#site"}}
-    WRITTEN.append(write(f'claims/{c["id"]}', page(f'claims/{c["id"]}', f'{c["label"]}: {c["title"]}', f'Claim {c["label"]} · {c["topic"]}', body,
+    WRITTEN.append(write(f'claims/{c["id"]}', page(f'claims/{c["id"]}', short, f'Claim {c["label"]} · {c["topic"]}', body,
                    h1=c["title"], desc=desc, jsonld=ld, crumbs=[("Research", "/research"), ("Claims", "/claims/")])))
 # old claim numbers: a small page that sends readers on (GitHub Pages can't redirect)
 for old, new in MERGED.items():
