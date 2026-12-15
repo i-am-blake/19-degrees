@@ -119,6 +119,14 @@ def write(doc, out):
                   "author": org, "publisher": {"@id": SITE + "#org"}, "mainEntityOfPage": SITE + slug, "inLanguage": "en-US"}
             d, k = re.subn(r'</head>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + '</script>\n</head>', d, count=1)
             if k != 1 or not built: sys.exit("could not add page data for " + slug)
+            if slug in ("story", "safety", "research"):  # say on the page when its data was last updated
+                MONS = "January February March April May June July August September October November December".split()
+                when = f"{int(built[8:10])} {MONS[int(built[5:7]) - 1]} {built[:4]}"
+                i = d.index(f'<div role="tabpanel" id="panel-{keep}"')
+                head, rest = d[:i], d[i:]
+                rest, k = re.subn(r'(<div class="kicker">)(.*?)(</div>)', lambda m: f'{m.group(1)}{m.group(2)} · <span class="upd">data updated {when}</span>{m.group(3)}', rest, count=1, flags=re.S)
+                if k != 1: sys.exit("could not add the data date to " + slug)
+                d = head + rest
         open(os.path.join(out, (slug or "index") + ".html"), "w", encoding="utf-8").write(d)
 
 if __name__ == "__main__":

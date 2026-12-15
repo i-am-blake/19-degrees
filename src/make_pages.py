@@ -19,6 +19,7 @@ DESC = {
  "legal": "Terms of use for 19 Degrees: general information only, not safety or medical advice; how the text, code and data may be reused; corrections and liability.",
  "privacy": "What 19 Degrees collects: no cookies, no ads and no tracking across sites; aggregate visit counts; and how a message sent through the contact form is used.",
  "work-with-us": "Case study: how one person built and runs 19 Degrees, an open evidence base that joins public data, tests claims in the open and rebuilds itself every week. Available for projects with aquariums, universities and agencies.",
+ "about": "Who runs 19 Degrees, how it is funded, how each claim is tested and graded, and how to challenge or correct a result.",
  "funders": "Fund independent, open research on sharks and a warming ocean: what your support pays for, how funders are thanked, and the independence policy.",
 }
 def page(slug, title, kicker, body, h1=None):
@@ -170,7 +171,7 @@ fund_body = FUND_CSS + f"""
   <h2>How funders are thanked</h2>
   <div class="tiers"><div><h3>Supporter</h3><p>Any gift. Thanked by name on this page, if you choose.</p></div><div><h3>Claim sponsor</h3><p>Fund a claim or a dataset. Credited on that claim and in its result.</p></div><div><h3>Project partner</h3><p>Fund one or more of the projects above. Listed here as a partner, with a report when the work is done.</p></div></div>
   <p>Thanks never buys influence. Every level follows the independence policy below.</p>
-""" + SUPP + f"""  <h2>Independence policy</h2>
+""" + SUPP + f"""  <h2 id="h-independence">Independence policy</h2>
   <ul class="rules">
     <li><b>Money never touches results.</b> Funders get no say over methods, results, grades or wording. A result that goes against a funder's interest is published the same way as any other.</li>
     <li><b>Everyone is tested the same way.</b> Funding is accepted from foundations, institutions, companies and individuals. Any funder's product or position is tested and graded exactly like everyone else's.</li>
@@ -230,11 +231,32 @@ work_body = FUND_CSS + f"""
   <p style="margin-top:32px">To talk about a project, use the <a href="{CONTACT}">contact form</a> and choose "Hiring for a project". The author replies to every message.</p>
 """
 
+about_body = FUND_CSS + f"""  <p class="lead">19 Degrees is an independent, open project that tests what a warming ocean means for sharks and for the people who share the water with them.</p>
+  <h2>Who runs it</h2>
+  <p>Blake Erickson designed, built and runs 19 Degrees on his own. He is a product designer, a freediver and a surfer, not a marine scientist, which is why every result here is built from published data and published studies, shows its method, and can be checked by anyone.</p>
+  <h2>How it is funded</h2>
+  <p>By donations from readers. There is no advertising. The <a href="/funders#h-independence">independence policy</a> applies to every contribution: funders get no say over methods, results, grades or wording.</p>
+  <h2>How a claim is tested</h2>
+  <ul class="rules">
+    <li><b>Written down first.</b> Each claim says in advance what result would support it and what would rule it out.</li>
+    <li><b>Graded by rule.</b> The same code sets every grade from the data, so a grade changes only when the evidence does. The <a href="/research#h-agenda">grade key</a> lists the rules.</li>
+    <li><b>Published either way.</b> Results that go against a claim are published the same way as results that support it.</li>
+    <li><b>Checked before it goes live.</b> Every number in the text is checked against the data on each weekly update. If they disagree, the update stops.</li>
+  </ul>
+  <h2>What it can and can't tell you</h2>
+  <p>Most results here come from records of bites, catches and tagged sharks. They show when and where sharks and people have met, not the risk to one swimmer on one day. The site is general information, not safety advice, and it takes no side on nets, drumlines or other contested measures. See the <a href="/legal">terms</a>.</p>
+  <h2>Corrections and challenges</h2>
+  <p>Think a result is wrong? Send the claim number and what you found through the <a href="{CONTACT}">contact form</a>. Corrections are credited by name, and every change to a result or a grade is recorded, with the reason, on the <a href="/changes">changes page</a>.</p>
+  <h2>Open by default</h2>
+  <p>The <a href="/open-data">data</a>, the <a href="https://github.com/i-am-blake/19-degrees">code</a> and the <a href="/sources">sources</a> are public. Code is under Apache 2.0 and text and charts under CC BY 4.0; each source keeps its own license.</p>
+"""
+
 os.makedirs(out, exist_ok=True)
 for slug, title, kicker, body in (("sources", "Sources and methods", "Data and credits", src_body),
                                   ("legal", "Legal and disclaimer", "Terms of use", leg_body),
                                   ("privacy", "Privacy", "Your data", pri_body),
                                   ("funders", "Fund the research", "Fund the research", fund_body),
+                                  ("about", "About 19 Degrees", "About", about_body),
                                   ("work-with-us", "Case study: building 19 Degrees", "Work with the author", work_body)):
     open(os.path.join(out, slug + ".html"), "w", encoding="utf-8").write(page(slug, title, kicker, body, {"funders": "Give every coast answers built on evidence, not fear.", "work-with-us": "An open evidence base, built and run by one person."}.get(slug)))
-print("pages: sources.html, legal.html, privacy.html, funders.html, work-with-us.html")
+print("pages: sources.html, legal.html, privacy.html, funders.html, work-with-us.html, about.html")
