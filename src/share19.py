@@ -43,8 +43,8 @@ cards = {
  "card-2-beaches.png": card("Out of the rivers", "Bull shark bites have moved out of the rivers, into <em>coastal waters</em>.",
    f"Share of Australia's bull shark bites in coastal waters, not in estuaries, harbors or rivers: {O[0][1]} of {O[0][0]} before 1960, {O[-1][1]} of {O[-1][0]} since 2015.",
    f'<div style="display:grid;gap:18px">{bars}</div>'),
- "card-3-not-more-sharks.png": card("It isn't more sharks", "Oceanic sharks are down <em>71%</em> since 1970.",
-   f"Yet Western Australia has had more bull shark bites since 2020 ({d['wa_spike']['post']}) than in the 120 years preceding ({d['wa_spike']['pre']}). Fewer sharks, closer encounters."),
+ "card-3-not-more-sharks.png": card("More sharks doesn't explain it", "Open-ocean sharks are down <em>71%</em> since 1970.",
+   f"Yet Western Australia has had more bull shark bites since 2020 ({d['wa_spike']['post']}) than in the 120 years before ({d['wa_spike']['pre']}). What changed is where and when people and sharks meet."),
  "card-4-2050.png": card("Looking ahead", f"Sydney: <span class='c'>{sydA['now']}</span> → <em>{sydA['y2050']}</em> warm months a year by 2050.",
    f"If the sea keeps warming at its pace since 1980, the water bull sharks need would last almost all year off Sydney, and the half-year 19°C line would pass the Victorian border."),
 }
