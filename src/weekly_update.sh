@@ -80,9 +80,9 @@ fi
 { f=$(ls ocean/california_*.xlsx 2>/dev/null | head -n 1); [ -n "$f" ] && python3 -I mhw19.py ocean islands_nc_run.csv "$f" $HI mhw.json; } || warn "C19 heatwave step failed, page keeps last numbers"
 { [ -s ocean/beachwatch_enterococci.csv.gz ] && python3 -I beach19.py asid.csv ocean/beachwatch_enterococci.csv.gz beachwatch.json; } || warn "C6 Beachwatch step failed, page keeps last numbers"
 # Tagged and recorded bull and tiger sharks outside Australia (claim C25), from OBIS records on ocean-data;
-# reruns only when those files change (obis19.py keeps the last result otherwise)
+# reruns only when those files change (obis19.py keeps the last result otherwise) It waits on NOAA when it does rerun, so it gets 10 minutes
 cp "$R/src/obis.json" obis.json 2>/dev/null || true
-python3 -I obis19.py ocean obis.json || warn "C25 step failed, page keeps last numbers"
+timeout 600 python3 -I obis19.py ocean obis.json || warn "C25 step failed, page keeps last numbers"
 # Indian Ocean Dipole and WA bites (claim C26); coastal population and southern NSW bites (claim C18)
 [ -f ocean/iod_dmi_hadisst.txt ] && { python3 -I iod19.py asid.csv ocean/iod_dmi_hadisst.txt iod.json || warn "C26 step failed, page keeps last numbers"; }
 # C18 second check: official population by small area on the southern NSW coast (Australian Bureau of Statistics)
