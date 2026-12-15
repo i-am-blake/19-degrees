@@ -241,7 +241,7 @@ for c in re.finditer(r'<article class="claim" id="(c\d+)"([\s\S]*?)</article>', 
     check(f"{c[1].upper()} has a 'Measured per' line", "<dt>Measured per</dt>" in c[2], True)
 i = page.find('id="h-products"'); seg = page[i:page.find("</section>", i)]
 prods = seg.count('<td class="psrc">')
-for pat in (r"Products checked (\d+)", r"See all (\d+) products", r"(\d+) products we checked"):
+for pat in (r"Products checked (\d+)", r"See all (\d+) products", r"(\d+) products checked,"):
     for m in find("products", pat, True): check(f"number of products ('{m[0]}')", int(m[1]), prods)
 
 # Sums written in the text
