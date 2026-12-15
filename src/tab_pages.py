@@ -117,7 +117,8 @@ def write(doc, out):
             org = {"@type": "Organization", "@id": SITE + "#org", "name": "19 Degrees"}
             ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": built,
                   "author": org, "publisher": {"@id": SITE + "#org"}, "mainEntityOfPage": SITE + slug, "inLanguage": "en-US"}
-            d, k = re.subn(r'</head>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + '</script>\n</head>', d, count=1)
+            canon = f'<link rel="canonical" href="{SITE}{slug}">'  # these pages have no closing head tag, so the page data goes right after the address
+            d, k = re.subn(re.escape(canon), lambda m: canon + '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + '</script>', d, count=1)
             if k != 1 or not built: sys.exit("could not add page data for " + slug)
             if slug in ("story", "safety", "research"):  # say on the page when its data was last updated
                 MONS = "January February March April May June July August September October November December".split()
