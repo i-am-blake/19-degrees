@@ -147,6 +147,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={},
              + "".join(f'<li><a href="/questions/{sl}">{esc(t)}</a></li>' for sl, t in more) + "</ul>\n") if more else ""
     opts = "".join(f'<option value="{esc(w)}"{" selected" if w == "Australia" else ""}>{esc(w)}</option>' for w in DATA["local"])
     body = (CSS + '  <p class="lead">Answered with the evidence on this site. Each label shows how strong it is.</p>\n'
+            '  <p class="note">These are the questions people type into search, in their words. The answers say "bite", the term researchers use.</p>\n'
             '  <h2 id="global">Global</h2>\n  <p class="note">Asked in every country.</p>\n  <div class="qlist">' + glob + "</div>\n"
             '  <h2 id="regional">Regional</h2>\n  <div class="qpick"><label for="qwhere">Asked in</label><select id="qwhere">' + opts + "</select></div>\n  "
             + "".join(regions) + "\n" + depth + JS
