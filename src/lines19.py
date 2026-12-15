@@ -27,21 +27,24 @@ C = json.load(gzip.open(CACHE, "rt")) if os.path.exists(CACHE) else {}   # "lat,
 UA = {"User-Agent": "19-degrees/1.0 (+https://19-degrees.org)"}
 def months_from(s, n):
     y, m = map(int, s.split("-")); m += n - 1; return f"{y + m // 12}-{m % 12 + 1:02d}"
-fetched = 0
+fetched = 0; reachable = True
+# Only whole years are used, so new months are fetched only once a further full year could be available, and the
+# first failed request ends fetching for this run: the build must never wait on a slow server.
 for pts in COASTS.values():
     for la, lo in pts:
         k = f"{la},{lo}"; c = C.get(k, {"start": "1950-01", "v": []})
+        have_through = int(c["start"][:4]) + len(c["v"]) // 12 - 1          # last full year cached
+        if not reachable or have_through >= dt.date.today().year - 1: continue
         nxt = months_from(c["start"], len(c["v"]) + 1)
-        if nxt > dt.date.today().strftime("%Y-%m"): continue
         u = (f"https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdHadISST.json?sst%5B({nxt}-16):1:(last)%5D%5B({la})%5D%5B({lo})%5D")
         try:
             time.sleep(1)
-            rows = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120))["table"]["rows"]
+            rows = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20))["table"]["rows"]
             for r in rows:
                 if r[0][:7] == months_from(c["start"], len(c["v"]) + 1): c["v"].append(None if r[3] is None or r[3] < -100 else round(r[3], 2))
             C[k] = c; fetched += 1
         except Exception as e:
-            print("HadISST not reached for", k, "- using the cached months:", str(e)[:80])
+            reachable = False; print("HadISST not reached - using the cached months:", str(e)[:80])
 if fetched: json.dump(C, gzip.open(CACHE, "wt"))
 def km(a, b, c, d):
     p = math.pi / 180
