@@ -11,6 +11,7 @@ import datetime, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, "answers19.json"), encoding="utf-8"))
+import shell19
 MON = "January February March April May June July August September October November December".split()
 esc = lambda x: html.escape(str(x), quote=True)
 def text(h): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
@@ -200,6 +201,7 @@ def build(T, D, CLAIMS, write, page, long_date, written_long=(), long_titles={},
         if a.get("need"): secs += "  <h2>Still to find out</h2>\n  " + need(a["need"]) + "\n"
         if a.get("src"): secs += f"  <h2>Sources</h2>\n  <p>{esc(a['src'])}</p>\n"
         secs += f'  <h2>Cite this</h2>\n  <p class="note">19 Degrees ({built[:4]}). {esc(a["q"])} https://19-degrees.org/questions/{a["slug"]} (updated {built}). Free to reuse with credit (CC BY 4.0).</p>\n'
+        secs += shell19.share_row(f"questions/{a['slug']}", f"{a['q']} {text(a['a'])}", "Share this answer")
         secs += f'  <h2>Related questions</h2>\n  <ul>{related(a)}</ul>\n  <p><a href="/questions/">All the questions →</a></p>\n'
         body = (f'  <p class="answer">{a["a"]}</p>\n  <p class="meta">{esc(a["status"])}' + (f' · {esc(a["asof"])}' if a.get("asof") else "") + "</p>\n" + secs
                 + '  <p class="note">General information only, not safety, medical or professional advice. Follow lifesavers, beach signs and local authorities. Spotted an error? <a href="/#contact">Tell us</a>.</p>\n')
