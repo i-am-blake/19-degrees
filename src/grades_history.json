@@ -46,6 +46,11 @@
    "date": "2026-11-10",
    "label": "First look",
    "why": "First look at public tagging data for young white sharks."
+  },
+  {
+   "date": "2026-12-15",
+   "label": "Early result: no clear link",
+   "why": "Tracking by tag is strong evidence, but the test was chosen after seeing the data and covers few seasons, most of them 2017 to 2022."
   }
  ],
  "c10": [
@@ -109,6 +114,11 @@
    "date": "2026-11-10",
    "label": "Open",
    "why": "First graded."
+  },
+  {
+   "date": "2026-12-15",
+   "label": "Early result: no clear link",
+   "why": "Incident records have no count of people in the water, and people mostly stay away from protected colonies, so fewer incidents near them may mean fewer swimmers rather than fuller sharks. The numbers near each colony are small."
   }
  ],
  "c1": [
@@ -377,6 +387,13 @@
  "c46": [
   {
    "date": "2026-11-23",
+   "label": "Early result: supports it",
+   "why": "First graded."
+  }
+ ],
+ "c47": [
+  {
+   "date": "2026-12-15",
    "label": "Early result: supports it",
    "why": "First graded."
   }

@@ -31,31 +31,31 @@
  },
  "hawaii_tiger": {
   "n": 79,
-  "in_heatwave": 23,
-  "pct": 29,
-  "expected_pct": 24,
-  "ratio": 1.21,
-  "p": 0.251,
+  "in_heatwave": 24,
+  "pct": 30,
+  "expected_pct": 25,
+  "ratio": 1.23,
+  "p": 0.253,
   "first": 1996,
   "last": 2026
  },
  "hawaii_all": {
   "n": 170,
-  "in_heatwave": 52,
+  "in_heatwave": 53,
   "pct": 31,
   "expected_pct": 26,
   "ratio": 1.18,
-  "p": 0.126,
+  "p": 0.129,
   "first": 1996,
   "last": 2026
  },
  "all": {
   "n": 363,
-  "in_heatwave": 78,
-  "pct": 21,
+  "in_heatwave": 79,
+  "pct": 22,
   "expected_pct": 19,
   "ratio": 1.13,
-  "p": 0.19,
+  "p": 0.192,
   "first": 1981,
   "last": 2026
  },
@@ -67,10 +67,10 @@
    "last": "2026-11-14"
   },
   "hawaii_big_island": {
-   "days": 15293,
-   "heatwave_days": 2257,
+   "days": 15315,
+   "heatwave_days": 2276,
    "first": "1981-09-01",
-   "last": "2026-10-23"
+   "last": "2026-11-14"
   },
   "california_humboldt": {
    "days": 15315,
@@ -97,10 +97,10 @@
    "last": "2026-11-14"
   },
   "hawaii_oahu_north": {
-   "days": 13709,
-   "heatwave_days": 2310,
-   "first": "1986-01-01",
-   "last": "2026-10-22"
+   "days": 15315,
+   "heatwave_days": 2573,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
   },
   "california_monterey": {
    "days": 15315,
@@ -109,10 +109,10 @@
    "last": "2026-11-14"
   },
   "hawaii_kauai": {
-   "days": 15293,
+   "days": 15315,
    "heatwave_days": 2493,
    "first": "1981-09-01",
-   "last": "2026-10-23"
+   "last": "2026-11-14"
   },
   "reunion_west": {
    "days": 15315,
@@ -121,16 +121,16 @@
    "last": "2026-11-14"
   },
   "hawaii_oahu_south": {
-   "days": 13709,
-   "heatwave_days": 2414,
-   "first": "1986-01-01",
-   "last": "2026-10-22"
+   "days": 15315,
+   "heatwave_days": 2722,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
   },
   "hawaii_maui": {
-   "days": 15292,
-   "heatwave_days": 2738,
+   "days": 15315,
+   "heatwave_days": 2748,
    "first": "1981-09-01",
-   "last": "2026-10-22"
+   "last": "2026-11-14"
   }
  }
 }

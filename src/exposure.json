@@ -25,19 +25,19 @@
    "p": 0.024
   },
   "hawaii": {
-   "n": 174,
+   "n": 176,
    "busy": 48,
-   "pct": 28,
+   "pct": 27,
    "expected_pct": 29,
-   "ratio": 0.95,
-   "p": 0.867
+   "ratio": 0.94,
+   "p": 0.739
   },
   "all": {
-   "n": 507,
+   "n": 509,
    "busy": 198,
    "pct": 39,
    "expected_pct": 29,
-   "ratio": 1.6,
+   "ratio": 1.59,
    "p": 0.0
   }
  },
@@ -67,19 +67,19 @@
    "p": 0.013
   },
   "hawaii": {
-   "n": 174,
+   "n": 176,
    "busy": 52,
    "pct": 30,
    "expected_pct": 32,
-   "ratio": 0.91,
-   "p": 0.626
+   "ratio": 0.89,
+   "p": 0.519
   },
   "all": {
-   "n": 507,
+   "n": 509,
    "busy": 219,
    "pct": 43,
    "expected_pct": 32,
-   "ratio": 1.65,
+   "ratio": 1.64,
    "p": 0.0
   }
  }

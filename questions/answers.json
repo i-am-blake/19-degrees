@@ -1,6 +1,6 @@
 {
  "about": "Answers to the questions people search about sharks, from 19 Degrees (https://19-degrees.org). Free to reuse with credit (CC BY 4.0).",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "answers": [
   {
    "question": "How many shark attacks in Australia in 2026?",
@@ -77,7 +77,7 @@
    "answer": "The sea off Sydney now stays warm enough for bull sharks for longer each year, and heavy rain draws them toward the coast.",
    "evidence": "Some evidence",
    "scope": "Australia",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c16",
     "https://19-degrees.org/claims/c6"
@@ -104,7 +104,7 @@
    "answer": "In warm coastal water and far up rivers, on tropical and subtropical coasts worldwide. Off Mozambique and South Africa, and along the US Gulf and Atlantic coasts, they're found almost only in months when the sea is 19°C or warmer.",
    "evidence": "Some evidence",
    "scope": "Global",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c25",
     "https://19-degrees.org/claims/c22"
@@ -140,7 +140,7 @@
    "answer": "In southern NSW, yes, and faster than the number of people living on the coast. Across Australia as a whole there's no steady climb.",
    "evidence": "Some evidence",
    "scope": "Australia",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c18",
     "https://19-degrees.org/claims/c1"
@@ -153,7 +153,7 @@
    "answer": "Better to wait. Official advice is to stay out of murky water after heavy rain, and most of the data points the same way.",
    "evidence": "Some evidence",
    "scope": "Global",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c6"
    ],
@@ -165,7 +165,7 @@
    "answer": "Not clear yet. The evidence is thin either way, but most of what the gear catches isn't one of the three sharks it targets.",
    "evidence": "Early evidence",
    "scope": "Global",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c20",
     "https://19-degrees.org/claims/c46",
@@ -179,7 +179,7 @@
    "answer": "We can say when bites happen, not when the water is riskiest. That needs a count of people in the water by hour, which no one publishes.",
    "evidence": "Not answered yet",
    "scope": "Global",
-   "as_of": "evidence as of 7 December 2026",
+   "as_of": "evidence as of 15 December 2026",
    "claims": [
     "https://19-degrees.org/claims/c21",
     "https://19-degrees.org/claims/c24"

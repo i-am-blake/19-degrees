@@ -1,10 +1,10 @@
 {
  "all": {
-  "n": 270,
-  "greenest_quarter": 79,
+  "n": 273,
+  "greenest_quarter": 80,
   "pct": 29,
   "mean_rank": 0.52,
-  "p": 0.063
+  "p": 0.06
  },
  "other": {
   "n": 99,
@@ -14,11 +14,11 @@
   "p": 0.093
  },
  "white": {
-  "n": 135,
-  "greenest_quarter": 38,
+  "n": 138,
+  "greenest_quarter": 39,
   "pct": 28,
   "mean_rank": 0.51,
-  "p": 0.226
+  "p": 0.214
  },
  "bull": {
   "n": 25,

@@ -1,5 +1,5 @@
 {
- "n": 174,
+ "n": 176,
  "first": 1995,
  "last": 2026,
  "tiger": 80,
@@ -7,7 +7,7 @@
   "bull": 0,
   "tiger": 80,
   "white": 1,
-  "other": 93
+  "other": 95
  },
  "tiger_murky": 48,
  "tiger_clarity_n": 78,
@@ -27,7 +27,7 @@
   12,
   16,
   32,
-  16,
+  18,
   17
  ],
  "activity": [
@@ -41,7 +41,7 @@
   ],
   [
    "snorkeling",
-   21
+   22
   ],
   [
    "stand-up paddleboarding",
