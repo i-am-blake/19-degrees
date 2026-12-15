@@ -383,6 +383,10 @@ _H = explain19.load_history()
 if explain19.update_history(_H, json.loads(blob), datetime.date.today().isoformat()): json.dump(_H, open(explain19.HIST, "w"), indent=1, ensure_ascii=False)
 html = results19.fill(html, json.loads(blob), _H)
 html = results19.decisions(html)  # each claim's question on the card face
+# the "Data sources joined" tile is counted from sources.json, so it cannot go stale (the funder and work-with-us pages copy it)
+_ns = sum(len(g.get("sources", g.get("items", []))) for g in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.json"), encoding="utf-8"))["groups"])
+html, _k = re.subn(r'(<span class="lab">Data sources joined</span><span class="big">)\d+(<)', lambda m: m.group(1) + str(_ns) + m.group(2), html)
+assert _k == 1, "Data sources tile not found"
 pat = re.compile(r'(<script type="application/json" id="n19-data">)(.*?)(</script>)', re.S)
 assert pat.search(html), "data block not found"
 open(OUT, "w").write(pat.sub(lambda m: m.group(1) + blob + m.group(3), html, count=1))
