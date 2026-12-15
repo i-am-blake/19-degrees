@@ -60,15 +60,27 @@
   "last": 2026
  },
  "points": {
-  "california_san_francisco": {
+  "hawaii_kauai": {
    "days": 15315,
-   "heatwave_days": 2034,
+   "heatwave_days": 2493,
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
-  "hawaii_big_island": {
+  "reunion_west": {
    "days": 15315,
-   "heatwave_days": 2276,
+   "heatwave_days": 2020,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_oahu_north": {
+   "days": 15315,
+   "heatwave_days": 2573,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_maui": {
+   "days": 15315,
+   "heatwave_days": 2748,
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
@@ -84,39 +96,9 @@
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
-  "california_santa_barbara": {
+  "hawaii_big_island": {
    "days": 15315,
-   "heatwave_days": 1790,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "new_caledonia_noumea": {
-   "days": 15315,
-   "heatwave_days": 1676,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_oahu_north": {
-   "days": 15315,
-   "heatwave_days": 2573,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "california_monterey": {
-   "days": 15315,
-   "heatwave_days": 1736,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_kauai": {
-   "days": 15315,
-   "heatwave_days": 2493,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "reunion_west": {
-   "days": 15315,
-   "heatwave_days": 2020,
+   "heatwave_days": 2276,
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
@@ -126,9 +108,27 @@
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
-  "hawaii_maui": {
+  "california_monterey": {
    "days": 15315,
-   "heatwave_days": 2748,
+   "heatwave_days": 1736,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_santa_barbara": {
+   "days": 15315,
+   "heatwave_days": 1790,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_san_francisco": {
+   "days": 15315,
+   "heatwave_days": 2034,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "new_caledonia_noumea": {
+   "days": 15315,
+   "heatwave_days": 1676,
    "first": "1981-09-01",
    "last": "2026-11-14"
   }

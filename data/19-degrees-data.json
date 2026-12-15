@@ -3260,8 +3260,8 @@
     153.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 24.1,
+    "time": "2026-12-16T08:15",
+    "sst": 24.0,
     "week": [
      [
       "2026-12-10",
@@ -4218,8 +4218,8 @@
     154.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 23.6,
+    "time": "2026-12-16T08:15",
+    "sst": 23.7,
     "week": [
      [
       "2026-12-10",
@@ -5176,8 +5176,8 @@
     152.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 22.7,
+    "time": "2026-12-16T08:15",
+    "sst": 22.1,
     "week": [
      [
       "2026-12-10",
@@ -6134,7 +6134,7 @@
     151.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
+    "time": "2026-12-16T08:15",
     "sst": 21.2,
     "week": [
      [
@@ -7092,8 +7092,8 @@
     151.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 21.5,
+    "time": "2026-12-16T08:15",
+    "sst": 21.4,
     "week": [
      [
       "2026-12-10",
@@ -8050,8 +8050,8 @@
     150.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 21.1,
+    "time": "2026-12-16T08:15",
+    "sst": 21.0,
     "week": [
      [
       "2026-12-10",
@@ -9008,8 +9008,8 @@
     113.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 25.2,
+    "time": "2026-12-16T08:15",
+    "sst": 24.8,
     "week": [
      [
       "2026-12-10",
@@ -9966,8 +9966,8 @@
     113.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 22.2,
+    "time": "2026-12-16T08:15",
+    "sst": 21.9,
     "week": [
      [
       "2026-12-10",
@@ -10924,8 +10924,8 @@
     115.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 23.4,
+    "time": "2026-12-16T08:15",
+    "sst": 23.1,
     "week": [
      [
       "2026-12-10",
@@ -11882,8 +11882,8 @@
     115.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 23.0,
+    "time": "2026-12-16T08:15",
+    "sst": 22.5,
     "week": [
      [
       "2026-12-10",
@@ -12840,8 +12840,8 @@
     114.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 20.5,
+    "time": "2026-12-16T08:15",
+    "sst": 20.2,
     "week": [
      [
       "2026-12-10",
@@ -13798,8 +13798,8 @@
     117.5
    ],
    "today": {
-    "time": "2026-12-16T00:00",
-    "sst": 20.4,
+    "time": "2026-12-16T08:15",
+    "sst": 20.1,
     "week": [
      [
       "2026-12-10",
@@ -18152,15 +18152,27 @@
    "last": 2026
   },
   "points": {
-   "california_san_francisco": {
+   "hawaii_kauai": {
     "days": 15315,
-    "heatwave_days": 2034,
+    "heatwave_days": 2493,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "hawaii_big_island": {
+   "reunion_west": {
     "days": 15315,
-    "heatwave_days": 2276,
+    "heatwave_days": 2020,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "hawaii_oahu_north": {
+    "days": 15315,
+    "heatwave_days": 2573,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "hawaii_maui": {
+    "days": 15315,
+    "heatwave_days": 2748,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
@@ -18176,39 +18188,9 @@
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "california_santa_barbara": {
+   "hawaii_big_island": {
     "days": 15315,
-    "heatwave_days": 1790,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "new_caledonia_noumea": {
-    "days": 15315,
-    "heatwave_days": 1676,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "hawaii_oahu_north": {
-    "days": 15315,
-    "heatwave_days": 2573,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "california_monterey": {
-    "days": 15315,
-    "heatwave_days": 1736,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "hawaii_kauai": {
-    "days": 15315,
-    "heatwave_days": 2493,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "reunion_west": {
-    "days": 15315,
-    "heatwave_days": 2020,
+    "heatwave_days": 2276,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
@@ -18218,9 +18200,27 @@
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "hawaii_maui": {
+   "california_monterey": {
     "days": 15315,
-    "heatwave_days": 2748,
+    "heatwave_days": 1736,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "california_santa_barbara": {
+    "days": 15315,
+    "heatwave_days": 1790,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "california_san_francisco": {
+    "days": 15315,
+    "heatwave_days": 2034,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "new_caledonia_noumea": {
+    "days": 15315,
+    "heatwave_days": 1676,
     "first": "1981-09-01",
     "last": "2026-11-14"
    }
@@ -19687,14 +19687,14 @@
    }
   ],
   "sites": {
-   "IMOS-ATF Sydney Gate": {
-    "large": 73,
-    "mid": 1
-   },
    "IMOS-ATF Coffs Harbour line": {
     "large": 66,
     "small": 3,
     "mid": 5
+   },
+   "IMOS-ATF Sydney Gate": {
+    "large": 73,
+    "mid": 1
    },
    "NSW DPIRD (Tagged shark listening stations)": {
     "small": 2,
