@@ -1064,7 +1064,7 @@ body:has(#panel-students:not([hidden])) .depth{display:none}
     <div class="kicker">The invitation</div>
     <h2 id="h-ways">The next result could be yours.</h2>
     <div class="stats4">
-      <article class="way"><h3 class="blockh">Researchers</h3><p class="sub">Pick one of the <span class="num" id="wayOpen">13</span> open claims, still waiting for their first data test. Each already says what would prove it wrong.</p><a class="ctabtn" href="#h-agenda" data-tab="research">See the claims →</a></article>
+      <article class="way"><h3 class="blockh">Researchers</h3><p class="sub">Pick one of the <span class="num" id="wayOpen">14</span> open claims, still waiting for their first data test. Each already says what would prove it wrong.</p><a class="ctabtn" href="#h-agenda" data-tab="research">See the claims →</a></article>
       <article class="way"><h3 class="blockh">Data holders</h3><p class="sub">Hold the data that would settle a claim? Share it openly, as summaries, or under your own agreement. Credited by name.</p><a class="ctabtn" href="#h-data" data-tab="research">Offer data →</a></article>
       <article class="way"><h3 class="blockh">Supporters</h3><p class="sub">Keep the tests independent and the data updated, and fund the next stage: more countries and independent product trials.</p><a class="ctabtn donatelink" data-from="home" href="https://ko-fi.com/19degrees" target="_blank" rel="noopener">Support →</a></article>
       <article class="way"><h3 class="blockh">Teachers</h3><p class="sub">Free real-data lessons for ages 8 to 18, built from the live data.</p><a class="ctabtn" href="#students" data-tab="students">Get the sheets →</a></article>
@@ -1325,6 +1325,7 @@ body:has(#panel-students:not([hidden])) .depth{display:none}
       <article class="way"><span class="wn">3</span><h3>Contribute</h3><p>Support the research and its future. Every result, dataset and correction is credited, and support keeps the data updated and the tests independent.</p><a class="ctabtn donatelink" data-from="research" href="https://ko-fi.com/19degrees" target="_blank" rel="noopener">Support the research →</a></article>
     </div>
     <p class="starter"><b>Start in five minutes.</b> A short Python notebook reproduces the two headline results, 0 of 169 bull shark bites below 19°C and the move into coastal waters, from the downloadable data. <a href="data/19-degrees-starter.ipynb" download>Download the starter notebook</a> · <a href="#h-refs-data">get the data</a> · <a href="#h-contrib">what to send and how you're credited</a></p>
+    <p class="starter"><b>How to cite.</b> Erickson, B. (2026). <i>19 Degrees: open evidence on a warming ocean, sharks and people.</i> https://19-degrees.org. Cite a single result by its claim number and the date you read it, for example "19 Degrees, claim C25, read 15 December 2026".</p>
   </section>
 
   <section aria-labelledby="h-agenda">
@@ -2451,7 +2452,7 @@ try{const w=D.zones.species.white, f=w[0], l=w[w.length-1], km=Math.round((l.mid
 /* home tab: live counts and the four newest results, read from the Researchers tab */
 try{
   const cl=document.querySelectorAll("#panel-research article.claim");
-  const wo=$id("wayOpen"); if(wo&&cl.length) wo.textContent=[...cl].filter(c=>c.dataset.status==="open").length;
+  const wo=$id("wayOpen"); if(wo&&cl.length) wo.textContent=[...cl].filter(c=>(c.querySelector(".cstat")||{}).textContent==="Not yet tested").length;
   if(cl.length){$id("hcClaims").textContent=cl.length;const _g=l=>[...cl].filter(c=>c.dataset.status==="early"||c.dataset.status==="ruled"||c.dataset.status==="supported"||c.dataset.status==="strong").filter(c=>l.includes((c.querySelector(".cstat")||{}).textContent)).length;if($id("hcYes")){$id("hcYes").textContent=_g(["Leans yes","Early yes","Supported","Strong"]);$id("hcUnc").textContent=_g(["Unclear"]);$id("hcNo").textContent=_g(["Ruled out","Early no","Leans no"]);}$id("hcEarly").textContent=[...cl].filter(c=>["early","ruled","supported","strong"].includes(c.dataset.status)).length;}
 }catch(e){console.error(e)}
 </script>
