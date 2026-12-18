@@ -160,7 +160,7 @@ def e_c45(D):
     return t("Whether Hawaii's tiger shark incidents are becoming more concentrated in September to November.",
              f'{c["son"]} of {c["n"]} tiger shark incidents ({c["son_pct"]}%) came in September to November, where a quarter of the year gives 25% ({pv(c["p_season"])}). '
              f'That share was {e["pct"]}% up to 2010 ({e["son"]} of {e["n"]}) and {l["pct"]}% since ({l["son"]} of {l["n"]}). ' + chance(c["p"]),
-             "The autumn peak itself is known (Meyer and colleagues, 2025). The rise since 2010 points toward the claim but rests on small numbers, and the test against autumn sea temperature hasn't been run yet.",
+             "The autumn peak itself is known (Meyer 2026). The rise since 2010 points toward the claim but rests on small numbers, and the test against autumn sea temperature hasn't been run yet.",
              "The temperature test: whether the autumn share is higher in years when Hawaii's autumn water is warmer than usual.")
 def e_c46(D):
     c = D["newclaims"]["c46"]; a, r = c["all"], c["recent"]
