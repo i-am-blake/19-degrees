@@ -60,51 +60,9 @@
   "last": 2026
  },
  "points": {
-  "hawaii_kauai": {
+  "new_caledonia_noumea": {
    "days": 15315,
-   "heatwave_days": 2493,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "reunion_west": {
-   "days": 15315,
-   "heatwave_days": 2020,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_oahu_north": {
-   "days": 15315,
-   "heatwave_days": 2573,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_maui": {
-   "days": 15315,
-   "heatwave_days": 2748,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "california_humboldt": {
-   "days": 15315,
-   "heatwave_days": 1517,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "california_san_diego": {
-   "days": 15315,
-   "heatwave_days": 2141,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_big_island": {
-   "days": 15315,
-   "heatwave_days": 2276,
-   "first": "1981-09-01",
-   "last": "2026-11-14"
-  },
-  "hawaii_oahu_south": {
-   "days": 15315,
-   "heatwave_days": 2722,
+   "heatwave_days": 1676,
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
@@ -114,9 +72,21 @@
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
-  "california_santa_barbara": {
+  "reunion_west": {
    "days": 15315,
-   "heatwave_days": 1790,
+   "heatwave_days": 2020,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_oahu_south": {
+   "days": 15315,
+   "heatwave_days": 2722,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_oahu_north": {
+   "days": 15315,
+   "heatwave_days": 2573,
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
@@ -126,9 +96,39 @@
    "first": "1981-09-01",
    "last": "2026-11-14"
   },
-  "new_caledonia_noumea": {
+  "hawaii_big_island": {
    "days": 15315,
-   "heatwave_days": 1676,
+   "heatwave_days": 2276,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_santa_barbara": {
+   "days": 15315,
+   "heatwave_days": 1790,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_kauai": {
+   "days": 15315,
+   "heatwave_days": 2493,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "hawaii_maui": {
+   "days": 15315,
+   "heatwave_days": 2748,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_san_diego": {
+   "days": 15315,
+   "heatwave_days": 2141,
+   "first": "1981-09-01",
+   "last": "2026-11-14"
+  },
+  "california_humboldt": {
+   "days": 15315,
+   "heatwave_days": 1517,
    "first": "1981-09-01",
    "last": "2026-11-14"
   }

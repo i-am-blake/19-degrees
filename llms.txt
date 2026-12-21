@@ -2,7 +2,7 @@
 
 > A free, open site that tests claims about sharks, sea temperature and safety against public data, and updates itself every week. Bull shark bites in Australia happen where the sea is 19°C or warmer; the site tracks that line as the ocean warms.
 
-Updated 2026-12-15. Content is free to reuse with credit (CC BY 4.0); cite the page you use. Every answer links to the claims that test it, with data, method and limits.
+Updated 2026-12-21. Content is free to reuse with credit (CC BY 4.0); cite the page you use. Every answer links to the claims that test it, with data, method and limits.
 
 ## Questions people search, answered
 
@@ -30,7 +30,7 @@ Updated 2026-12-15. Content is free to reuse with credit (CC BY 4.0); cite the p
 - [Story](https://19-degrees.org/story): the 19°C line explained with charts
 - [Safety](https://19-degrees.org/safety): what the evidence says about shark safety products and programs
 - [Open data](https://19-degrees.org/data/): the data files behind the charts
-- [Season and rain](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches
+- [Season Watch](https://19-degrees.org/season): the 19°C season and this week's rain at ten beaches
 - [Incidents](https://19-degrees.org/incidents/): news-reported incidents in context, without names
 - [Sources](https://19-degrees.org/sources): every data source and its license
 - [Answers as data](https://19-degrees.org/questions/answers.json)

@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sources and methods · 19 Degrees</title>
 <meta name="description" content="Every data source and published study behind 19 Degrees, with its license, what it is used for, and the method notes behind each result.">
-<link rel="canonical" href="https://19-degrees.org/sources.html">
+<link rel="canonical" href="https://19-degrees.org/sources">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="19 Degrees">
 <meta property="og:title" content="Sources and methods">
 <meta property="og:description" content="Every data source and published study behind 19 Degrees, with its license, what it is used for, and the method notes behind each result.">
-<meta property="og:url" content="https://19-degrees.org/sources.html">
+<meta property="og:url" content="https://19-degrees.org/sources">
 <meta property="og:image" content="https://19-degrees.org/share/link-card.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="19 Degrees: what has changed" href="/changes.xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -60,6 +61,10 @@ dl.kv{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:8px 18px;ma
 .cstat.early{border-color:#4FB286;color:#8FD9B6}.cstat.sup{background:#2E7D5B;border-color:#2E7D5B;color:#fff}.cstat.strong{background:var(--ink);border-color:var(--ink);color:#041A2C}
 .cstat.unc{border-style:dashed;border-color:var(--muted);color:var(--ink)}.cstat.look{border-style:dotted;border-color:#7CC7F0;color:#A9DCF6}.cstat.no{border-color:#C9705F;color:#F0A493}
 .cstat.ruled{background:#8A3B2E;border-color:#D97A66;color:#fff}
+.ast{display:inline-block;font:500 11px/1.6 var(--f-data);letter-spacing:.06em;text-transform:uppercase;border:1px solid;border-radius:999px;padding:1px 9px;margin-right:6px}.ast.fact{color:#7FD1AE}.ast.lean{color:var(--warm)}.ast.open{color:var(--cold)}.ast.none{color:var(--muted)}
+.qclaims{padding-left:20px;display:grid;gap:12px}.qclaims .cstat{margin-left:6px}.qres{display:block;margin-top:4px;color:#C9DCE3;font-size:15px}
+.sharerow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0}.sharerow .shl{font:500 12px/1.6 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.sharerow a,.sharerow button{font:600 14px/1 var(--f-body);color:var(--ink);background:none;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;min-height:36px;text-decoration:none;cursor:pointer}.sharerow a:hover,.sharerow button:hover{border-color:#3395BE;background:rgba(51,149,190,.18)}
 .agres,.note{color:#C9DCE3}.note{font-size:15px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin:16px 0;padding:0;list-style:none}
 .cards>li,.cards>a{border:1px solid var(--rule);padding:16px 18px;display:block;color:#C9DCE3;text-decoration:none;max-width:none}
@@ -107,7 +112,7 @@ code{font:400 14px var(--f-data);color:var(--ink)}
   <div class="kicker">Data and credits</div>
   <h1>Sources and methods</h1>
   <p class="lead">Everything on 19 Degrees is built from public data and published research. Each source keeps its own license. All code is on <a href="https://github.com/i-am-blake/19-degrees" target="_blank" rel="noopener">GitHub</a>, so every result can be rerun.</p>
-  <p>Updated 2026-12-15. Monthly sea temperature to Jun 2026; shark database to Nov 2026. Today's beach readings refresh daily. Temperatures are in °C; 19°C is 66°F.</p>
+  <p>Updated 2026-12-21. Monthly sea temperature to Jun 2026; shark database to Nov 2026. Today's beach readings refresh daily. Temperatures are in °C; 19°C is 66°F.</p>
   <h2>Shark bites</h2>
   <div class="tbl" tabindex="0" role="region" aria-label="Table 1: Data, From"><table><tr><th>Data</th><th>From</th><th>Used for</th><th>License</th></tr><tr><td><a href="https://zenodo.org/records/18752301" target="_blank" rel="noopener">Australian Shark-Incident Database</a></td><td>Taronga Conservation Society Australia and Flinders University (Meagher 2026; Riley et al. 2022, Scientific Data)</td><td>Every Australian bite on the page</td><td>CC BY 4.0</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.12549370" target="_blank" rel="noopener">Human-shark interactions in New Caledonia and Reunion Island, 1980–2022</a></td><td>University of Reunion Island (Taglioni, Guiltat and Delsaut)</td><td>Claims <a href="/claims/c6">C6</a>, <a href="/claims/c22">C22</a>, <a href="/claims/c24">C24</a></td><td>CC BY 4.0</td></tr><tr><td><a href="https://catalog.data.gov/dataset/shark-incident-database-california" target="_blank" rel="noopener">Shark Incident Database, California</a></td><td>California Department of Fish and Wildlife</td><td>Claims <a href="/claims/c23">C23</a>, <a href="/claims/c24">C24</a>; questions: California&#x27;s season</td><td>CC BY</td></tr><tr><td><a href="https://dlnr.hawaii.gov/sharks/shark-incidents/incidents/" target="_blank" rel="noopener">Hawaii shark incidents, 1995 on</a></td><td>Hawaii Department of Land and Natural Resources</td><td>Claims <a href="/claims/c6">C6</a>, <a href="/claims/c24">C24</a>, <a href="/claims/c45">C45</a> (facts only: date, place, activity, water clarity, shark); questions: Hawaii&#x27;s season</td><td>© State of Hawaii; facts used, see the source</td></tr><tr><td>News reports</td><td>Linked from each entry</td><td>Bites newer than the database, marked unconfirmed</td><td>Linked only</td></tr><tr><td><a href="https://www.floridamuseum.ufl.edu/shark-attacks/yearly-worldwide-summary/" target="_blank" rel="noopener">Yearly worldwide shark attack summaries, 2023–2025</a></td><td>International Shark Attack File, Florida Museum of Natural History</td><td>Questions: shark bites a year, worldwide and by country</td><td>Figures cited with credit</td></tr><tr><td><a href="https://shark.co.za/wp-content/uploads/simple-file-list/KZNSB-AR2025-web4.pdf" target="_blank" rel="noopener">Annual report 2024–25</a></td><td>KwaZulu-Natal Sharks Board</td><td>Questions: South Africa</td><td>Figures cited with credit</td></tr><tr><td><a href="https://www.diariodepernambuco.com.br/vida-urbana/2026/01/11706445-pernambuco-teve-81-ataques-de-tubarao-e-27-mortes-em-34-anos.html" target="_blank" rel="noopener">Pernambuco shark incidents, as reported</a></td><td>Pernambuco&#x27;s shark-incident committee (CEMIT), via Diario de Pernambuco</td><td>Questions: Recife</td><td>Figures cited with credit</td></tr></table></div>
   <h2>Sea and climate</h2>
@@ -124,7 +129,7 @@ code{font:400 14px var(--f-data);color:var(--ink)}
   <ul><li>Sea temperature is the monthly HadISST average for the 1° patch of open sea nearest each bite or beach, about 110 km across. It describes the season, not the water a person was in, and runs a little warmer than water at the beach.</li><li>Many bull shark bites, especially before 2000, happened in harbors and rivers, where the water can be warmer than the open-sea patch it is measured against.</li><li>The look ahead to 2050 adds each beach's 1980–2025 warming trend to its 2016–2025 average month. It is a simple extrapolation, not a climate model; claim C3 uses 27 climate models instead.</li><li>Fewer people swim in cold water, but white sharks still bite there, so people are in the water when bull sharks are not.</li></ul>
   <p>Naming a source doesn't mean it endorses this site. See the <a href="/legal.html">legal page</a>.</p>
 
-  <p class="foot">© 2026 19 Degrees · <a href="/">Home</a> · <a href="/sources.html">Sources</a> · <a href="/open-data">Open data</a> · <a href="/changes">Changes</a> · <a href="/legal.html">Legal</a> · <a href="/privacy.html">Privacy</a></p>
+  <p class="foot">© 2026 19 Degrees · <a href="/">Home</a> · <a href="/about">About</a> · <a href="/sources">Sources</a> · <a href="/open-data">Open data</a> · <a href="/changes">Changes</a> · <a href="/legal">Legal</a> · <a href="/privacy">Privacy</a></p>
 </main>
 </body>
 </html>
