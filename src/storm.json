@@ -1,11 +1,13 @@
 {
  "pct": 3,
  "threshold_hpa": {
+  "Adelaide": -13.6,
   "Cairns": -5.3,
   "Capricorn Coast": -6.7,
   "Gladstone": -7.2,
   "Mackay": -6.0,
   "Ningaloo": -4.7,
+  "Perth": -11.2,
   "South-east Queensland": -8.9,
   "Sydney": -13.7,
   "Townsville": -5.6
@@ -148,83 +150,767 @@
  },
  "tags": {
   "bull": {
-   "events": 275,
+   "events": 301,
    "before": {
-    "n": 1027,
-    "days": 825,
-    "ctrl_n": 7558,
-    "ctrl_days": 6091,
+    "n": 1095,
+    "days": 903,
+    "ctrl_n": 8050,
+    "ctrl_days": 6661,
     "ratio": 1.0,
     "lo": 0.93,
-    "hi": 1.08
+    "hi": 1.07
    },
    "during": {
-    "n": 1035,
-    "days": 825,
-    "ctrl_n": 7558,
-    "ctrl_days": 6091,
-    "ratio": 1.01,
-    "lo": 0.93,
-    "hi": 1.09
+    "n": 1130,
+    "days": 903,
+    "ctrl_n": 8050,
+    "ctrl_days": 6661,
+    "ratio": 1.04,
+    "lo": 0.96,
+    "hi": 1.11
    },
    "after": {
-    "n": 1657,
-    "days": 1375,
-    "ctrl_n": 7558,
-    "ctrl_days": 6091,
-    "ratio": 0.97,
+    "n": 1775,
+    "days": 1505,
+    "ctrl_n": 8050,
+    "ctrl_days": 6661,
+    "ratio": 0.98,
     "lo": 0.9,
-    "hi": 1.05
+    "hi": 1.06
    },
-   "sharks": 238,
+   "sharks": 251,
    "regions": [
     "Sydney",
-    "South-east Queensland",
     "Capricorn Coast",
+    "Townsville",
+    "South-east Queensland",
     "Mackay",
-    "Townsville"
+    "Cairns"
    ],
    "from": "2013-02-16",
    "to": "2026-07-12"
   },
   "tiger": {
-   "events": 178,
+   "events": 265,
    "before": {
-    "n": 913,
-    "days": 534,
-    "ctrl_n": 6968,
-    "ctrl_days": 3925,
-    "ratio": 0.96,
-    "lo": 0.88,
-    "hi": 1.05
+    "n": 1125,
+    "days": 795,
+    "ctrl_n": 8642,
+    "ctrl_days": 5719,
+    "ratio": 0.94,
+    "lo": 0.87,
+    "hi": 1.01
    },
    "during": {
-    "n": 908,
-    "days": 534,
-    "ctrl_n": 6968,
-    "ctrl_days": 3925,
-    "ratio": 0.96,
-    "lo": 0.86,
-    "hi": 1.06
+    "n": 1080,
+    "days": 795,
+    "ctrl_n": 8642,
+    "ctrl_days": 5719,
+    "ratio": 0.9,
+    "lo": 0.82,
+    "hi": 0.99
    },
    "after": {
-    "n": 1517,
-    "days": 890,
-    "ctrl_n": 6968,
-    "ctrl_days": 3925,
-    "ratio": 0.96,
+    "n": 1894,
+    "days": 1325,
+    "ctrl_n": 8642,
+    "ctrl_days": 5719,
+    "ratio": 0.95,
     "lo": 0.87,
-    "hi": 1.05
+    "hi": 1.02
    },
-   "sharks": 231,
+   "sharks": 290,
    "regions": [
-    "Capricorn Coast",
+    "Perth",
     "Mackay",
-    "Townsville",
-    "Ningaloo"
+    "Cairns",
+    "Capricorn Coast",
+    "Ningaloo",
+    "Townsville"
    ],
    "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "pigeye": {
+   "events": 110,
+   "before": {
+    "n": 217,
+    "days": 330,
+    "ctrl_n": 1738,
+    "ctrl_days": 2426,
+    "ratio": 0.92,
+    "lo": 0.81,
+    "hi": 1.03
+   },
+   "during": {
+    "n": 231,
+    "days": 330,
+    "ctrl_n": 1738,
+    "ctrl_days": 2426,
+    "ratio": 0.98,
+    "lo": 0.84,
+    "hi": 1.11
+   },
+   "after": {
+    "n": 382,
+    "days": 550,
+    "ctrl_n": 1738,
+    "ctrl_days": 2426,
+    "ratio": 0.97,
+    "lo": 0.86,
+    "hi": 1.09
+   },
+   "sharks": 37,
+   "regions": [
+    "Townsville",
+    "Mackay",
+    "Capricorn Coast",
+    "South-east Queensland"
+   ],
+   "from": "2013-06-01",
+   "to": "2026-07-12"
+  },
+  "spot-tail": {
+   "events": 57,
+   "before": {
+    "n": 161,
+    "days": 171,
+    "ctrl_n": 1193,
+    "ctrl_days": 1248,
+    "ratio": 0.98,
+    "lo": 0.84,
+    "hi": 1.13
+   },
+   "during": {
+    "n": 169,
+    "days": 171,
+    "ctrl_n": 1193,
+    "ctrl_days": 1248,
+    "ratio": 1.03,
+    "lo": 0.88,
+    "hi": 1.2
+   },
+   "after": {
+    "n": 281,
+    "days": 285,
+    "ctrl_n": 1193,
+    "ctrl_days": 1248,
+    "ratio": 1.03,
+    "lo": 0.89,
+    "hi": 1.17
+   },
+   "sharks": 30,
+   "regions": [
+    "Mackay",
+    "Townsville"
+   ],
+   "from": "2018-12-14",
    "to": "2026-07-11"
+  },
+  "blacktip reef": {
+   "events": 135,
+   "before": {
+    "n": 1184,
+    "days": 405,
+    "ctrl_n": 8978,
+    "ctrl_days": 2960,
+    "ratio": 0.96,
+    "lo": 0.89,
+    "hi": 1.03
+   },
+   "during": {
+    "n": 1192,
+    "days": 405,
+    "ctrl_n": 8978,
+    "ctrl_days": 2960,
+    "ratio": 0.97,
+    "lo": 0.91,
+    "hi": 1.03
+   },
+   "after": {
+    "n": 2057,
+    "days": 675,
+    "ctrl_n": 8978,
+    "ctrl_days": 2960,
+    "ratio": 1.0,
+    "lo": 0.94,
+    "hi": 1.07
+   },
+   "sharks": 126,
+   "regions": [
+    "Townsville",
+    "Ningaloo",
+    "Capricorn Coast",
+    "Mackay"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "grey reef": {
+   "events": 117,
+   "before": {
+    "n": 1584,
+    "days": 351,
+    "ctrl_n": 11339,
+    "ctrl_days": 2557,
+    "ratio": 1.02,
+    "lo": 0.95,
+    "hi": 1.08
+   },
+   "during": {
+    "n": 1591,
+    "days": 351,
+    "ctrl_n": 11339,
+    "ctrl_days": 2557,
+    "ratio": 1.02,
+    "lo": 0.96,
+    "hi": 1.09
+   },
+   "after": {
+    "n": 2614,
+    "days": 585,
+    "ctrl_n": 11339,
+    "ctrl_days": 2557,
+    "ratio": 1.01,
+    "lo": 0.95,
+    "hi": 1.07
+   },
+   "sharks": 108,
+   "regions": [
+    "Townsville",
+    "Ningaloo",
+    "Capricorn Coast",
+    "Mackay"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "bronze whaler": {
+   "events": 84,
+   "before": {
+    "n": 270,
+    "days": 252,
+    "ctrl_n": 1634,
+    "ctrl_days": 1699,
+    "ratio": 1.11,
+    "lo": 0.9,
+    "hi": 1.33
+   },
+   "during": {
+    "n": 225,
+    "days": 252,
+    "ctrl_n": 1634,
+    "ctrl_days": 1699,
+    "ratio": 0.93,
+    "lo": 0.77,
+    "hi": 1.1
+   },
+   "after": {
+    "n": 412,
+    "days": 420,
+    "ctrl_n": 1634,
+    "ctrl_days": 1699,
+    "ratio": 1.02,
+    "lo": 0.9,
+    "hi": 1.15
+   },
+   "sharks": 84,
+   "regions": [
+    "Adelaide",
+    "Perth"
+   ],
+   "from": "2013-02-16",
+   "to": "2024-09-12"
+  },
+  "sandbar": {
+   "events": 117,
+   "before": {
+    "n": 420,
+    "days": 351,
+    "ctrl_n": 3085,
+    "ctrl_days": 2490,
+    "ratio": 0.97,
+    "lo": 0.88,
+    "hi": 1.08
+   },
+   "during": {
+    "n": 426,
+    "days": 351,
+    "ctrl_n": 3085,
+    "ctrl_days": 2490,
+    "ratio": 0.98,
+    "lo": 0.89,
+    "hi": 1.08
+   },
+   "after": {
+    "n": 728,
+    "days": 585,
+    "ctrl_n": 3085,
+    "ctrl_days": 2490,
+    "ratio": 1.0,
+    "lo": 0.91,
+    "hi": 1.11
+   },
+   "sharks": 66,
+   "regions": [
+    "Perth",
+    "Ningaloo",
+    "Capricorn Coast"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "great hammerhead": {
+   "events": 149,
+   "before": {
+    "n": 135,
+    "days": 447,
+    "ctrl_n": 909,
+    "ctrl_days": 3251,
+    "ratio": 1.08,
+    "lo": 0.91,
+    "hi": 1.26
+   },
+   "during": {
+    "n": 134,
+    "days": 447,
+    "ctrl_n": 909,
+    "ctrl_days": 3251,
+    "ratio": 1.07,
+    "lo": 0.92,
+    "hi": 1.23
+   },
+   "after": {
+    "n": 210,
+    "days": 745,
+    "ctrl_n": 909,
+    "ctrl_days": 3251,
+    "ratio": 1.01,
+    "lo": 0.87,
+    "hi": 1.15
+   },
+   "sharks": 29,
+   "regions": [
+    "Townsville",
+    "Cairns",
+    "South-east Queensland",
+    "Capricorn Coast"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "lemon": {
+   "events": 105,
+   "before": {
+    "n": 358,
+    "days": 315,
+    "ctrl_n": 2667,
+    "ctrl_days": 2361,
+    "ratio": 1.01,
+    "lo": 0.89,
+    "hi": 1.13
+   },
+   "during": {
+    "n": 363,
+    "days": 315,
+    "ctrl_n": 2667,
+    "ctrl_days": 2361,
+    "ratio": 1.02,
+    "lo": 0.91,
+    "hi": 1.14
+   },
+   "after": {
+    "n": 575,
+    "days": 525,
+    "ctrl_n": 2667,
+    "ctrl_days": 2361,
+    "ratio": 0.97,
+    "lo": 0.87,
+    "hi": 1.07
+   },
+   "sharks": 68,
+   "regions": [
+    "Ningaloo",
+    "Mackay",
+    "Capricorn Coast",
+    "South-east Queensland"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-06-29"
+  },
+  "grey nurse": {
+   "events": 131,
+   "before": {
+    "n": 58,
+    "days": 393,
+    "ctrl_n": 480,
+    "ctrl_days": 2931,
+    "ratio": 0.9,
+    "lo": 0.56,
+    "hi": 1.27
+   },
+   "during": {
+    "n": 58,
+    "days": 393,
+    "ctrl_n": 480,
+    "ctrl_days": 2931,
+    "ratio": 0.9,
+    "lo": 0.61,
+    "hi": 1.27
+   },
+   "after": {
+    "n": 99,
+    "days": 655,
+    "ctrl_n": 480,
+    "ctrl_days": 2931,
+    "ratio": 0.92,
+    "lo": 0.61,
+    "hi": 1.26
+   },
+   "sharks": 64,
+   "regions": [
+    "South-east Queensland",
+    "Sydney"
+   ],
+   "from": "2013-05-19",
+   "to": "2026-06-20"
+  }
+ },
+ "cyclones": {
+  "km": 400,
+  "knots": 34,
+  "storms": 162,
+  "catch": {
+   "events": 43,
+   "before": {
+    "n": 45,
+    "days": 129,
+    "ctrl_n": 234,
+    "ctrl_days": 897,
+    "ratio": 1.34,
+    "lo": 0.79,
+    "hi": 2.05
+   },
+   "during": {
+    "n": 42,
+    "days": 129,
+    "ctrl_n": 234,
+    "ctrl_days": 897,
+    "ratio": 1.25,
+    "lo": 0.49,
+    "hi": 2.49
+   },
+   "after": {
+    "n": 78,
+    "days": 215,
+    "ctrl_n": 234,
+    "ctrl_days": 897,
+    "ratio": 1.39,
+    "lo": 0.87,
+    "hi": 1.87
+   }
+  },
+  "tags_all": {
+   "events": 267,
+   "before": {
+    "n": 1235,
+    "days": 801,
+    "ctrl_n": 8063,
+    "ctrl_days": 5680,
+    "ratio": 1.09,
+    "lo": 1.0,
+    "hi": 1.17
+   },
+   "during": {
+    "n": 1179,
+    "days": 801,
+    "ctrl_n": 8063,
+    "ctrl_days": 5680,
+    "ratio": 1.04,
+    "lo": 0.95,
+    "hi": 1.11
+   },
+   "after": {
+    "n": 2053,
+    "days": 1335,
+    "ctrl_n": 8063,
+    "ctrl_days": 5680,
+    "ratio": 1.08,
+    "lo": 1.0,
+    "hi": 1.16
+   }
+  },
+  "tags": {
+   "bull": {
+    "events": 42,
+    "before": {
+     "n": 118,
+     "days": 126,
+     "ctrl_n": 777,
+     "ctrl_days": 869,
+     "ratio": 1.05,
+     "lo": 0.83,
+     "hi": 1.27
+    },
+    "during": {
+     "n": 112,
+     "days": 126,
+     "ctrl_n": 777,
+     "ctrl_days": 869,
+     "ratio": 0.99,
+     "lo": 0.79,
+     "hi": 1.18
+    },
+    "after": {
+     "n": 179,
+     "days": 210,
+     "ctrl_n": 777,
+     "ctrl_days": 869,
+     "ratio": 0.95,
+     "lo": 0.8,
+     "hi": 1.11
+    }
+   },
+   "tiger": {
+    "events": 60,
+    "before": {
+     "n": 235,
+     "days": 180,
+     "ctrl_n": 1620,
+     "ctrl_days": 1284,
+     "ratio": 1.03,
+     "lo": 0.89,
+     "hi": 1.21
+    },
+    "during": {
+     "n": 198,
+     "days": 180,
+     "ctrl_n": 1620,
+     "ctrl_days": 1284,
+     "ratio": 0.87,
+     "lo": 0.77,
+     "hi": 0.99
+    },
+    "after": {
+     "n": 371,
+     "days": 300,
+     "ctrl_n": 1620,
+     "ctrl_days": 1284,
+     "ratio": 0.98,
+     "lo": 0.85,
+     "hi": 1.14
+    }
+   },
+   "pigeye": {
+    "events": 22,
+    "before": {
+     "n": 14,
+     "days": 66,
+     "ctrl_n": 97,
+     "ctrl_days": 449,
+     "ratio": 0.98,
+     "lo": 0.69,
+     "hi": 1.76
+    },
+    "during": {
+     "n": 16,
+     "days": 66,
+     "ctrl_n": 97,
+     "ctrl_days": 449,
+     "ratio": 1.12,
+     "lo": 0.49,
+     "hi": 2.9
+    },
+    "after": {
+     "n": 26,
+     "days": 110,
+     "ctrl_n": 97,
+     "ctrl_days": 449,
+     "ratio": 1.09,
+     "lo": 0.69,
+     "hi": 2.02
+    }
+   },
+   "spot-tail": {
+    "events": 13,
+    "before": {
+     "n": 32,
+     "days": 39,
+     "ctrl_n": 163,
+     "ctrl_days": 271,
+     "ratio": 1.36,
+     "lo": 0.95,
+     "hi": 1.93
+    },
+    "during": {
+     "n": 37,
+     "days": 39,
+     "ctrl_n": 163,
+     "ctrl_days": 271,
+     "ratio": 1.58,
+     "lo": 1.14,
+     "hi": 2.16
+    },
+    "after": {
+     "n": 51,
+     "days": 65,
+     "ctrl_n": 163,
+     "ctrl_days": 271,
+     "ratio": 1.3,
+     "lo": 0.91,
+     "hi": 1.69
+    }
+   },
+   "blacktip reef": {
+    "events": 30,
+    "before": {
+     "n": 254,
+     "days": 90,
+     "ctrl_n": 1727,
+     "ctrl_days": 623,
+     "ratio": 1.02,
+     "lo": 0.87,
+     "hi": 1.19
+    },
+    "during": {
+     "n": 237,
+     "days": 90,
+     "ctrl_n": 1727,
+     "ctrl_days": 623,
+     "ratio": 0.95,
+     "lo": 0.82,
+     "hi": 1.07
+    },
+    "after": {
+     "n": 436,
+     "days": 150,
+     "ctrl_n": 1727,
+     "ctrl_days": 623,
+     "ratio": 1.05,
+     "lo": 0.89,
+     "hi": 1.19
+    }
+   },
+   "grey reef": {
+    "events": 25,
+    "before": {
+     "n": 459,
+     "days": 75,
+     "ctrl_n": 2658,
+     "ctrl_days": 527,
+     "ratio": 1.21,
+     "lo": 1.06,
+     "hi": 1.33
+    },
+    "during": {
+     "n": 443,
+     "days": 75,
+     "ctrl_n": 2658,
+     "ctrl_days": 527,
+     "ratio": 1.17,
+     "lo": 1.02,
+     "hi": 1.29
+    },
+    "after": {
+     "n": 752,
+     "days": 125,
+     "ctrl_n": 2658,
+     "ctrl_days": 527,
+     "ratio": 1.19,
+     "lo": 1.05,
+     "hi": 1.3
+    }
+   },
+   "sandbar": {
+    "events": 20,
+    "before": {
+     "n": 31,
+     "days": 60,
+     "ctrl_n": 337,
+     "ctrl_days": 468,
+     "ratio": 0.72,
+     "lo": 0.36,
+     "hi": 1.08
+    },
+    "during": {
+     "n": 44,
+     "days": 60,
+     "ctrl_n": 337,
+     "ctrl_days": 468,
+     "ratio": 1.02,
+     "lo": 0.61,
+     "hi": 1.37
+    },
+    "after": {
+     "n": 86,
+     "days": 100,
+     "ctrl_n": 337,
+     "ctrl_days": 468,
+     "ratio": 1.19,
+     "lo": 0.69,
+     "hi": 1.67
+    }
+   },
+   "great hammerhead": {
+    "events": 27,
+    "before": {
+     "n": 21,
+     "days": 81,
+     "ctrl_n": 168,
+     "ctrl_days": 554,
+     "ratio": 0.85,
+     "lo": 0.63,
+     "hi": 1.08
+    },
+    "during": {
+     "n": 21,
+     "days": 81,
+     "ctrl_n": 168,
+     "ctrl_days": 554,
+     "ratio": 0.85,
+     "lo": 0.61,
+     "hi": 1.08
+    },
+    "after": {
+     "n": 42,
+     "days": 135,
+     "ctrl_n": 168,
+     "ctrl_days": 554,
+     "ratio": 1.03,
+     "lo": 0.74,
+     "hi": 1.27
+    }
+   },
+   "lemon": {
+    "events": 20,
+    "before": {
+     "n": 68,
+     "days": 60,
+     "ctrl_n": 479,
+     "ctrl_days": 447,
+     "ratio": 1.06,
+     "lo": 0.58,
+     "hi": 1.31
+    },
+    "during": {
+     "n": 69,
+     "days": 60,
+     "ctrl_n": 479,
+     "ctrl_days": 447,
+     "ratio": 1.07,
+     "lo": 0.64,
+     "hi": 1.24
+    },
+    "after": {
+     "n": 109,
+     "days": 100,
+     "ctrl_n": 479,
+     "ctrl_days": 447,
+     "ratio": 1.02,
+     "lo": 0.61,
+     "hi": 1.29
+    }
+   }
   }
  }
 }

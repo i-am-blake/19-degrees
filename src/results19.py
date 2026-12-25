@@ -429,21 +429,35 @@ def canalC35(D):
             f'(the Clarence, Kalang-Bellinger, Shoalhaven and Wallis Lake) in {n["pct"]}% of {n["months"]} ({pf(c["p"])}). Which estuary counts as built-up was set by hand, and the months '
             f'a station was in the water are known only from stations that heard a tagged animal. ({A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}, CC BY 4.0.)')
 def stormC48(D):
-    c = D["storm"]; k = c["catch"]; g = k["groups"]; tg = c["tags"]; b, ti = tg["bull"], tg["tiger"]
+    c = D["storm"]; k = c["catch"]; g = k["groups"]; tg = c["tags"]; b, ti = tg["bull"], tg["tiger"]; cy = c.get("cyclones") or {}
     my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
     rng = lambda x: f'{x["ratio"]:.2f} times the rate on ordinary days nearby (95% range {x["lo"]:.2f} to {x["hi"]:.2f})'
-    none = all(x["before"]["lo"] <= 1 <= x["before"]["hi"] for x in (g["all"], g["tiger"], g["bull"], g["other"], b, ti))
-    return (("First look: no sign of it. " if none else "First look: mixed. ")
-            + f'Queensland\'s shark-control gear in the Great Barrier Reef marine parks caught {k["sharks"]:,} sharks from {my(k["from"])} to {my(k["to"])}, each with its date. '
-            f'In the three days before air pressure fell into its lowest {c["pct"]}% for the place and season ({g["all"]["events"]} events at {len(k["areas"])} areas), catches ran at {rng(g["all"]["before"])}'
-            + (", and tiger, bull and other sharks each showed no clear change. " if none else ". ")
-            + f'Tagged sharks don\'t depend on gear being in the water: the number of tagged bull sharks heard each day on listening stations ({b["sharks"]} sharks, {b["events"]} events, '
-            f'{" to ".join((b["regions"][0], b["regions"][-1]))}) was {b["before"]["ratio"]:.2f} times the ordinary rate ({b["before"]["lo"]:.2f} to {b["before"]["hi"]:.2f}), and tagged tiger sharks '
-            f'({ti["sharks"]} sharks, {ti["events"]} events) {ti["before"]["ratio"]:.2f} times ({ti["before"]["lo"]:.2f} to {ti["before"]["hi"]:.2f}). '
-            f'In days 3 to 7 after an event, tiger shark catches ran at {g["tiger"]["after"]["ratio"]:.2f} times ordinary days ({g["tiger"]["after"]["lo"]:.2f} to {g["tiger"]["after"]["hi"]:.2f}), which fits {A("#c28", "C28")}. '
-            'Limits: most of these lows are not cyclones; gear is pulled or left unchecked ahead of cyclones; receivers hear less in rough water; and a shark heard near a receiver says it was there, not where it went next. '
+    one = lambda x: f'{x["before"]["ratio"]:.2f} ({x["before"]["lo"]:.2f} to {x["before"]["hi"]:.2f}; {x["sharks"]} sharks, {x["events"]} events)'
+    inside = lambda x: x["before"]["lo"] <= 1 <= x["before"]["hi"]
+    rest = {n: x for n, x in tg.items() if n not in ("bull", "tiger")}; out = [n for n, x in tg.items() if not inside(x)]
+    none = all(inside(g[q]) for q in ("all", "tiger", "bull", "other")) and not out
+    lo_n, hi_n = (min(rest, key=lambda n: rest[n]["before"]["ratio"]), max(rest, key=lambda n: rest[n]["before"]["ratio"])) if rest else (None, None)
+    txt = (("First look: no sign of it. " if none else "First look: mixed. ")
+           + f'Queensland\'s shark-control gear in the Great Barrier Reef marine parks caught {k["sharks"]:,} sharks from {my(k["from"])} to {my(k["to"])}, each with its date. '
+           f'In the three days before air pressure fell into its lowest {c["pct"]}% for the place and season ({g["all"]["events"]} events at {len(k["areas"])} areas), catches ran at {rng(g["all"]["before"])}'
+           + (", and tiger, bull and other sharks each showed no clear change. " if all(inside(g[q]) for q in ("tiger", "bull", "other")) else ". ")
+           + f'Tagged sharks don\'t depend on gear being in the water. On listening stations around Australia, {len(tg)} species had enough tagged sharks to test ({sum(x["sharks"] for x in tg.values()):,} sharks in all). '
+           f'The number heard each day in the three days before a low, against ordinary days: bull sharks {one(b)}; tiger sharks {one(ti)}')
+    if rest: txt += f'; the other {len(rest)} species ran from {rest[lo_n]["before"]["ratio"]:.2f} ({lo_n}) to {rest[hi_n]["before"]["ratio"]:.2f} ({hi_n})'
+    txt += (". A value of 1.00 means no change, and every range includes it. " if not out else
+            f'. The range excludes 1.00 for {" and ".join(out)}; with {len(tg)} species tested, one falling outside by chance would not be surprising. ')
+    ta, ca = cy.get("tags_all"), cy.get("catch")
+    if ta:
+        txt += (f'Tropical cyclones tell the same story. In the three days before a cyclone came within {cy["km"]} km of a listening area ({ta["events"]} cases, each one species at one area), tagged sharks of all species were heard at '
+                f'{ta["before"]["ratio"]:.2f} times the ordinary rate ({ta["before"]["lo"]:.2f} to {ta["before"]["hi"]:.2f}), then {ta["during"]["ratio"]:.2f} as it passed and {ta["after"]["ratio"]:.2f} in the days after: '
+                + ("no fewer than usual at any stage, so no sign of sharks leaving ahead of it" if ta["before"]["ratio"] >= 0.95 else "fewer than usual before it")
+                + (f'. Catches before {ca["events"]} cyclone approaches ran at {ca["before"]["ratio"]:.2f} times ({ca["before"]["lo"]:.2f} to {ca["before"]["hi"]:.2f}), too few events to say. ' if ca else ". "))
+    txt += (f'In days 3 to 7 after a low, tiger shark catches ran at {g["tiger"]["after"]["ratio"]:.2f} times ordinary days ({g["tiger"]["after"]["lo"]:.2f} to {g["tiger"]["after"]["hi"]:.2f}), which fits {A("#c28", "C28")}. '
+            'Limits: most pressure lows are not cyclones; gear is pulled or left unchecked ahead of cyclones; receivers hear less in rough water; and a shark heard near a receiver says it was there, not where it went next. '
             f'(Catches: {A("https://www.data.qld.gov.au/dataset/qld-shark-control-program-catch-statistics-great-barrier-reef-marine-park", "Queensland Shark Control Program")}; '
-            f'tags: {A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}; pressure: {A("https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdNavgem05DPres.html", "US Navy NAVGEM")}, via NOAA.)')
+            f'tags: {A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}; pressure: {A("https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdNavgem05DPres.html", "US Navy NAVGEM")}, via NOAA; '
+            f'cyclone tracks: {A("https://www.ncei.noaa.gov/products/international-best-track-archive", "IBTrACS")}.)')
+    return txt
 
 def reefC42(D):
     c = F(D, "c42"); p = c["periods"]

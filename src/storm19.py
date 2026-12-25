@@ -16,6 +16,10 @@ median of the same 31-day window in every year), with no such day in the 10 days
 24 days after, leaving out any day within 5 days of another low-pressure day. That holds season, gear and receivers fixed.
 The ratio is the daily rate in the window over the daily rate on the ordinary days, summed over events; the 95% range
 comes from resampling events 4,000 times (fixed seed, so the numbers repeat).
+Other species: thirteen more tagged species from the same network (imos/storm_tags.csv.gz, one row per animal, day and
+receiver position, made by fetch-imos.yml) are tested the same way wherever a species has enough shark-days.
+Cyclones: the same comparison with events set by tropical cyclone tracks instead of pressure (IBTrACS, NOAA NCEI;
+imos/cyclones.csv.gz): the first day a storm that reached 34 knots comes within 400 km of the place.
 Limits: gear is pulled or left unchecked ahead of cyclones and a catch is dated when the gear is checked; receivers hear
 less in rough water. Both would look like fewer sharks."""
 import csv, gzip, json, os, sys, collections, datetime as dt
@@ -26,8 +30,14 @@ PCT, GAP = 0.03, 10
 W = {"before": range(-3, 0), "during": range(0, 3), "after": range(3, 8)}
 CTRL = list(range(-20, -7)) + list(range(12, 25))
 REGIONS = {"Sydney": (-34.0, 151.2), "South-east Queensland": (-27.5, 153.3), "Capricorn Coast": (-23.4, 151.9),
-           "Mackay": (-20.3, 148.9), "Townsville": (-19.2, 146.9), "Ningaloo": (-22.5, 113.8)}
+           "Mackay": (-20.3, 148.9), "Townsville": (-19.2, 146.9), "Cairns": (-16.9, 145.9), "Ningaloo": (-22.5, 113.8),
+           "Perth": (-32.0, 115.6), "Adelaide": (-35.0, 138.2)}
+PLACE = {**REGIONS, "Gladstone": (-23.85, 151.3)}   # where each pressure series and catch area sits, for cyclone distance
 TAGFILES = {"bull": "BullShark_Carcharhinusleucas.csv.gz", "tiger": "TigerShark_Galeocerdocuvier.csv.gz"}
+NAMES = {"CommonBlacktipShark": "common blacktip", "AustralianBlacktipShark": "Australian blacktip", "PigeyeShark": "pigeye", "SpottailShark": "spot-tail",
+         "BlacktipReefShark": "blacktip reef", "GreyReefShark": "grey reef", "BronzeWhaler": "bronze whaler", "DuskyWhaler": "dusky", "SandbarShark": "sandbar",
+         "GreatHammerhead": "great hammerhead", "ScallopedHammerhead": "scalloped hammerhead", "LemonShark": "lemon", "GreynurseShark": "grey nurse"}
+CYC_KM, CYC_KT = 400, 34
 
 def group(s):
     if "TIGER" in s: return "tiger"
@@ -56,9 +66,29 @@ for a, s in P.items():
         else: on[-1][1] = d
     EV[a] = ([x[0] for x in on], set(low), round(thr, 1))
 
-def windows(counts, area, first, last):
+# cyclone events at each place
+def km(a, b):
+    p = np.pi / 180
+    return 6371 * np.arccos(min(1, np.sin(a[0] * p) * np.sin(b[0] * p) + np.cos(a[0] * p) * np.cos(b[0] * p) * np.cos((a[1] - b[1]) * p)))
+CYC, CYCDAYS, storms = {}, {}, collections.defaultdict(list)
+_cy = os.path.join(IMOS, "cyclones.csv.gz")
+if os.path.exists(_cy):
+    with gzip.open(_cy, "rt") as f:
+        for r in csv.DictReader(f):
+            try: storms[r["storm_id"]].append(((dt.datetime.fromisoformat(r["time_utc"][:19]) + dt.timedelta(hours=10)).date(), float(r["lat"]), float(r["lon"]), float(r["wind_kt"] or 0)))
+            except ValueError: continue
+    for a in EV:
+        first_days = []; near = set()
+        for sid, pts in storms.items():
+            if max(p[3] for p in pts) < CYC_KT: continue
+            ds = sorted(p[0] for p in pts if km(PLACE[a], (p[1], p[2])) <= CYC_KM)
+            if ds: first_days.append(ds[0]); near.update(ds)
+        CYC[a] = sorted(set(first_days)); CYCDAYS[a] = near
+
+def windows(counts, area, first, last, events=None):
     """One row per event at this place: for each window (count, days, count on ordinary days, ordinary days)."""
     onsets, low, _ = EV[area]; rows = []
+    if events is not None: onsets, low = events.get(area, []), low | CYCDAYS.get(area, set())
     for d0 in onsets:
         if not (first + dt.timedelta(25) <= d0 <= last - dt.timedelta(25)): continue
         ctrl = [d0 + dt.timedelta(i) for i in CTRL if all((d0 + dt.timedelta(i + j)) not in low for j in range(-5, 6))]
@@ -72,7 +102,8 @@ def summarise(rows):
     for w in W:
         a = np.array([r[w] for r in rows], float); n, d, cn, cd = a.sum(0)
         idx = np.random.default_rng(19).integers(0, len(a), (4000, len(a))); S = a[idx].sum(1)
-        b = np.sort((S[:, 0] / S[:, 1]) / (S[:, 2] / S[:, 3]))
+        with np.errstate(divide="ignore", invalid="ignore"): b = (S[:, 0] / S[:, 1]) / (S[:, 2] / S[:, 3])
+        b = np.sort(np.where(np.isfinite(b), b, np.inf))   # a resample with nothing on its ordinary days counts as high
         out[w] = {"n": int(n), "days": int(d), "ctrl_n": int(cn), "ctrl_days": int(cd), "ratio": round((n / d) / (cn / cd), 2),
                   "lo": round(float(b[100]), 2), "hi": round(float(b[3900]), 2)}
     return out
@@ -91,31 +122,48 @@ for g in ("tiger", "bull", "other", "all"):
     rows = [r for a in catch["areas"] for r in windows(C[(a, g)], a, first, last)]
     catch["groups"][g] = summarise(rows)
 
-# 2. tagged sharks
-tags = {}
-for sp, fn in TAGFILES.items():
-    p = os.path.join(IMOS, fn)
-    if not os.path.exists(p): continue
-    seen = {r: set() for r in REGIONS}; animals_seen = set(); start = min(min(s) for s in P.values())
-    with gzip.open(p, "rt") as f:
-        for r in csv.DictReader(f):
-            try: la, lo = float(r["receiver_deployment_latitude"]), float(r["receiver_deployment_longitude"])
-            except ValueError: continue
-            t = dt.datetime.fromisoformat(r["date_hour_UTC"].replace("Z", "+00:00")[:19]) + dt.timedelta(hours=10)
-            if t.date() < start: continue
-            for reg, (x, y) in REGIONS.items():
-                if abs(la - x) < 0.75 and abs(lo - y) < 0.75:
-                    seen[reg].add((r["animal_id"], t.date())); animals_seen.add(r["animal_id"])
-    rows = []; used = []
-    for reg, pairs in seen.items():
-        if not pairs: continue
+# 2. tagged sharks: bull and tiger from their full files, the other species from the small combined file
+def tag_rows():
+    start = min(min(x) for x in P.values())
+    for sp, fn in TAGFILES.items():
+        p = os.path.join(IMOS, fn)
+        if not os.path.exists(p): continue
+        with gzip.open(p, "rt") as f:
+            for r in csv.DictReader(f):
+                try: la, lo = float(r["receiver_deployment_latitude"]), float(r["receiver_deployment_longitude"])
+                except ValueError: continue
+                d = (dt.datetime.fromisoformat(r["date_hour_UTC"].replace("Z", "+00:00")[:19]) + dt.timedelta(hours=10)).date()
+                if d >= start: yield sp, r["animal_id"], d, la, lo
+    p = os.path.join(IMOS, "storm_tags.csv.gz")
+    if os.path.exists(p):
+        with gzip.open(p, "rt") as f:
+            for r in csv.DictReader(f):
+                d = dt.date.fromisoformat(r["day"])
+                if d >= start and r["species"] in NAMES: yield NAMES[r["species"]], r["animal_id"], d, float(r["lat"]), float(r["lon"])
+seen = collections.defaultdict(lambda: collections.defaultdict(set))   # species -> region -> {(animal, day)}
+for sp, aid, d, la, lo in tag_rows():
+    for reg, (x, y) in REGIONS.items():
+        if abs(la - x) < 0.75 and abs(lo - y) < 0.75: seen[sp][reg].add((aid, d)); break
+tags, pooled, pooled_cyc, cyc_tags = {}, [], [], {}
+for sp, regs in seen.items():
+    rows, used, crow = [], [], []
+    for reg, pairs in regs.items():
         c = collections.Counter(d for _, d in pairs); rr = windows(c, reg, min(c), max(c))
-        if len(rr) >= 8 and sum(x["before"][2] for x in rr) >= 100: rows += rr; used.append(reg)
-    if rows:
-        tags[sp] = {**summarise(rows), "sharks": len(animals_seen), "regions": used,
-                    "from": min(d for reg in used for _, d in seen[reg]).isoformat(), "to": max(d for reg in used for _, d in seen[reg]).isoformat()}
+        if len(rr) >= 8 and sum(x["before"][2] for x in rr) >= 100:
+            rows += rr; used.append(reg); crow += windows(c, reg, min(c), max(c), CYC)
+    if len(rows) >= 30:
+        sharks = len({a for reg in used for a, _ in regs[reg]})
+        tags[sp] = {**summarise(rows), "sharks": sharks, "regions": used,
+                    "from": min(d for reg in used for _, d in regs[reg]).isoformat(), "to": max(d for reg in used for _, d in regs[reg]).isoformat()}
+        pooled_cyc += crow
+        if len(crow) >= 10: cyc_tags[sp] = summarise(crow)
+cyclones = None
+if CYC:
+    crows = [r for a in catch["areas"] for r in windows(C[(a, "all")], a, first, last, CYC)]
+    cyclones = {"km": CYC_KM, "knots": CYC_KT, "storms": len({sid for sid, pts in storms.items() if max(p[3] for p in pts) >= CYC_KT}),
+                "catch": summarise(crows) if len(crows) >= 10 else None, "tags_all": summarise(pooled_cyc) if len(pooled_cyc) >= 10 else None, "tags": cyc_tags}
 
 out = {"pct": int(PCT * 100), "threshold_hpa": {a: EV[a][2] for a in sorted(EV)}, "pressure_from": min(min(s) for s in P.values()).isoformat(),
-       "pressure_to": max(max(s) for s in P.values()).isoformat(), "catch": catch, "tags": tags}
+       "pressure_to": max(max(s) for s in P.values()).isoformat(), "catch": catch, "tags": tags, "cyclones": cyclones}
 json.dump(out, open(OUT, "w"), indent=1)
 print("storm: catches, all sharks before", catch["groups"]["all"]["before"]["ratio"], "| tags", {k: (v["before"]["ratio"], v["events"]) for k, v in tags.items()})

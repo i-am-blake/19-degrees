@@ -287,9 +287,15 @@ if "storm" in D:
     for m in find("C48 catches", r"caught ([\d,]+) sharks from .{0,160}? lowest (\d+)% for the place and season \((\d+) events at (\d+) areas\), catches ran at (\d\.\d\d) times"):
         check("C48 catches", (int(m.group(1).replace(",", "")), int(m.group(2)), int(m.group(3)), int(m.group(4)), m.group(5)),
               (_st["catch"]["sharks"], _st["pct"], _g["all"]["events"], len(_st["catch"]["areas"]), f'{_g["all"]["before"]["ratio"]:.2f}'))
-    for m in find("C48 tags", r"\((\d+) sharks, (\d+) events, [^)]*\) was (\d\.\d\d) times the ordinary rate .{0,40}? and tagged tiger sharks \((\d+) sharks, (\d+) events\) (\d\.\d\d) times"):
-        check("C48 tags", (int(m.group(1)), int(m.group(2)), m.group(3), int(m.group(4)), int(m.group(5)), m.group(6)),
-              (_tg["bull"]["sharks"], _tg["bull"]["events"], f'{_tg["bull"]["before"]["ratio"]:.2f}', _tg["tiger"]["sharks"], _tg["tiger"]["events"], f'{_tg["tiger"]["before"]["ratio"]:.2f}'))
+    for m in find("C48 tags", r"bull sharks (\d\.\d\d) \((\d\.\d\d) to (\d\.\d\d); (\d+) sharks, (\d+) events\); tiger sharks (\d\.\d\d) \((\d\.\d\d) to (\d\.\d\d); (\d+) sharks, (\d+) events\)"):
+        _f = lambda x: (f'{x["before"]["ratio"]:.2f}', f'{x["before"]["lo"]:.2f}', f'{x["before"]["hi"]:.2f}', str(x["sharks"]), str(x["events"]))
+        check("C48 tags", m.groups(), _f(_tg["bull"]) + _f(_tg["tiger"]))
+    for m in find("C48 species", r"(\d+) species had enough tagged sharks to test \(([\d,]+) sharks in all\)"):
+        check("C48 species", (int(m.group(1)), int(m.group(2).replace(",", ""))), (len(_tg), sum(x["sharks"] for x in _tg.values())))
+    if (_st.get("cyclones") or {}).get("tags_all"):
+        _ta = _st["cyclones"]["tags_all"]
+        for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) approaches\), tagged sharks of all species were heard at (\d\.\d\d) times"):
+            check("C48 cyclones", (int(m.group(1)), int(m.group(2)), m.group(3)), (_st["cyclones"]["km"], _ta["events"], f'{_ta["before"]["ratio"]:.2f}'))
 print(f"check19: {ok} checks passed, {len(bad)} problems")
 for x in bad: print("  -", x)
 sys.exit(1 if bad else 0)
