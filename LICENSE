@@ -36,6 +36,8 @@ Credit: "19 Degrees", with a link to the page.
 - Search suggestions: Google, Bing and DuckDuckGo autocomplete, recorded monthly in src/search_tracker.json to see which questions people ask. No license is published for them, so they are kept for research and not shown on the site as lists.
 - IMOS Animal Tracking acoustic detections: CC BY 4.0. Cite: IMOS Animal Tracking Facility, Integrated Marine Observing System (IMOS). IMOS is enabled by the National Collaborative Research Infrastructure Strategy (NCRIS).
 - Queensland Shark Control Program data (catches, gear locations): Queensland Government open data, CC BY 4.0. Credit: Queensland Department of Primary Industries, Shark Control Program.
+- Queensland Shark Control Program catch statistics for the Great Barrier Reef marine parks (src/qld_gbr_catches.csv.gz): Queensland Government open data, CC BY 4.0. Credit: Queensland Department of Primary Industries, Shark Control Program.
+- NAVGEM sea-level air pressure (src/storm_pressure.csv.gz): US Navy Fleet Numerical Meteorology and Oceanography Center, served by NOAA CoastWatch ERDDAP; free to use and redistribute, with no warranty.
 - ERSSTv5 sea surface temperature: NOAA NCEI, public domain (US Government work). Cite Huang, B. et al. (2017), Extended Reconstructed Sea Surface Temperature, Version 5 (ERSSTv5), J. Climate 30, 8179-8205, doi:10.1175/JCLI-D-16-0836.1.
 - NOAA OISST v2.1 daily sea surface temperature: NOAA NCEI, public domain (US Government work). Cite Huang, B. et al. (2021), J. Climate 34, 2923-2939. Marine heatwaves follow Hobday, A.J. et al. (2016), Progress in Oceanography 141, 227-238.
 - Today's sea temperature at each beach: Open-Meteo Marine Weather API, CC BY 4.0, https://open-meteo.com/. Used on its free, non-commercial terms.
