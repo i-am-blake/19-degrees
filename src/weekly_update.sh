@@ -87,6 +87,8 @@ fi
 { [ -s ocean/river_gauges.csv ] && python3 -I rivers19.py asid.csv ocean/river_gauges.csv ocean/river_flow_daily.csv.gz rivers.json; } || warn "C6 river step failed, page keeps last numbers"
 { [ -s imos/BullShark_Carcharhinusleucas.csv.gz ] && [ -s ocean/beachwatch_enterococci.csv.gz ] && python3 -I harbour19.py imos/BullShark_Carcharhinusleucas.csv.gz ocean/beachwatch_enterococci.csv.gz harbour.json; } || warn "C6 harbour step failed, page keeps last numbers"
 { [ -s ocean/river_gauges.csv ] && [ -s ocean/scp-numbers-caught.xlsx ] && python3 -I tigerqld19.py ocean/scp-numbers-caught.xlsx ocean/river_gauges.csv ocean/river_flow_daily.csv.gz tigerqld.json; } || warn "C6/C28 Queensland catch step failed, page keeps last numbers"
+# Claim C48: catches and tagged sharks before low-pressure events. Catch and pressure files are saved in src (refreshed by hand)
+{ [ -s imos/BullShark_Carcharhinusleucas.csv.gz ] && timeout 600 python3 -I storm19.py qld_gbr_catches.csv.gz storm_pressure.csv.gz imos storm.json; } || warn "C48 step failed, page keeps last numbers"
 { ls ocean/weather_*.csv >/dev/null 2>&1 && python3 -I tigerrain19.py ocean islands_nc_run.csv $HI tigerrain.json; } || warn "C28 rain step failed, page keeps last numbers"
 { [ -s ocean/scp-numbers-caught.xlsx ] && python3 -I range19.py ocean/scp-numbers-caught.xlsx catchshare.json; } || warn "C1 Queensland catch share step failed, page keeps last numbers"
 { [ -s ocean/scp-numbers-caught.xlsx ] && [ -s sst/Gold_Coast.csv ] && python3 -I whitecool19.py ocean/scp-numbers-caught.xlsx sst/Gold_Coast.csv "sst/Sunshine_Coast_and_Moreton_Bay.csv" whitecool.json; } || warn "C5 white shark catch step failed, page keeps last numbers"
@@ -157,7 +159,7 @@ python3 -I check_site19.py site
 
 # 7. Copy back
 cp -r site/. "$R/"
-cp heat.json asid_version.txt "$R/src/"; [ -f rain.json ] && cp rain.json "$R/src/"; [ -f imos.json ] && cp imos.json "$R/src/"; [ -f leeuwin.json ] && cp leeuwin.json "$R/src/"; [ -f california.json ] && cp california.json "$R/src/"; [ -f grades_history.json ] && cp grades_history.json "$R/src/"; for j in attention newclaims abspop fieldnotes lunar obis iod coastpop mhw beachwatch hawaii exposure beachday tides whales chlorophyll rivers harbour tigerqld tigerrain whitecool upwelling catchshare tagtemp size freetests; do [ -f $j.json ] && cp $j.json "$R/src/"; done
+cp heat.json asid_version.txt "$R/src/"; [ -f storm.json ] && cp storm.json "$R/src/"; [ -f rain.json ] && cp rain.json "$R/src/"; [ -f imos.json ] && cp imos.json "$R/src/"; [ -f leeuwin.json ] && cp leeuwin.json "$R/src/"; [ -f california.json ] && cp california.json "$R/src/"; [ -f grades_history.json ] && cp grades_history.json "$R/src/"; for j in attention newclaims abspop fieldnotes lunar obis iod coastpop mhw beachwatch hawaii exposure beachday tides whales chlorophyll rivers harbour tigerqld tigerrain whitecool upwelling catchshare tagtemp size freetests; do [ -f $j.json ] && cp $j.json "$R/src/"; done
 # a dated snapshot of the claims and headline numbers, kept in src/history/ for the evidence history
 python3 -I snapshot19.py 19-degrees.html "$R/src/history" || warn "snapshot skipped"
 echo "built OK (new database version: $NEWDB)"

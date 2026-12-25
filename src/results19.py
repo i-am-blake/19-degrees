@@ -428,6 +428,23 @@ def canalC35(D):
             f'the Logan and the Sunshine Coast rivers) picked up a tagged bull shark in {b["pct"]}% of the {b["months"]} months they were in the water, and stations in natural estuaries on the same coast '
             f'(the Clarence, Kalang-Bellinger, Shoalhaven and Wallis Lake) in {n["pct"]}% of {n["months"]} ({pf(c["p"])}). Which estuary counts as built-up was set by hand, and the months '
             f'a station was in the water are known only from stations that heard a tagged animal. ({A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}, CC BY 4.0.)')
+def stormC48(D):
+    c = D["storm"]; k = c["catch"]; g = k["groups"]; tg = c["tags"]; b, ti = tg["bull"], tg["tiger"]
+    my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
+    rng = lambda x: f'{x["ratio"]:.2f} times the rate on ordinary days nearby (95% range {x["lo"]:.2f} to {x["hi"]:.2f})'
+    none = all(x["before"]["lo"] <= 1 <= x["before"]["hi"] for x in (g["all"], g["tiger"], g["bull"], g["other"], b, ti))
+    return (("First look: no sign of it. " if none else "First look: mixed. ")
+            + f'Queensland\'s shark-control gear in the Great Barrier Reef marine parks caught {k["sharks"]:,} sharks from {my(k["from"])} to {my(k["to"])}, each with its date. '
+            f'In the three days before air pressure fell into its lowest {c["pct"]}% for the place and season ({g["all"]["events"]} events at {len(k["areas"])} areas), catches ran at {rng(g["all"]["before"])}'
+            + (", and tiger, bull and other sharks each showed no clear change. " if none else ". ")
+            + f'Tagged sharks don\'t depend on gear being in the water: the number of tagged bull sharks heard each day on listening stations ({b["sharks"]} sharks, {b["events"]} events, '
+            f'{" to ".join((b["regions"][0], b["regions"][-1]))}) was {b["before"]["ratio"]:.2f} times the ordinary rate ({b["before"]["lo"]:.2f} to {b["before"]["hi"]:.2f}), and tagged tiger sharks '
+            f'({ti["sharks"]} sharks, {ti["events"]} events) {ti["before"]["ratio"]:.2f} times ({ti["before"]["lo"]:.2f} to {ti["before"]["hi"]:.2f}). '
+            f'In days 3 to 7 after an event, tiger shark catches ran at {g["tiger"]["after"]["ratio"]:.2f} times ordinary days ({g["tiger"]["after"]["lo"]:.2f} to {g["tiger"]["after"]["hi"]:.2f}), which fits {A("#c28", "C28")}. '
+            'Limits: most of these lows are not cyclones; gear is pulled or left unchecked ahead of cyclones; receivers hear less in rough water; and a shark heard near a receiver says it was there, not where it went next. '
+            f'(Catches: {A("https://www.data.qld.gov.au/dataset/qld-shark-control-program-catch-statistics-great-barrier-reef-marine-park", "Queensland Shark Control Program")}; '
+            f'tags: {A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}; pressure: {A("https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdNavgem05DPres.html", "US Navy NAVGEM")}, via NOAA.)')
+
 def reefC42(D):
     c = F(D, "c42"); p = c["periods"]
     lim = lambda x: f'{abs(x["median_limit"]):.0f}°S'
@@ -445,7 +462,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
          "sstC45": (sstC45, ("freetests",)), "natC32": (natC32, ("freetests",)), "landC33": (landC33, ("freetests",)),
-         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",))}
+         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",))}
 
 def hawaiiC6(D):
     h = D["hawaii"]
@@ -550,6 +567,7 @@ QUESTION = {
  "c23": "When and where do white sharks gather in California?", "c38": "More bull sharks, or the same sharks moving south?",
  "c42": "Is the whole ocean moving south, not just sharks?", "c43": "Do bull sharks stay in rivers through winter?",
  "c6": "How long after rain should you stay out?", "c28": "After rain, is it bull sharks or tiger sharks?",
+ "c48": "Do sharks move before a storm arrives?",
  "c7": "Do strong-current years bring more bites?", "c26": "Can a climate outlook warn a season ahead?",
  "c32": "Is the longer season here to stay?", "c33": "Does what's upstream change what's at the river mouth?",
  "c8": "When are tiger sharks near turtle beaches?", "c17": "Should we watch where the baitfish go?",

@@ -1,0 +1,230 @@
+{
+ "pct": 3,
+ "threshold_hpa": {
+  "Cairns": -5.3,
+  "Capricorn Coast": -6.7,
+  "Gladstone": -7.2,
+  "Mackay": -6.0,
+  "Ningaloo": -4.7,
+  "South-east Queensland": -8.9,
+  "Sydney": -13.7,
+  "Townsville": -5.6
+ },
+ "pressure_from": "2013-02-16",
+ "pressure_to": "2026-07-19",
+ "catch": {
+  "from": "2016-07-04",
+  "to": "2026-04-30",
+  "sharks": 5716,
+  "areas": [
+   "Cairns",
+   "Capricorn Coast",
+   "Gladstone",
+   "Mackay",
+   "Townsville"
+  ],
+  "groups": {
+   "tiger": {
+    "events": 204,
+    "before": {
+     "n": 33,
+     "days": 612,
+     "ctrl_n": 266,
+     "ctrl_days": 4543,
+     "ratio": 0.92,
+     "lo": 0.6,
+     "hi": 1.31
+    },
+    "during": {
+     "n": 47,
+     "days": 612,
+     "ctrl_n": 266,
+     "ctrl_days": 4543,
+     "ratio": 1.31,
+     "lo": 0.84,
+     "hi": 1.87
+    },
+    "after": {
+     "n": 77,
+     "days": 1020,
+     "ctrl_n": 266,
+     "ctrl_days": 4543,
+     "ratio": 1.29,
+     "lo": 0.95,
+     "hi": 1.68
+    }
+   },
+   "bull": {
+    "events": 204,
+    "before": {
+     "n": 44,
+     "days": 612,
+     "ctrl_n": 339,
+     "ctrl_days": 4543,
+     "ratio": 0.96,
+     "lo": 0.56,
+     "hi": 1.46
+    },
+    "during": {
+     "n": 43,
+     "days": 612,
+     "ctrl_n": 339,
+     "ctrl_days": 4543,
+     "ratio": 0.94,
+     "lo": 0.46,
+     "hi": 1.57
+    },
+    "after": {
+     "n": 65,
+     "days": 1020,
+     "ctrl_n": 339,
+     "ctrl_days": 4543,
+     "ratio": 0.85,
+     "lo": 0.6,
+     "hi": 1.15
+    }
+   },
+   "other": {
+    "events": 204,
+    "before": {
+     "n": 143,
+     "days": 612,
+     "ctrl_n": 1200,
+     "ctrl_days": 4543,
+     "ratio": 0.88,
+     "lo": 0.68,
+     "hi": 1.15
+    },
+    "during": {
+     "n": 149,
+     "days": 612,
+     "ctrl_n": 1200,
+     "ctrl_days": 4543,
+     "ratio": 0.92,
+     "lo": 0.72,
+     "hi": 1.15
+    },
+    "after": {
+     "n": 282,
+     "days": 1020,
+     "ctrl_n": 1200,
+     "ctrl_days": 4543,
+     "ratio": 1.05,
+     "lo": 0.86,
+     "hi": 1.26
+    }
+   },
+   "all": {
+    "events": 204,
+    "before": {
+     "n": 220,
+     "days": 612,
+     "ctrl_n": 1805,
+     "ctrl_days": 4543,
+     "ratio": 0.9,
+     "lo": 0.71,
+     "hi": 1.15
+    },
+    "during": {
+     "n": 239,
+     "days": 612,
+     "ctrl_n": 1805,
+     "ctrl_days": 4543,
+     "ratio": 0.98,
+     "lo": 0.79,
+     "hi": 1.21
+    },
+    "after": {
+     "n": 424,
+     "days": 1020,
+     "ctrl_n": 1805,
+     "ctrl_days": 4543,
+     "ratio": 1.05,
+     "lo": 0.91,
+     "hi": 1.2
+    }
+   }
+  }
+ },
+ "tags": {
+  "bull": {
+   "events": 275,
+   "before": {
+    "n": 1027,
+    "days": 825,
+    "ctrl_n": 7558,
+    "ctrl_days": 6091,
+    "ratio": 1.0,
+    "lo": 0.93,
+    "hi": 1.08
+   },
+   "during": {
+    "n": 1035,
+    "days": 825,
+    "ctrl_n": 7558,
+    "ctrl_days": 6091,
+    "ratio": 1.01,
+    "lo": 0.93,
+    "hi": 1.09
+   },
+   "after": {
+    "n": 1657,
+    "days": 1375,
+    "ctrl_n": 7558,
+    "ctrl_days": 6091,
+    "ratio": 0.97,
+    "lo": 0.9,
+    "hi": 1.05
+   },
+   "sharks": 238,
+   "regions": [
+    "Sydney",
+    "South-east Queensland",
+    "Capricorn Coast",
+    "Mackay",
+    "Townsville"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-12"
+  },
+  "tiger": {
+   "events": 178,
+   "before": {
+    "n": 913,
+    "days": 534,
+    "ctrl_n": 6968,
+    "ctrl_days": 3925,
+    "ratio": 0.96,
+    "lo": 0.88,
+    "hi": 1.05
+   },
+   "during": {
+    "n": 908,
+    "days": 534,
+    "ctrl_n": 6968,
+    "ctrl_days": 3925,
+    "ratio": 0.96,
+    "lo": 0.86,
+    "hi": 1.06
+   },
+   "after": {
+    "n": 1517,
+    "days": 890,
+    "ctrl_n": 6968,
+    "ctrl_days": 3925,
+    "ratio": 0.96,
+    "lo": 0.87,
+    "hi": 1.05
+   },
+   "sharks": 231,
+   "regions": [
+    "Capricorn Coast",
+    "Mackay",
+    "Townsville",
+    "Ningaloo"
+   ],
+   "from": "2013-02-16",
+   "to": "2026-07-11"
+  }
+ }
+}

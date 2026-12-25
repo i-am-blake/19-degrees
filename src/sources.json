@@ -81,6 +81,13 @@
      "license": "Open Government Licence; © British Crown Copyright, Met Office"
     },
     {
+     "name": "NAVGEM daily sea-level air pressure",
+     "url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdNavgem05DPres.html",
+     "from": "US Navy Fleet Numerical Meteorology and Oceanography Center, via NOAA CoastWatch ERDDAP",
+     "used_for": "Low-pressure events, claim C48",
+     "license": "Free to use and redistribute (US Government)"
+    },
+    {
      "name": "ERSSTv5",
      "url": "https://www.ncei.noaa.gov/products/extended-reconstructed-sst",
      "from": "NOAA NCEI",
@@ -264,10 +271,17 @@
    "group": "Sharks in the water",
    "sources": [
     {
+     "name": "Queensland shark-control catches by date, Great Barrier Reef marine parks",
+     "url": "https://www.data.qld.gov.au/dataset/qld-shark-control-program-catch-statistics-great-barrier-reef-marine-park",
+     "from": "Queensland Department of Primary Industries, Shark Control Program",
+     "used_for": "Catches before and after low-pressure events, claim C48",
+     "license": "CC BY 4.0"
+    },
+    {
      "name": "IMOS Animal Tracking",
      "url": "https://researchdata.edu.au/imos-animal-tracking-2007-ongoing/3961802",
      "from": "Integrated Marine Observing System, enabled by NCRIS",
-     "used_for": "Tagged bull sharks off NSW; claims C2, C16, C35",
+     "used_for": "Tagged bull sharks off NSW; claims C2, C16, C35; tagged bull and tiger sharks around low-pressure events, claim C48",
      "license": "CC BY 4.0",
      "readme": [
       "imos-data/README.txt",
