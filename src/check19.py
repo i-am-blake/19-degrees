@@ -294,7 +294,7 @@ if "storm" in D:
         check("C48 species", (int(m.group(1)), int(m.group(2).replace(",", ""))), (len(_tg), sum(x["sharks"] for x in _tg.values())))
     if (_st.get("cyclones") or {}).get("tags_all"):
         _ta = _st["cyclones"]["tags_all"]
-        for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) approaches\), tagged sharks of all species were heard at (\d\.\d\d) times"):
+        for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) cases, each one species at one area\), tagged sharks of all species were heard at (\d\.\d\d) times"):
             check("C48 cyclones", (int(m.group(1)), int(m.group(2)), m.group(3)), (_st["cyclones"]["km"], _ta["events"], f'{_ta["before"]["ratio"]:.2f}'))
 print(f"check19: {ok} checks passed, {len(bad)} problems")
 for x in bad: print("  -", x)
