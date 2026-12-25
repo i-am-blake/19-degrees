@@ -88,6 +88,16 @@
      "license": "Free to use and redistribute (US Government)"
     },
     {
+     "name": "IBTrACS tropical cyclone tracks",
+     "url": "https://www.ncei.noaa.gov/products/international-best-track-archive",
+     "from": "NOAA National Centers for Environmental Information (Knapp et al. 2010; version 4r01)",
+     "used_for": "Cyclone approaches, claim C48",
+     "license": "Open data (NOAA)",
+     "readme": [
+      "imos-data/README_cyclones.txt"
+     ]
+    },
+    {
      "name": "ERSSTv5",
      "url": "https://www.ncei.noaa.gov/products/extended-reconstructed-sst",
      "from": "NOAA NCEI",
@@ -281,7 +291,7 @@
      "name": "IMOS Animal Tracking",
      "url": "https://researchdata.edu.au/imos-animal-tracking-2007-ongoing/3961802",
      "from": "Integrated Marine Observing System, enabled by NCRIS",
-     "used_for": "Tagged bull sharks off NSW; claims C2, C16, C35; tagged bull and tiger sharks around low-pressure events, claim C48",
+     "used_for": "Tagged bull sharks off NSW; claims C2, C16, C35; tagged sharks of eleven species around low-pressure events and cyclones, claim C48",
      "license": "CC BY 4.0",
      "readme": [
       "imos-data/README.txt",
