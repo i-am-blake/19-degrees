@@ -13,7 +13,7 @@ jobs:
   imos:
     runs-on: ubuntu-26.04
     steps:
-      - name: Download bull, tiger and white shark and green turtle files
+      - name: Download tag detections and cyclone tracks
         run: |
           mkdir -p out
           B=s3://imos-data/IMOS/AATAMS/acoustic_detections_QC_summary/
@@ -22,6 +22,45 @@ jobs:
             aws s3 cp --no-sign-request --quiet "${B}IMOS_ATF-ACOUSTIC_summarised-detections_${f}.csv" "out/${f}.csv"
             gzip -9n "out/${f}.csv"
           done
+          # Claim C48 (sharks before a storm): thirteen more species, kept as one small file with one row per tagged
+          # animal, day and receiver position (the full files run to hundreds of megabytes).
+          : > out/storm_tags.csv
+          for f in CommonBlacktipShark_Carcharhinuslimbatus AustralianBlacktipShark_Carcharhinustilstoni PigeyeShark_Carcharhinusamboinensis SpottailShark_Carcharhinussorrah BlacktipReefShark_Carcharhinusmelanopterus GreyReefShark_Carcharhinusamblyrhynchos BronzeWhaler_Carcharhinusbrachyurus DuskyWhaler_Carcharhinusobscurus SandbarShark_Carcharhinusplumbeus GreatHammerhead_Sphyrnamokarran ScallopedHammerhead_Sphyrnalewini LemonShark_Negaprionacutidens GreynurseShark_Carchariastaurus; do
+            aws s3 cp --no-sign-request --quiet "${B}IMOS_ATF-ACOUSTIC_summarised-detections_${f}.csv" tmp.csv
+            python3 - "$f" <<'PY' >> out/storm_tags.csv
+          import csv, sys, datetime as dt
+          sp = sys.argv[1].split("_")[0]; seen = set(); w = csv.writer(sys.stdout)
+          for r in csv.DictReader(open("tmp.csv", newline="")):
+              try:
+                  la, lo = round(float(r["receiver_deployment_latitude"]), 2), round(float(r["receiver_deployment_longitude"]), 2)
+                  d = (dt.datetime.fromisoformat(r["date_hour_UTC"].replace("Z", "+00:00")[:19]) + dt.timedelta(hours=10)).date().isoformat()
+              except (ValueError, KeyError): continue
+              k = (r["animal_id"], d, la, lo)
+              if k not in seen: seen.add(k); w.writerow([sp, *k])
+          PY
+            rm -f tmp.csv
+          done
+          sed -i '1i species,animal_id,day,lat,lon' out/storm_tags.csv; gzip -9n out/storm_tags.csv
+          # Claim C48: tropical cyclone tracks near Australia since 2013 (IBTrACS, NOAA NCEI; South Pacific and South Indian basins)
+          : > out/cyclones.csv
+          for b in SP SI; do
+            curl -sfL -m 600 "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.${b}.list.v04r01.csv" -o tc.csv
+            python3 - <<'PY' >> out/cyclones.csv
+          import csv, sys
+          rd = csv.reader(open("tc.csv", newline="")); h = next(rd); next(rd); i = {k: h.index(k) for k in ("SID", "NAME", "ISO_TIME", "LAT", "LON", "WMO_WIND", "USA_WIND", "BOM_WIND")}
+          w = csv.writer(sys.stdout)
+          for r in rd:
+              try: la, lo = float(r[i["LAT"]]), float(r[i["LON"]])
+              except ValueError: continue
+              if r[i["ISO_TIME"]] < "2013-01-01" or not (-42 <= la <= -8 and 105 <= lo <= 175): continue
+              wind = next((r[i[k]].strip() for k in ("BOM_WIND", "WMO_WIND", "USA_WIND") if r[i[k]].strip()), "")
+              w.writerow([r[i["SID"]], r[i["NAME"]], r[i["ISO_TIME"]], f"{la:.1f}", f"{lo:.1f}", wind])
+          PY
+            rm -f tc.csv
+          done
+          [ -s out/cyclones.csv ] || { echo "::error::no cyclone tracks downloaded"; exit 1; }
+          sed -i '1i storm_id,name,time_utc,lat,lon,wind_kt' out/cyclones.csv; gzip -9n out/cyclones.csv
+          printf "Tropical cyclone tracks near Australia since 2013, from IBTrACS v04r01 (International Best Track Archive for Climate Stewardship), South Pacific and South Indian basins.\nSource: NOAA National Centers for Environmental Information, https://www.ncei.noaa.gov/products/international-best-track-archive ; open data.\nCite: Knapp, K. R. et al. (2010), The International Best Track Archive for Climate Stewardship (IBTrACS), Bull. Amer. Meteor. Soc. 91, 363-376; Gahtan, J. et al. (2024), IBTrACS version 4r01, doi:10.25921/82ty-9e16.\nUsed for claim C48.\n" > out/README_cyclones.txt
           printf "IMOS Animal Tracking, acoustic detections QC summary (CC BY 4.0).\nCite: IMOS Animal Tracking Facility, Integrated Marine Observing System (IMOS). IMOS is enabled by the National Collaborative Research Infrastructure Strategy (NCRIS).\nSource: s3://imos-data/IMOS/AATAMS/acoustic_detections_QC_summary/ (https://researchdata.edu.au/imos-animal-tracking-2007-ongoing/3961802)\n" > out/README.txt
           ls -la out
       - name: Save to the imos-data branch if anything changed
@@ -29,7 +68,7 @@ jobs:
           git clone -q --depth 1 --branch imos-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" br || { mkdir br; cd br; git init -q -b imos-data; cd ..; }
           cd br
           git rm -q -r --ignore-unmatch . >/dev/null
-          cp ../out/*.csv.gz ../out/README.txt ../out/listing.txt .
+          cp ../out/*.csv.gz ../out/README.txt ../out/README_cyclones.txt ../out/listing.txt .
           git add -A
           if git diff --cached --quiet -- '*.csv.gz'; then echo "IMOS data unchanged; nothing to save"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898900+github-actions[bot]@users.noreply.github.com" commit -qm "IMOS data update, $(date -u +%Y-%m-%d)"
