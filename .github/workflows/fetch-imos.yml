@@ -27,7 +27,7 @@ jobs:
           : > out/storm_tags.csv
           for f in CommonBlacktipShark_Carcharhinuslimbatus AustralianBlacktipShark_Carcharhinustilstoni PigeyeShark_Carcharhinusamboinensis SpottailShark_Carcharhinussorrah BlacktipReefShark_Carcharhinusmelanopterus GreyReefShark_Carcharhinusamblyrhynchos BronzeWhaler_Carcharhinusbrachyurus DuskyWhaler_Carcharhinusobscurus SandbarShark_Carcharhinusplumbeus GreatHammerhead_Sphyrnamokarran ScallopedHammerhead_Sphyrnalewini LemonShark_Negaprionacutidens GreynurseShark_Carchariastaurus; do
             echo "species file: $f"
-            aws s3 cp --no-sign-request --only-show-errors "${B}IMOS_ATF-ACOUSTIC_summarised-detections_${f}.csv" tmp.csv
+            aws s3 cp --no-sign-request --only-show-errors "${B}IMOS_ATF-ACOUSTIC_summarised-detections_${f}.csv" tmp.csv || { echo "::warning::$f is not on the IMOS server now; skipped"; continue; }
             python3 - "$f" <<'PY' >> out/storm_tags.csv
           import csv, sys, datetime as dt
           sp = sys.argv[1].split("_")[0]; seen = set(); w = csv.writer(sys.stdout)
