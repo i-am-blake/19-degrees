@@ -284,7 +284,7 @@ if _cl:
 # C48: sharks before a storm (first look)
 if "storm" in D:
     _st = D["storm"]; _g = _st["catch"]["groups"]; _tg = _st["tags"]
-    for m in find("C48 catches", r"caught ([\d,]+) sharks from .{0,60}? lowest (\d+)% for the place and season \((\d+) events at (\d+) areas\), catches ran at (\d\.\d\d) times"):
+    for m in find("C48 catches", r"caught ([\d,]+) sharks from .{0,160}? lowest (\d+)% for the place and season \((\d+) events at (\d+) areas\), catches ran at (\d\.\d\d) times"):
         check("C48 catches", (int(m.group(1).replace(",", "")), int(m.group(2)), int(m.group(3)), int(m.group(4)), m.group(5)),
               (_st["catch"]["sharks"], _st["pct"], _g["all"]["events"], len(_st["catch"]["areas"]), f'{_g["all"]["before"]["ratio"]:.2f}'))
     for m in find("C48 tags", r"\((\d+) sharks, (\d+) events, [^)]*\) was (\d\.\d\d) times the ordinary rate .{0,40}? and tagged tiger sharks \((\d+) sharks, (\d+) events\) (\d\.\d\d) times"):
