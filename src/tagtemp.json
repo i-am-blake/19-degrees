@@ -1,14 +1,14 @@
 {
- "sharks": 56,
- "shark_days": 9508,
- "readings_used": 58528,
- "readings_left_out": 17491,
- "left_out_pct": 23,
+ "sharks": 59,
+ "shark_days": 14354,
+ "readings_used": 86918,
+ "readings_left_out": 5498,
+ "left_out_pct": 6,
  "y0": 2010,
  "y1": 2024,
  "sydney": {
   "sharks": 24,
-  "shark_days": 3091,
+  "shark_days": 3095,
   "below19": 1,
   "coldest_day": 18.5,
   "median_length_cm": 275,
@@ -24,8 +24,8 @@
  },
  "clarence": {
   "sharks": 23,
-  "shark_days": 1938,
-  "below19": 257,
+  "shark_days": 1935,
+  "below19": 256,
   "coldest_day": 16.2,
   "median_length_cm": 180,
   "with_length": 20,
@@ -34,7 +34,7 @@
   "winter_median": 18.6,
   "sharks_in_winter": 7,
   "sharks_80_winter_days": 4,
-  "identical_records": 2,
+  "identical_records": 0,
   "y0": 2010,
   "y1": 2014
  },
@@ -43,8 +43,8 @@
    "sharks": 13,
    "with_winter_day": 8,
    "with_20_winter_days": 7,
-   "days": 3006,
-   "winter_days": 615
+   "days": 2998,
+   "winter_days": 612
   },
   "large": {
    "sharks": 15,

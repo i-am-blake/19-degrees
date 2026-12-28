@@ -368,6 +368,11 @@
    "date": "2026-11-12",
    "label": "Early result: leans toward it",
    "why": "First graded."
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Early result: supports it",
+   "why": "The result is strong and the checks agree, but it rests on one river, and the test was chosen after seeing that river's data. That holds it at \"Leans yes\"."
   }
  ],
  "c44": [
@@ -395,6 +400,13 @@
   {
    "date": "2026-12-15",
    "label": "Early result: supports it",
+   "why": "First graded."
+  }
+ ],
+ "c48": [
+  {
+   "date": "2026-12-28",
+   "label": "First look",
    "why": "First graded."
   }
  ]

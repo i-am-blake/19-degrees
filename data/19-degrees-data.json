@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "sst_last": "2026-06",
  "asid_last": {
   "year": 2026,
@@ -3260,36 +3260,36 @@
     153.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 24.0,
+    "time": "2026-12-28T22:30",
+    "sst": 26.1,
     "week": [
      [
-      "2026-12-12",
-      24.3
-     ],
-     [
-      "2026-12-13",
-      24.6
-     ],
-     [
-      "2026-12-14",
+      "2026-12-22",
       24.4
      ],
      [
-      "2026-12-15",
-      24.4
+      "2026-12-23",
+      25.0
      ],
      [
-      "2026-12-16",
-      24.3
+      "2026-12-24",
+      25.8
      ],
      [
-      "2026-12-17",
-      24.7
+      "2026-12-25",
+      25.3
      ],
      [
-      "2026-12-18",
-      24.1
+      "2026-12-26",
+      25.8
+     ],
+     [
+      "2026-12-27",
+      26.4
+     ],
+     [
+      "2026-12-28",
+      26.3
      ]
     ]
    },
@@ -4218,36 +4218,36 @@
     154.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 23.6,
+    "time": "2026-12-28T22:30",
+    "sst": 25.2,
     "week": [
      [
-      "2026-12-12",
-      24.0
+      "2026-12-22",
+      24.9
      ],
      [
-      "2026-12-13",
-      24.3
+      "2026-12-23",
+      24.7
      ],
      [
-      "2026-12-14",
-      24.4
+      "2026-12-24",
+      24.2
      ],
      [
-      "2026-12-15",
-      24.1
+      "2026-12-25",
+      24.6
      ],
      [
-      "2026-12-16",
-      24.0
+      "2026-12-26",
+      25.0
      ],
      [
-      "2026-12-17",
-      23.7
+      "2026-12-27",
+      25.5
      ],
      [
-      "2026-12-18",
-      23.6
+      "2026-12-28",
+      25.5
      ]
     ]
    },
@@ -5176,36 +5176,36 @@
     152.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 21.8,
+    "time": "2026-12-28T22:30",
+    "sst": 22.4,
     "week": [
      [
-      "2026-12-12",
-      22.5
-     ],
-     [
-      "2026-12-13",
-      22.8
-     ],
-     [
-      "2026-12-14",
-      22.5
-     ],
-     [
-      "2026-12-15",
-      22.8
-     ],
-     [
-      "2026-12-16",
+      "2026-12-22",
       22.6
      ],
      [
-      "2026-12-17",
-      22.3
+      "2026-12-23",
+      23.0
      ],
      [
-      "2026-12-18",
-      22.2
+      "2026-12-24",
+      22.5
+     ],
+     [
+      "2026-12-25",
+      21.6
+     ],
+     [
+      "2026-12-26",
+      21.4
+     ],
+     [
+      "2026-12-27",
+      22.1
+     ],
+     [
+      "2026-12-28",
+      22.6
      ]
     ]
    },
@@ -6134,36 +6134,36 @@
     151.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 21.3,
+    "time": "2026-12-28T22:30",
+    "sst": 22.3,
     "week": [
      [
-      "2026-12-12",
+      "2026-12-22",
       22.5
      ],
      [
-      "2026-12-13",
-      22.5
+      "2026-12-23",
+      22.3
      ],
      [
-      "2026-12-14",
-      22.2
+      "2026-12-24",
+      22.0
      ],
      [
-      "2026-12-15",
-      22.1
+      "2026-12-25",
+      21.2
      ],
      [
-      "2026-12-16",
-      21.9
+      "2026-12-26",
+      21.2
      ],
      [
-      "2026-12-17",
+      "2026-12-27",
       21.8
      ],
      [
-      "2026-12-18",
-      21.5
+      "2026-12-28",
+      22.4
      ]
     ]
    },
@@ -7092,36 +7092,36 @@
     151.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 21.2,
+    "time": "2026-12-28T22:30",
+    "sst": 21.4,
     "week": [
      [
-      "2026-12-12",
+      "2026-12-22",
+      21.5
+     ],
+     [
+      "2026-12-23",
       21.6
      ],
      [
-      "2026-12-13",
-      21.9
+      "2026-12-24",
+      21.1
      ],
      [
-      "2026-12-14",
-      22.2
+      "2026-12-25",
+      20.7
      ],
      [
-      "2026-12-15",
-      22.4
+      "2026-12-26",
+      20.5
      ],
      [
-      "2026-12-16",
-      21.9
+      "2026-12-27",
+      21.4
      ],
      [
-      "2026-12-17",
-      21.9
-     ],
-     [
-      "2026-12-18",
-      21.7
+      "2026-12-28",
+      21.8
      ]
     ]
    },
@@ -8050,36 +8050,36 @@
     150.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 20.7,
+    "time": "2026-12-28T22:30",
+    "sst": 19.9,
     "week": [
      [
-      "2026-12-12",
-      20.6
-     ],
-     [
-      "2026-12-13",
-      20.8
-     ],
-     [
-      "2026-12-14",
-      21.2
-     ],
-     [
-      "2026-12-15",
+      "2026-12-22",
       21.3
      ],
      [
-      "2026-12-16",
-      21.1
-     ],
-     [
-      "2026-12-17",
-      21.3
-     ],
-     [
-      "2026-12-18",
+      "2026-12-23",
       20.8
+     ],
+     [
+      "2026-12-24",
+      20.3
+     ],
+     [
+      "2026-12-25",
+      19.2
+     ],
+     [
+      "2026-12-26",
+      19.0
+     ],
+     [
+      "2026-12-27",
+      19.3
+     ],
+     [
+      "2026-12-28",
+      20.1
      ]
     ]
    },
@@ -9008,36 +9008,36 @@
     113.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 27.4,
+    "time": "2026-12-28T22:30",
+    "sst": 28.2,
     "week": [
      [
-      "2026-12-12",
-      25.7
+      "2026-12-22",
+      26.2
      ],
      [
-      "2026-12-13",
-      25.6
+      "2026-12-23",
+      27.1
      ],
      [
-      "2026-12-14",
-      25.4
+      "2026-12-24",
+      28.3
      ],
      [
-      "2026-12-15",
-      25.5
+      "2026-12-25",
+      28.5
      ],
      [
-      "2026-12-16",
-      25.7
+      "2026-12-26",
+      28.5
      ],
      [
-      "2026-12-17",
-      26.6
+      "2026-12-27",
+      29.1
      ],
      [
-      "2026-12-18",
-      27.4
+      "2026-12-28",
+      28.6
      ]
     ]
    },
@@ -9966,36 +9966,36 @@
     113.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 23.0,
+    "time": "2026-12-28T22:30",
+    "sst": 22.7,
     "week": [
      [
-      "2026-12-12",
+      "2026-12-22",
+      23.2
+     ],
+     [
+      "2026-12-23",
+      22.9
+     ],
+     [
+      "2026-12-24",
+      23.5
+     ],
+     [
+      "2026-12-25",
+      23.8
+     ],
+     [
+      "2026-12-26",
+      23.5
+     ],
+     [
+      "2026-12-27",
       23.3
      ],
      [
-      "2026-12-13",
-      23.0
-     ],
-     [
-      "2026-12-14",
-      22.5
-     ],
-     [
-      "2026-12-15",
-      22.3
-     ],
-     [
-      "2026-12-16",
-      22.2
-     ],
-     [
-      "2026-12-17",
-      22.5
-     ],
-     [
-      "2026-12-18",
-      23.0
+      "2026-12-28",
+      23.2
      ]
     ]
    },
@@ -10924,36 +10924,36 @@
     115.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 24.4,
+    "time": "2026-12-28T22:30",
+    "sst": 24.0,
     "week": [
      [
-      "2026-12-12",
-      23.0
+      "2026-12-22",
+      25.1
      ],
      [
-      "2026-12-13",
-      23.1
+      "2026-12-23",
+      24.6
      ],
      [
-      "2026-12-14",
-      23.3
+      "2026-12-24",
+      25.1
      ],
      [
-      "2026-12-15",
-      23.4
+      "2026-12-25",
+      24.9
      ],
      [
-      "2026-12-16",
-      23.4
+      "2026-12-26",
+      24.7
      ],
      [
-      "2026-12-17",
-      23.8
+      "2026-12-27",
+      24.7
      ],
      [
-      "2026-12-18",
-      24.4
+      "2026-12-28",
+      24.5
      ]
     ]
    },
@@ -11882,36 +11882,36 @@
     115.5
    ],
    "today": {
-    "time": "2026-12-18T17:30",
-    "sst": 24.5,
+    "time": "2026-12-28T22:30",
+    "sst": 22.7,
     "week": [
      [
-      "2026-12-12",
+      "2026-12-22",
       23.8
      ],
      [
-      "2026-12-13",
+      "2026-12-23",
+      23.4
+     ],
+     [
+      "2026-12-24",
       23.6
      ],
      [
-      "2026-12-14",
+      "2026-12-25",
+      23.9
+     ],
+     [
+      "2026-12-26",
+      23.7
+     ],
+     [
+      "2026-12-27",
       23.3
      ],
      [
-      "2026-12-15",
-      23.1
-     ],
-     [
-      "2026-12-16",
-      23.0
-     ],
-     [
-      "2026-12-17",
-      24.0
-     ],
-     [
-      "2026-12-18",
-      24.5
+      "2026-12-28",
+      23.2
      ]
     ]
    },
@@ -12840,36 +12840,36 @@
     114.5
    ],
    "today": {
-    "time": "2026-12-18T17:45",
-    "sst": 21.0,
+    "time": "2026-12-28T22:30",
+    "sst": 20.5,
     "week": [
      [
-      "2026-12-12",
-      20.6
+      "2026-12-22",
+      22.0
      ],
      [
-      "2026-12-13",
-      20.9
+      "2026-12-23",
+      21.1
      ],
      [
-      "2026-12-14",
-      20.9
+      "2026-12-24",
+      21.7
      ],
      [
-      "2026-12-15",
-      20.7
+      "2026-12-25",
+      22.1
      ],
      [
-      "2026-12-16",
-      20.5
+      "2026-12-26",
+      22.0
      ],
      [
-      "2026-12-17",
-      20.4
+      "2026-12-27",
+      21.4
      ],
      [
-      "2026-12-18",
-      21.3
+      "2026-12-28",
+      21.0
      ]
     ]
    },
@@ -13798,36 +13798,36 @@
     117.5
    ],
    "today": {
-    "time": "2026-12-18T17:45",
+    "time": "2026-12-28T22:30",
     "sst": 21.2,
     "week": [
      [
-      "2026-12-12",
-      19.7
+      "2026-12-22",
+      21.8
      ],
      [
-      "2026-12-13",
-      19.8
+      "2026-12-23",
+      21.6
      ],
      [
-      "2026-12-14",
-      20.4
+      "2026-12-24",
+      21.5
      ],
      [
-      "2026-12-15",
-      20.4
+      "2026-12-25",
+      21.7
      ],
      [
-      "2026-12-16",
-      20.5
+      "2026-12-26",
+      21.7
      ],
      [
-      "2026-12-17",
-      21.1
+      "2026-12-27",
+      21.6
      ],
      [
-      "2026-12-18",
-      21.3
+      "2026-12-28",
+      21.5
      ]
     ]
    },
@@ -17759,6 +17759,922 @@
    "cool_end": "Cape Agulhas"
   }
  },
+ "storm": {
+  "pct": 3,
+  "threshold_hpa": {
+   "Adelaide": -13.6,
+   "Cairns": -5.3,
+   "Capricorn Coast": -6.7,
+   "Gladstone": -7.2,
+   "Mackay": -6.0,
+   "Ningaloo": -4.7,
+   "Perth": -11.2,
+   "South-east Queensland": -8.9,
+   "Sydney": -13.7,
+   "Townsville": -5.6
+  },
+  "pressure_from": "2013-02-16",
+  "pressure_to": "2026-07-19",
+  "catch": {
+   "from": "2016-07-04",
+   "to": "2026-04-30",
+   "sharks": 5716,
+   "areas": [
+    "Cairns",
+    "Capricorn Coast",
+    "Gladstone",
+    "Mackay",
+    "Townsville"
+   ],
+   "groups": {
+    "tiger": {
+     "events": 204,
+     "before": {
+      "n": 33,
+      "days": 612,
+      "ctrl_n": 266,
+      "ctrl_days": 4543,
+      "ratio": 0.92,
+      "lo": 0.6,
+      "hi": 1.31
+     },
+     "during": {
+      "n": 47,
+      "days": 612,
+      "ctrl_n": 266,
+      "ctrl_days": 4543,
+      "ratio": 1.31,
+      "lo": 0.84,
+      "hi": 1.87
+     },
+     "after": {
+      "n": 77,
+      "days": 1020,
+      "ctrl_n": 266,
+      "ctrl_days": 4543,
+      "ratio": 1.29,
+      "lo": 0.95,
+      "hi": 1.68
+     }
+    },
+    "bull": {
+     "events": 204,
+     "before": {
+      "n": 44,
+      "days": 612,
+      "ctrl_n": 339,
+      "ctrl_days": 4543,
+      "ratio": 0.96,
+      "lo": 0.56,
+      "hi": 1.46
+     },
+     "during": {
+      "n": 43,
+      "days": 612,
+      "ctrl_n": 339,
+      "ctrl_days": 4543,
+      "ratio": 0.94,
+      "lo": 0.46,
+      "hi": 1.57
+     },
+     "after": {
+      "n": 65,
+      "days": 1020,
+      "ctrl_n": 339,
+      "ctrl_days": 4543,
+      "ratio": 0.85,
+      "lo": 0.6,
+      "hi": 1.15
+     }
+    },
+    "other": {
+     "events": 204,
+     "before": {
+      "n": 143,
+      "days": 612,
+      "ctrl_n": 1200,
+      "ctrl_days": 4543,
+      "ratio": 0.88,
+      "lo": 0.68,
+      "hi": 1.15
+     },
+     "during": {
+      "n": 149,
+      "days": 612,
+      "ctrl_n": 1200,
+      "ctrl_days": 4543,
+      "ratio": 0.92,
+      "lo": 0.72,
+      "hi": 1.15
+     },
+     "after": {
+      "n": 282,
+      "days": 1020,
+      "ctrl_n": 1200,
+      "ctrl_days": 4543,
+      "ratio": 1.05,
+      "lo": 0.86,
+      "hi": 1.26
+     }
+    },
+    "all": {
+     "events": 204,
+     "before": {
+      "n": 220,
+      "days": 612,
+      "ctrl_n": 1805,
+      "ctrl_days": 4543,
+      "ratio": 0.9,
+      "lo": 0.71,
+      "hi": 1.15
+     },
+     "during": {
+      "n": 239,
+      "days": 612,
+      "ctrl_n": 1805,
+      "ctrl_days": 4543,
+      "ratio": 0.98,
+      "lo": 0.79,
+      "hi": 1.21
+     },
+     "after": {
+      "n": 424,
+      "days": 1020,
+      "ctrl_n": 1805,
+      "ctrl_days": 4543,
+      "ratio": 1.05,
+      "lo": 0.91,
+      "hi": 1.2
+     }
+    }
+   }
+  },
+  "tags": {
+   "bull": {
+    "events": 301,
+    "before": {
+     "n": 1095,
+     "days": 903,
+     "ctrl_n": 8050,
+     "ctrl_days": 6661,
+     "ratio": 1.0,
+     "lo": 0.93,
+     "hi": 1.07
+    },
+    "during": {
+     "n": 1130,
+     "days": 903,
+     "ctrl_n": 8050,
+     "ctrl_days": 6661,
+     "ratio": 1.04,
+     "lo": 0.96,
+     "hi": 1.11
+    },
+    "after": {
+     "n": 1775,
+     "days": 1505,
+     "ctrl_n": 8050,
+     "ctrl_days": 6661,
+     "ratio": 0.98,
+     "lo": 0.9,
+     "hi": 1.06
+    },
+    "sharks": 251,
+    "regions": [
+     "Sydney",
+     "Capricorn Coast",
+     "Townsville",
+     "South-east Queensland",
+     "Mackay",
+     "Cairns"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "tiger": {
+    "events": 265,
+    "before": {
+     "n": 1125,
+     "days": 795,
+     "ctrl_n": 8642,
+     "ctrl_days": 5719,
+     "ratio": 0.94,
+     "lo": 0.87,
+     "hi": 1.01
+    },
+    "during": {
+     "n": 1080,
+     "days": 795,
+     "ctrl_n": 8642,
+     "ctrl_days": 5719,
+     "ratio": 0.9,
+     "lo": 0.82,
+     "hi": 0.99
+    },
+    "after": {
+     "n": 1894,
+     "days": 1325,
+     "ctrl_n": 8642,
+     "ctrl_days": 5719,
+     "ratio": 0.95,
+     "lo": 0.87,
+     "hi": 1.02
+    },
+    "sharks": 290,
+    "regions": [
+     "Perth",
+     "Mackay",
+     "Cairns",
+     "Capricorn Coast",
+     "Ningaloo",
+     "Townsville"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "pigeye": {
+    "events": 110,
+    "before": {
+     "n": 217,
+     "days": 330,
+     "ctrl_n": 1738,
+     "ctrl_days": 2426,
+     "ratio": 0.92,
+     "lo": 0.81,
+     "hi": 1.03
+    },
+    "during": {
+     "n": 231,
+     "days": 330,
+     "ctrl_n": 1738,
+     "ctrl_days": 2426,
+     "ratio": 0.98,
+     "lo": 0.84,
+     "hi": 1.11
+    },
+    "after": {
+     "n": 382,
+     "days": 550,
+     "ctrl_n": 1738,
+     "ctrl_days": 2426,
+     "ratio": 0.97,
+     "lo": 0.86,
+     "hi": 1.09
+    },
+    "sharks": 37,
+    "regions": [
+     "Townsville",
+     "Mackay",
+     "Capricorn Coast",
+     "South-east Queensland"
+    ],
+    "from": "2013-06-01",
+    "to": "2026-07-12"
+   },
+   "spot-tail": {
+    "events": 57,
+    "before": {
+     "n": 161,
+     "days": 171,
+     "ctrl_n": 1193,
+     "ctrl_days": 1248,
+     "ratio": 0.98,
+     "lo": 0.84,
+     "hi": 1.13
+    },
+    "during": {
+     "n": 169,
+     "days": 171,
+     "ctrl_n": 1193,
+     "ctrl_days": 1248,
+     "ratio": 1.03,
+     "lo": 0.88,
+     "hi": 1.2
+    },
+    "after": {
+     "n": 281,
+     "days": 285,
+     "ctrl_n": 1193,
+     "ctrl_days": 1248,
+     "ratio": 1.03,
+     "lo": 0.89,
+     "hi": 1.17
+    },
+    "sharks": 30,
+    "regions": [
+     "Mackay",
+     "Townsville"
+    ],
+    "from": "2018-12-14",
+    "to": "2026-07-11"
+   },
+   "blacktip reef": {
+    "events": 135,
+    "before": {
+     "n": 1184,
+     "days": 405,
+     "ctrl_n": 8978,
+     "ctrl_days": 2960,
+     "ratio": 0.96,
+     "lo": 0.89,
+     "hi": 1.03
+    },
+    "during": {
+     "n": 1192,
+     "days": 405,
+     "ctrl_n": 8978,
+     "ctrl_days": 2960,
+     "ratio": 0.97,
+     "lo": 0.91,
+     "hi": 1.03
+    },
+    "after": {
+     "n": 2057,
+     "days": 675,
+     "ctrl_n": 8978,
+     "ctrl_days": 2960,
+     "ratio": 1.0,
+     "lo": 0.94,
+     "hi": 1.07
+    },
+    "sharks": 126,
+    "regions": [
+     "Townsville",
+     "Ningaloo",
+     "Capricorn Coast",
+     "Mackay"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "grey reef": {
+    "events": 117,
+    "before": {
+     "n": 1584,
+     "days": 351,
+     "ctrl_n": 11339,
+     "ctrl_days": 2557,
+     "ratio": 1.02,
+     "lo": 0.95,
+     "hi": 1.08
+    },
+    "during": {
+     "n": 1591,
+     "days": 351,
+     "ctrl_n": 11339,
+     "ctrl_days": 2557,
+     "ratio": 1.02,
+     "lo": 0.96,
+     "hi": 1.09
+    },
+    "after": {
+     "n": 2614,
+     "days": 585,
+     "ctrl_n": 11339,
+     "ctrl_days": 2557,
+     "ratio": 1.01,
+     "lo": 0.95,
+     "hi": 1.07
+    },
+    "sharks": 108,
+    "regions": [
+     "Townsville",
+     "Ningaloo",
+     "Capricorn Coast",
+     "Mackay"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "bronze whaler": {
+    "events": 84,
+    "before": {
+     "n": 270,
+     "days": 252,
+     "ctrl_n": 1634,
+     "ctrl_days": 1699,
+     "ratio": 1.11,
+     "lo": 0.9,
+     "hi": 1.33
+    },
+    "during": {
+     "n": 225,
+     "days": 252,
+     "ctrl_n": 1634,
+     "ctrl_days": 1699,
+     "ratio": 0.93,
+     "lo": 0.77,
+     "hi": 1.1
+    },
+    "after": {
+     "n": 412,
+     "days": 420,
+     "ctrl_n": 1634,
+     "ctrl_days": 1699,
+     "ratio": 1.02,
+     "lo": 0.9,
+     "hi": 1.15
+    },
+    "sharks": 84,
+    "regions": [
+     "Adelaide",
+     "Perth"
+    ],
+    "from": "2013-02-16",
+    "to": "2024-09-12"
+   },
+   "sandbar": {
+    "events": 117,
+    "before": {
+     "n": 420,
+     "days": 351,
+     "ctrl_n": 3085,
+     "ctrl_days": 2490,
+     "ratio": 0.97,
+     "lo": 0.88,
+     "hi": 1.08
+    },
+    "during": {
+     "n": 426,
+     "days": 351,
+     "ctrl_n": 3085,
+     "ctrl_days": 2490,
+     "ratio": 0.98,
+     "lo": 0.89,
+     "hi": 1.08
+    },
+    "after": {
+     "n": 728,
+     "days": 585,
+     "ctrl_n": 3085,
+     "ctrl_days": 2490,
+     "ratio": 1.0,
+     "lo": 0.91,
+     "hi": 1.11
+    },
+    "sharks": 66,
+    "regions": [
+     "Perth",
+     "Ningaloo",
+     "Capricorn Coast"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "great hammerhead": {
+    "events": 149,
+    "before": {
+     "n": 135,
+     "days": 447,
+     "ctrl_n": 909,
+     "ctrl_days": 3251,
+     "ratio": 1.08,
+     "lo": 0.91,
+     "hi": 1.26
+    },
+    "during": {
+     "n": 134,
+     "days": 447,
+     "ctrl_n": 909,
+     "ctrl_days": 3251,
+     "ratio": 1.07,
+     "lo": 0.92,
+     "hi": 1.23
+    },
+    "after": {
+     "n": 210,
+     "days": 745,
+     "ctrl_n": 909,
+     "ctrl_days": 3251,
+     "ratio": 1.01,
+     "lo": 0.87,
+     "hi": 1.15
+    },
+    "sharks": 29,
+    "regions": [
+     "Townsville",
+     "Cairns",
+     "South-east Queensland",
+     "Capricorn Coast"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-07-12"
+   },
+   "lemon": {
+    "events": 105,
+    "before": {
+     "n": 358,
+     "days": 315,
+     "ctrl_n": 2667,
+     "ctrl_days": 2361,
+     "ratio": 1.01,
+     "lo": 0.89,
+     "hi": 1.13
+    },
+    "during": {
+     "n": 363,
+     "days": 315,
+     "ctrl_n": 2667,
+     "ctrl_days": 2361,
+     "ratio": 1.02,
+     "lo": 0.91,
+     "hi": 1.14
+    },
+    "after": {
+     "n": 575,
+     "days": 525,
+     "ctrl_n": 2667,
+     "ctrl_days": 2361,
+     "ratio": 0.97,
+     "lo": 0.87,
+     "hi": 1.07
+    },
+    "sharks": 68,
+    "regions": [
+     "Ningaloo",
+     "Mackay",
+     "Capricorn Coast",
+     "South-east Queensland"
+    ],
+    "from": "2013-02-16",
+    "to": "2026-06-29"
+   },
+   "grey nurse": {
+    "events": 131,
+    "before": {
+     "n": 58,
+     "days": 393,
+     "ctrl_n": 480,
+     "ctrl_days": 2931,
+     "ratio": 0.9,
+     "lo": 0.56,
+     "hi": 1.27
+    },
+    "during": {
+     "n": 58,
+     "days": 393,
+     "ctrl_n": 480,
+     "ctrl_days": 2931,
+     "ratio": 0.9,
+     "lo": 0.61,
+     "hi": 1.27
+    },
+    "after": {
+     "n": 99,
+     "days": 655,
+     "ctrl_n": 480,
+     "ctrl_days": 2931,
+     "ratio": 0.92,
+     "lo": 0.61,
+     "hi": 1.26
+    },
+    "sharks": 64,
+    "regions": [
+     "South-east Queensland",
+     "Sydney"
+    ],
+    "from": "2013-05-19",
+    "to": "2026-06-20"
+   }
+  },
+  "cyclones": {
+   "km": 400,
+   "knots": 34,
+   "storms": 162,
+   "catch": {
+    "events": 43,
+    "before": {
+     "n": 45,
+     "days": 129,
+     "ctrl_n": 234,
+     "ctrl_days": 897,
+     "ratio": 1.34,
+     "lo": 0.79,
+     "hi": 2.05
+    },
+    "during": {
+     "n": 42,
+     "days": 129,
+     "ctrl_n": 234,
+     "ctrl_days": 897,
+     "ratio": 1.25,
+     "lo": 0.49,
+     "hi": 2.49
+    },
+    "after": {
+     "n": 78,
+     "days": 215,
+     "ctrl_n": 234,
+     "ctrl_days": 897,
+     "ratio": 1.39,
+     "lo": 0.87,
+     "hi": 1.87
+    }
+   },
+   "tags_all": {
+    "events": 267,
+    "before": {
+     "n": 1235,
+     "days": 801,
+     "ctrl_n": 8063,
+     "ctrl_days": 5680,
+     "ratio": 1.09,
+     "lo": 1.0,
+     "hi": 1.17
+    },
+    "during": {
+     "n": 1179,
+     "days": 801,
+     "ctrl_n": 8063,
+     "ctrl_days": 5680,
+     "ratio": 1.04,
+     "lo": 0.95,
+     "hi": 1.11
+    },
+    "after": {
+     "n": 2053,
+     "days": 1335,
+     "ctrl_n": 8063,
+     "ctrl_days": 5680,
+     "ratio": 1.08,
+     "lo": 1.0,
+     "hi": 1.16
+    }
+   },
+   "tags": {
+    "bull": {
+     "events": 42,
+     "before": {
+      "n": 118,
+      "days": 126,
+      "ctrl_n": 777,
+      "ctrl_days": 869,
+      "ratio": 1.05,
+      "lo": 0.83,
+      "hi": 1.27
+     },
+     "during": {
+      "n": 112,
+      "days": 126,
+      "ctrl_n": 777,
+      "ctrl_days": 869,
+      "ratio": 0.99,
+      "lo": 0.79,
+      "hi": 1.18
+     },
+     "after": {
+      "n": 179,
+      "days": 210,
+      "ctrl_n": 777,
+      "ctrl_days": 869,
+      "ratio": 0.95,
+      "lo": 0.8,
+      "hi": 1.11
+     }
+    },
+    "tiger": {
+     "events": 60,
+     "before": {
+      "n": 235,
+      "days": 180,
+      "ctrl_n": 1620,
+      "ctrl_days": 1284,
+      "ratio": 1.03,
+      "lo": 0.89,
+      "hi": 1.21
+     },
+     "during": {
+      "n": 198,
+      "days": 180,
+      "ctrl_n": 1620,
+      "ctrl_days": 1284,
+      "ratio": 0.87,
+      "lo": 0.77,
+      "hi": 0.99
+     },
+     "after": {
+      "n": 371,
+      "days": 300,
+      "ctrl_n": 1620,
+      "ctrl_days": 1284,
+      "ratio": 0.98,
+      "lo": 0.85,
+      "hi": 1.14
+     }
+    },
+    "pigeye": {
+     "events": 22,
+     "before": {
+      "n": 14,
+      "days": 66,
+      "ctrl_n": 97,
+      "ctrl_days": 449,
+      "ratio": 0.98,
+      "lo": 0.69,
+      "hi": 1.76
+     },
+     "during": {
+      "n": 16,
+      "days": 66,
+      "ctrl_n": 97,
+      "ctrl_days": 449,
+      "ratio": 1.12,
+      "lo": 0.49,
+      "hi": 2.9
+     },
+     "after": {
+      "n": 26,
+      "days": 110,
+      "ctrl_n": 97,
+      "ctrl_days": 449,
+      "ratio": 1.09,
+      "lo": 0.69,
+      "hi": 2.02
+     }
+    },
+    "spot-tail": {
+     "events": 13,
+     "before": {
+      "n": 32,
+      "days": 39,
+      "ctrl_n": 163,
+      "ctrl_days": 271,
+      "ratio": 1.36,
+      "lo": 0.95,
+      "hi": 1.93
+     },
+     "during": {
+      "n": 37,
+      "days": 39,
+      "ctrl_n": 163,
+      "ctrl_days": 271,
+      "ratio": 1.58,
+      "lo": 1.14,
+      "hi": 2.16
+     },
+     "after": {
+      "n": 51,
+      "days": 65,
+      "ctrl_n": 163,
+      "ctrl_days": 271,
+      "ratio": 1.3,
+      "lo": 0.91,
+      "hi": 1.69
+     }
+    },
+    "blacktip reef": {
+     "events": 30,
+     "before": {
+      "n": 254,
+      "days": 90,
+      "ctrl_n": 1727,
+      "ctrl_days": 623,
+      "ratio": 1.02,
+      "lo": 0.87,
+      "hi": 1.19
+     },
+     "during": {
+      "n": 237,
+      "days": 90,
+      "ctrl_n": 1727,
+      "ctrl_days": 623,
+      "ratio": 0.95,
+      "lo": 0.82,
+      "hi": 1.07
+     },
+     "after": {
+      "n": 436,
+      "days": 150,
+      "ctrl_n": 1727,
+      "ctrl_days": 623,
+      "ratio": 1.05,
+      "lo": 0.89,
+      "hi": 1.19
+     }
+    },
+    "grey reef": {
+     "events": 25,
+     "before": {
+      "n": 459,
+      "days": 75,
+      "ctrl_n": 2658,
+      "ctrl_days": 527,
+      "ratio": 1.21,
+      "lo": 1.06,
+      "hi": 1.33
+     },
+     "during": {
+      "n": 443,
+      "days": 75,
+      "ctrl_n": 2658,
+      "ctrl_days": 527,
+      "ratio": 1.17,
+      "lo": 1.02,
+      "hi": 1.29
+     },
+     "after": {
+      "n": 752,
+      "days": 125,
+      "ctrl_n": 2658,
+      "ctrl_days": 527,
+      "ratio": 1.19,
+      "lo": 1.05,
+      "hi": 1.3
+     }
+    },
+    "sandbar": {
+     "events": 20,
+     "before": {
+      "n": 31,
+      "days": 60,
+      "ctrl_n": 337,
+      "ctrl_days": 468,
+      "ratio": 0.72,
+      "lo": 0.36,
+      "hi": 1.08
+     },
+     "during": {
+      "n": 44,
+      "days": 60,
+      "ctrl_n": 337,
+      "ctrl_days": 468,
+      "ratio": 1.02,
+      "lo": 0.61,
+      "hi": 1.37
+     },
+     "after": {
+      "n": 86,
+      "days": 100,
+      "ctrl_n": 337,
+      "ctrl_days": 468,
+      "ratio": 1.19,
+      "lo": 0.69,
+      "hi": 1.67
+     }
+    },
+    "great hammerhead": {
+     "events": 27,
+     "before": {
+      "n": 21,
+      "days": 81,
+      "ctrl_n": 168,
+      "ctrl_days": 554,
+      "ratio": 0.85,
+      "lo": 0.63,
+      "hi": 1.08
+     },
+     "during": {
+      "n": 21,
+      "days": 81,
+      "ctrl_n": 168,
+      "ctrl_days": 554,
+      "ratio": 0.85,
+      "lo": 0.61,
+      "hi": 1.08
+     },
+     "after": {
+      "n": 42,
+      "days": 135,
+      "ctrl_n": 168,
+      "ctrl_days": 554,
+      "ratio": 1.03,
+      "lo": 0.74,
+      "hi": 1.27
+     }
+    },
+    "lemon": {
+     "events": 20,
+     "before": {
+      "n": 68,
+      "days": 60,
+      "ctrl_n": 479,
+      "ctrl_days": 447,
+      "ratio": 1.06,
+      "lo": 0.58,
+      "hi": 1.31
+     },
+     "during": {
+      "n": 69,
+      "days": 60,
+      "ctrl_n": 479,
+      "ctrl_days": 447,
+      "ratio": 1.07,
+      "lo": 0.64,
+      "hi": 1.24
+     },
+     "after": {
+      "n": 109,
+      "days": 100,
+      "ctrl_n": 479,
+      "ctrl_days": 447,
+      "ratio": 1.02,
+      "lo": 0.61,
+      "hi": 1.29
+     }
+    }
+   }
+  }
+ },
  "abspop": {
   "areas": 291,
   "pop_2001": 3206299,
@@ -18152,39 +19068,15 @@
    "last": 2026
   },
   "points": {
-   "new_caledonia_noumea": {
-    "days": 15315,
-    "heatwave_days": 1676,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "california_monterey": {
-    "days": 15315,
-    "heatwave_days": 1736,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
    "reunion_west": {
     "days": 15315,
     "heatwave_days": 2020,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "hawaii_oahu_south": {
+   "new_caledonia_noumea": {
     "days": 15315,
-    "heatwave_days": 2722,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "hawaii_oahu_north": {
-    "days": 15315,
-    "heatwave_days": 2573,
-    "first": "1981-09-01",
-    "last": "2026-11-14"
-   },
-   "california_san_francisco": {
-    "days": 15315,
-    "heatwave_days": 2034,
+    "heatwave_days": 1676,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
@@ -18194,15 +19086,21 @@
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "california_santa_barbara": {
+   "california_humboldt": {
     "days": 15315,
-    "heatwave_days": 1790,
+    "heatwave_days": 1517,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "hawaii_kauai": {
+   "california_monterey": {
     "days": 15315,
-    "heatwave_days": 2493,
+    "heatwave_days": 1736,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "california_santa_barbara": {
+    "days": 15315,
+    "heatwave_days": 1790,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
@@ -18212,15 +19110,33 @@
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "california_san_diego": {
+   "hawaii_kauai": {
     "days": 15315,
-    "heatwave_days": 2141,
+    "heatwave_days": 2493,
     "first": "1981-09-01",
     "last": "2026-11-14"
    },
-   "california_humboldt": {
+   "california_san_francisco": {
     "days": 15315,
-    "heatwave_days": 1517,
+    "heatwave_days": 2034,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "hawaii_oahu_north": {
+    "days": 15315,
+    "heatwave_days": 2573,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "hawaii_oahu_south": {
+    "days": 15315,
+    "heatwave_days": 2722,
+    "first": "1981-09-01",
+    "last": "2026-11-14"
+   },
+   "california_san_diego": {
+    "days": 15315,
+    "heatwave_days": 2141,
     "first": "1981-09-01",
     "last": "2026-11-14"
    }
@@ -18709,24 +19625,24 @@
  "harbour": {
   "first": "1994-10-03",
   "last": "2025-04-28",
-  "animals": 97,
+  "animals": 98,
   "sharks": {
-   "months": 95,
-   "weeks_dirtier": 180,
-   "weeks_cleaner": 180,
-   "after_dirtier": 12.8,
-   "after_cleaner": 13.4,
+   "months": 97,
+   "weeks_dirtier": 182,
+   "weeks_cleaner": 182,
+   "after_dirtier": 13.4,
+   "after_cleaner": 14.0,
    "ratio": 0.96,
-   "p": 0.231
+   "p": 0.272
   },
   "hours": {
-   "months": 95,
-   "weeks_dirtier": 180,
-   "weeks_cleaner": 180,
-   "after_dirtier": 472.1,
-   "after_cleaner": 516.7,
+   "months": 97,
+   "weeks_dirtier": 182,
+   "weeks_cleaner": 182,
+   "after_dirtier": 473.0,
+   "after_cleaner": 517.6,
    "ratio": 0.91,
-   "p": 0.165
+   "p": 0.157
   },
   "hours_west": {
    "months": 43,
@@ -19313,16 +20229,16 @@
   }
  },
  "tagtemp": {
-  "sharks": 56,
-  "shark_days": 9508,
-  "readings_used": 58528,
-  "readings_left_out": 17491,
-  "left_out_pct": 23,
+  "sharks": 59,
+  "shark_days": 14354,
+  "readings_used": 86918,
+  "readings_left_out": 5498,
+  "left_out_pct": 6,
   "y0": 2010,
   "y1": 2024,
   "sydney": {
    "sharks": 24,
-   "shark_days": 3091,
+   "shark_days": 3095,
    "below19": 1,
    "coldest_day": 18.5,
    "median_length_cm": 275,
@@ -19338,8 +20254,8 @@
   },
   "clarence": {
    "sharks": 23,
-   "shark_days": 1938,
-   "below19": 257,
+   "shark_days": 1935,
+   "below19": 256,
    "coldest_day": 16.2,
    "median_length_cm": 180,
    "with_length": 20,
@@ -19348,7 +20264,7 @@
    "winter_median": 18.6,
    "sharks_in_winter": 7,
    "sharks_80_winter_days": 4,
-   "identical_records": 2,
+   "identical_records": 0,
    "y0": 2010,
    "y1": 2014
   },
@@ -19357,8 +20273,8 @@
     "sharks": 13,
     "with_winter_day": 8,
     "with_20_winter_days": 7,
-    "days": 3006,
-    "winter_days": 615
+    "days": 2998,
+    "winter_days": 612
    },
    "large": {
     "sharks": 15,
@@ -19370,44 +20286,78 @@
   }
  },
  "size": {
-  "sharks_with_length": 114,
+  "sharks_with_length": 118,
   "sharks_without_length": 18,
   "main": {
    "by_shark": {
     "small": {
-     "sharks": 14,
-     "winter_sharks": 9
+     "sharks": 15,
+     "winter_sharks": 10
     },
     "mid": {
-     "sharks": 11,
+     "sharks": 12,
      "winter_sharks": 7
     },
     "large": {
-     "sharks": 89,
+     "sharks": 91,
      "winter_sharks": 12
     }
    },
    "by_day": {
     "small": {
-     "days": 1862,
-     "winter_days": 387,
-     "winter_pct": 20.8
+     "days": 2756,
+     "winter_days": 487,
+     "winter_pct": 17.7
     },
     "mid": {
-     "days": 1790,
-     "winter_days": 236,
-     "winter_pct": 13.2
+     "days": 2645,
+     "winter_days": 294,
+     "winter_pct": 11.1
     },
     "large": {
-     "days": 14449,
-     "winter_days": 231,
-     "winter_pct": 1.6
+     "days": 17572,
+     "winter_days": 393,
+     "winter_pct": 2.2
     }
    },
-   "p": 0.00013
+   "p": 3.3e-05
   },
   "checks": {
    "gulf_curve": {
+    "by_shark": {
+     "small": {
+      "sharks": 15,
+      "winter_sharks": 10
+     },
+     "mid": {
+      "sharks": 12,
+      "winter_sharks": 7
+     },
+     "large": {
+      "sharks": 91,
+      "winter_sharks": 12
+     }
+    },
+    "by_day": {
+     "small": {
+      "days": 3323,
+      "winter_days": 537,
+      "winter_pct": 16.2
+     },
+     "mid": {
+      "days": 4062,
+      "winter_days": 450,
+      "winter_pct": 11.1
+     },
+     "large": {
+      "days": 15588,
+      "winter_days": 187,
+      "winter_pct": 1.2
+     }
+    },
+    "p": 3.3e-05
+   },
+   "first_two_years_no_curve": {
     "by_shark": {
      "small": {
       "sharks": 14,
@@ -19418,96 +20368,62 @@
       "winter_sharks": 7
      },
      "large": {
-      "sharks": 89,
-      "winter_sharks": 12
-     }
-    },
-    "by_day": {
-     "small": {
-      "days": 2273,
-      "winter_days": 435,
-      "winter_pct": 19.1
-     },
-     "mid": {
-      "days": 1906,
-      "winter_days": 268,
-      "winter_pct": 14.1
-     },
-     "large": {
-      "days": 13922,
-      "winter_days": 151,
-      "winter_pct": 1.1
-     }
-    },
-    "p": 0.00013
-   },
-   "first_two_years_no_curve": {
-    "by_shark": {
-     "small": {
-      "sharks": 13,
-      "winter_sharks": 8
-     },
-     "mid": {
-      "sharks": 11,
+      "sharks": 90,
       "winter_sharks": 7
-     },
-     "large": {
-      "sharks": 81,
-      "winter_sharks": 6
      }
     },
     "by_day": {
      "small": {
-      "days": 2426,
-      "winter_days": 465,
-      "winter_pct": 19.2
+      "days": 3731,
+      "winter_days": 595,
+      "winter_pct": 15.9
      },
      "mid": {
-      "days": 653,
-      "winter_days": 33,
-      "winter_pct": 5.1
+      "days": 740,
+      "winter_days": 40,
+      "winter_pct": 5.4
      },
      "large": {
-      "days": 5100,
-      "winter_days": 99,
-      "winter_pct": 1.9
+      "days": 5549,
+      "winter_days": 100,
+      "winter_pct": 1.8
      }
     },
-    "p": 2.5e-05
+    "p": 5.9e-06
    },
    "without_clarence": {
     "by_shark": {
      "small": {
-      "sharks": 6,
-      "winter_sharks": 4
+      "sharks": 15,
+      "winter_sharks": 10
      },
      "mid": {
-      "sharks": 11,
-      "winter_sharks": 5
+      "sharks": 12,
+      "winter_sharks": 6
      },
      "large": {
-      "sharks": 88,
+      "sharks": 90,
       "winter_sharks": 12
      }
     },
     "by_day": {
      "small": {
-      "days": 1,
-      "winter_days": 0,
-      "winter_pct": 0.0
+      "days": 1481,
+      "winter_days": 185,
+      "winter_pct": 12.5
      },
      "mid": {
-      "days": 473,
-      "winter_days": 26,
-      "winter_pct": 5.5
+      "days": 1706,
+      "winter_days": 109,
+      "winter_pct": 6.4
      },
      "large": {
-      "days": 14136,
-      "winter_days": 206,
-      "winter_pct": 1.5
+      "days": 17321,
+      "winter_days": 373,
+      "winter_pct": 2.2
      }
     },
-    "p": 0.0071
+    "p": 3.6e-05
    }
   },
   "aging": [
@@ -19516,58 +20432,58 @@
     "winters": [
      {
       "year": 2011,
-      "winter_days": 66,
+      "winter_days": 82,
       "est_cm": 103
      },
      {
       "year": 2012,
-      "winter_days": 23,
+      "winter_days": 24,
       "est_cm": 133
      }
     ],
-    "last_seen": "2012-09-05",
-    "est_cm_last": 137
+    "last_seen": "2012-10-31",
+    "est_cm_last": 142
    },
    {
     "tagged_cm": 88.0,
     "winters": [
      {
       "year": 2011,
-      "winter_days": 72,
+      "winter_days": 83,
       "est_cm": 108
      },
      {
       "year": 2012,
-      "winter_days": 35,
+      "winter_days": 36,
       "est_cm": 138
      }
     ],
-    "last_seen": "2012-11-01",
-    "est_cm_last": 146
+    "last_seen": "2013-01-21",
+    "est_cm_last": 152
    },
    {
     "tagged_cm": 91.0,
     "winters": [
      {
       "year": 2011,
-      "winter_days": 64,
+      "winter_days": 82,
       "est_cm": 111
      },
      {
       "year": 2012,
-      "winter_days": 22,
+      "winter_days": 23,
       "est_cm": 140
      }
     ],
-    "last_seen": "2012-09-05",
-    "est_cm_last": 144
+    "last_seen": "2012-10-31",
+    "est_cm_last": 148
    },
    {
     "tagged_cm": 101.0,
     "winters": [
      {
       "year": 2011,
-      "winter_days": 43,
+      "winter_days": 65,
       "est_cm": 123
      },
      {
@@ -19577,12 +20493,22 @@
      },
      {
       "year": 2013,
-      "winter_days": 48,
+      "winter_days": 49,
       "est_cm": 174
      },
      {
+      "year": 2014,
+      "winter_days": 20,
+      "est_cm": 194
+     },
+     {
+      "year": 2015,
+      "winter_days": 2,
+      "est_cm": 211
+     },
+     {
       "year": 2016,
-      "winter_days": 5,
+      "winter_days": 9,
       "est_cm": 226
      },
      {
@@ -19600,11 +20526,28 @@
     "est_cm_last": 261
    },
    {
+    "tagged_cm": 123.0,
+    "winters": [
+     {
+      "year": 2011,
+      "winter_days": 20,
+      "est_cm": 140
+     },
+     {
+      "year": 2012,
+      "winter_days": 1,
+      "est_cm": 165
+     }
+    ],
+    "last_seen": "2012-12-27",
+    "est_cm_last": 175
+   },
+   {
     "tagged_cm": 128.0,
     "winters": [
      {
       "year": 2011,
-      "winter_days": 48,
+      "winter_days": 65,
       "est_cm": 147
      },
      {
@@ -19616,6 +20559,16 @@
       "year": 2013,
       "winter_days": 53,
       "est_cm": 192
+     },
+     {
+      "year": 2014,
+      "winter_days": 68,
+      "est_cm": 209
+     },
+     {
+      "year": 2015,
+      "winter_days": 5,
+      "est_cm": 224
      },
      {
       "year": 2016,
@@ -19636,22 +20589,32 @@
     "winters": [
      {
       "year": 2011,
-      "winter_days": 39,
+      "winter_days": 56,
       "est_cm": 158
      },
      {
       "year": 2012,
-      "winter_days": 8,
+      "winter_days": 9,
       "est_cm": 180
      },
      {
       "year": 2013,
-      "winter_days": 35,
+      "winter_days": 42,
       "est_cm": 200
      },
      {
+      "year": 2014,
+      "winter_days": 19,
+      "est_cm": 216
+     },
+     {
+      "year": 2015,
+      "winter_days": 11,
+      "est_cm": 230
+     },
+     {
       "year": 2016,
-      "winter_days": 7,
+      "winter_days": 39,
       "est_cm": 242
      },
      {
@@ -19668,7 +20631,7 @@
     "winters": [
      {
       "year": 2011,
-      "winter_days": 16,
+      "winter_days": 25,
       "est_cm": 159
      },
      {
@@ -19678,8 +20641,13 @@
      },
      {
       "year": 2013,
-      "winter_days": 14,
+      "winter_days": 16,
       "est_cm": 201
+     },
+     {
+      "year": 2014,
+      "winter_days": 3,
+      "est_cm": 217
      }
     ],
     "last_seen": "2020-03-10",
@@ -19688,7 +20656,7 @@
   ],
   "sites": {
    "IMOS-ATF Coffs Harbour line": {
-    "large": 66,
+    "large": 69,
     "small": 3,
     "mid": 5
    },
@@ -19697,34 +20665,36 @@
     "mid": 1
    },
    "NSW DPIRD (Tagged shark listening stations)": {
-    "small": 2,
-    "large": 47,
-    "mid": 6
+    "small": 5,
+    "large": 56,
+    "mid": 8
    },
    "IMOS-ATF Bondi Line": {
-    "large": 54
+    "large": 56
    },
    "IMOS-ATF CTBAR": {
-    "large": 48
+    "large": 53
    },
    "Sydney Harbour": {
     "large": 47
    },
-   "NSW DPI VR4G (Shark listening Stations)": {
-    "small": 5,
-    "large": 27,
-    "mid": 5
-   },
    "IMOS-ATF Seal Rocks Line": {
-    "large": 30
+    "large": 37
+   },
+   "Clarence River Array": {
+    "small": 14,
+    "large": 8,
+    "mid": 8
    },
    "Clarence River": {
-    "large": 10,
+    "large": 9,
     "small": 13,
     "mid": 6
    },
-   "OAR (Sydney)": {
-    "large": 28
+   "NSW DPI Fish Aggregating Device": {
+    "large": 26,
+    "small": 1,
+    "mid": 1
    }
   }
  },

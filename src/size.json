@@ -1,42 +1,76 @@
 {
- "sharks_with_length": 114,
+ "sharks_with_length": 118,
  "sharks_without_length": 18,
  "main": {
   "by_shark": {
    "small": {
-    "sharks": 14,
-    "winter_sharks": 9
+    "sharks": 15,
+    "winter_sharks": 10
    },
    "mid": {
-    "sharks": 11,
+    "sharks": 12,
     "winter_sharks": 7
    },
    "large": {
-    "sharks": 89,
+    "sharks": 91,
     "winter_sharks": 12
    }
   },
   "by_day": {
    "small": {
-    "days": 1862,
-    "winter_days": 387,
-    "winter_pct": 20.8
+    "days": 2756,
+    "winter_days": 487,
+    "winter_pct": 17.7
    },
    "mid": {
-    "days": 1790,
-    "winter_days": 236,
-    "winter_pct": 13.2
+    "days": 2645,
+    "winter_days": 294,
+    "winter_pct": 11.1
    },
    "large": {
-    "days": 14449,
-    "winter_days": 231,
-    "winter_pct": 1.6
+    "days": 17572,
+    "winter_days": 393,
+    "winter_pct": 2.2
    }
   },
-  "p": 0.00013
+  "p": 3.3e-05
  },
  "checks": {
   "gulf_curve": {
+   "by_shark": {
+    "small": {
+     "sharks": 15,
+     "winter_sharks": 10
+    },
+    "mid": {
+     "sharks": 12,
+     "winter_sharks": 7
+    },
+    "large": {
+     "sharks": 91,
+     "winter_sharks": 12
+    }
+   },
+   "by_day": {
+    "small": {
+     "days": 3323,
+     "winter_days": 537,
+     "winter_pct": 16.2
+    },
+    "mid": {
+     "days": 4062,
+     "winter_days": 450,
+     "winter_pct": 11.1
+    },
+    "large": {
+     "days": 15588,
+     "winter_days": 187,
+     "winter_pct": 1.2
+    }
+   },
+   "p": 3.3e-05
+  },
+  "first_two_years_no_curve": {
    "by_shark": {
     "small": {
      "sharks": 14,
@@ -47,96 +81,62 @@
      "winter_sharks": 7
     },
     "large": {
-     "sharks": 89,
-     "winter_sharks": 12
-    }
-   },
-   "by_day": {
-    "small": {
-     "days": 2273,
-     "winter_days": 435,
-     "winter_pct": 19.1
-    },
-    "mid": {
-     "days": 1906,
-     "winter_days": 268,
-     "winter_pct": 14.1
-    },
-    "large": {
-     "days": 13922,
-     "winter_days": 151,
-     "winter_pct": 1.1
-    }
-   },
-   "p": 0.00013
-  },
-  "first_two_years_no_curve": {
-   "by_shark": {
-    "small": {
-     "sharks": 13,
-     "winter_sharks": 8
-    },
-    "mid": {
-     "sharks": 11,
+     "sharks": 90,
      "winter_sharks": 7
-    },
-    "large": {
-     "sharks": 81,
-     "winter_sharks": 6
     }
    },
    "by_day": {
     "small": {
-     "days": 2426,
-     "winter_days": 465,
-     "winter_pct": 19.2
+     "days": 3731,
+     "winter_days": 595,
+     "winter_pct": 15.9
     },
     "mid": {
-     "days": 653,
-     "winter_days": 33,
-     "winter_pct": 5.1
+     "days": 740,
+     "winter_days": 40,
+     "winter_pct": 5.4
     },
     "large": {
-     "days": 5100,
-     "winter_days": 99,
-     "winter_pct": 1.9
+     "days": 5549,
+     "winter_days": 100,
+     "winter_pct": 1.8
     }
    },
-   "p": 2.5e-05
+   "p": 5.9e-06
   },
   "without_clarence": {
    "by_shark": {
     "small": {
-     "sharks": 6,
-     "winter_sharks": 4
+     "sharks": 15,
+     "winter_sharks": 10
     },
     "mid": {
-     "sharks": 11,
-     "winter_sharks": 5
+     "sharks": 12,
+     "winter_sharks": 6
     },
     "large": {
-     "sharks": 88,
+     "sharks": 90,
      "winter_sharks": 12
     }
    },
    "by_day": {
     "small": {
-     "days": 1,
-     "winter_days": 0,
-     "winter_pct": 0.0
+     "days": 1481,
+     "winter_days": 185,
+     "winter_pct": 12.5
     },
     "mid": {
-     "days": 473,
-     "winter_days": 26,
-     "winter_pct": 5.5
+     "days": 1706,
+     "winter_days": 109,
+     "winter_pct": 6.4
     },
     "large": {
-     "days": 14136,
-     "winter_days": 206,
-     "winter_pct": 1.5
+     "days": 17321,
+     "winter_days": 373,
+     "winter_pct": 2.2
     }
    },
-   "p": 0.0071
+   "p": 3.6e-05
   }
  },
  "aging": [
@@ -145,58 +145,58 @@
    "winters": [
     {
      "year": 2011,
-     "winter_days": 66,
+     "winter_days": 82,
      "est_cm": 103
     },
     {
      "year": 2012,
-     "winter_days": 23,
+     "winter_days": 24,
      "est_cm": 133
     }
    ],
-   "last_seen": "2012-09-05",
-   "est_cm_last": 137
+   "last_seen": "2012-10-31",
+   "est_cm_last": 142
   },
   {
    "tagged_cm": 88.0,
    "winters": [
     {
      "year": 2011,
-     "winter_days": 72,
+     "winter_days": 83,
      "est_cm": 108
     },
     {
      "year": 2012,
-     "winter_days": 35,
+     "winter_days": 36,
      "est_cm": 138
     }
    ],
-   "last_seen": "2012-11-01",
-   "est_cm_last": 146
+   "last_seen": "2013-01-21",
+   "est_cm_last": 152
   },
   {
    "tagged_cm": 91.0,
    "winters": [
     {
      "year": 2011,
-     "winter_days": 64,
+     "winter_days": 82,
      "est_cm": 111
     },
     {
      "year": 2012,
-     "winter_days": 22,
+     "winter_days": 23,
      "est_cm": 140
     }
    ],
-   "last_seen": "2012-09-05",
-   "est_cm_last": 144
+   "last_seen": "2012-10-31",
+   "est_cm_last": 148
   },
   {
    "tagged_cm": 101.0,
    "winters": [
     {
      "year": 2011,
-     "winter_days": 43,
+     "winter_days": 65,
      "est_cm": 123
     },
     {
@@ -206,12 +206,22 @@
     },
     {
      "year": 2013,
-     "winter_days": 48,
+     "winter_days": 49,
      "est_cm": 174
     },
     {
+     "year": 2014,
+     "winter_days": 20,
+     "est_cm": 194
+    },
+    {
+     "year": 2015,
+     "winter_days": 2,
+     "est_cm": 211
+    },
+    {
      "year": 2016,
-     "winter_days": 5,
+     "winter_days": 9,
      "est_cm": 226
     },
     {
@@ -229,11 +239,28 @@
    "est_cm_last": 261
   },
   {
+   "tagged_cm": 123.0,
+   "winters": [
+    {
+     "year": 2011,
+     "winter_days": 20,
+     "est_cm": 140
+    },
+    {
+     "year": 2012,
+     "winter_days": 1,
+     "est_cm": 165
+    }
+   ],
+   "last_seen": "2012-12-27",
+   "est_cm_last": 175
+  },
+  {
    "tagged_cm": 128.0,
    "winters": [
     {
      "year": 2011,
-     "winter_days": 48,
+     "winter_days": 65,
      "est_cm": 147
     },
     {
@@ -245,6 +272,16 @@
      "year": 2013,
      "winter_days": 53,
      "est_cm": 192
+    },
+    {
+     "year": 2014,
+     "winter_days": 68,
+     "est_cm": 209
+    },
+    {
+     "year": 2015,
+     "winter_days": 5,
+     "est_cm": 224
     },
     {
      "year": 2016,
@@ -265,22 +302,32 @@
    "winters": [
     {
      "year": 2011,
-     "winter_days": 39,
+     "winter_days": 56,
      "est_cm": 158
     },
     {
      "year": 2012,
-     "winter_days": 8,
+     "winter_days": 9,
      "est_cm": 180
     },
     {
      "year": 2013,
-     "winter_days": 35,
+     "winter_days": 42,
      "est_cm": 200
     },
     {
+     "year": 2014,
+     "winter_days": 19,
+     "est_cm": 216
+    },
+    {
+     "year": 2015,
+     "winter_days": 11,
+     "est_cm": 230
+    },
+    {
      "year": 2016,
-     "winter_days": 7,
+     "winter_days": 39,
      "est_cm": 242
     },
     {
@@ -297,7 +344,7 @@
    "winters": [
     {
      "year": 2011,
-     "winter_days": 16,
+     "winter_days": 25,
      "est_cm": 159
     },
     {
@@ -307,8 +354,13 @@
     },
     {
      "year": 2013,
-     "winter_days": 14,
+     "winter_days": 16,
      "est_cm": 201
+    },
+    {
+     "year": 2014,
+     "winter_days": 3,
+     "est_cm": 217
     }
    ],
    "last_seen": "2020-03-10",
@@ -317,7 +369,7 @@
  ],
  "sites": {
   "IMOS-ATF Coffs Harbour line": {
-   "large": 66,
+   "large": 69,
    "small": 3,
    "mid": 5
   },
@@ -326,34 +378,36 @@
    "mid": 1
   },
   "NSW DPIRD (Tagged shark listening stations)": {
-   "small": 2,
-   "large": 47,
-   "mid": 6
+   "small": 5,
+   "large": 56,
+   "mid": 8
   },
   "IMOS-ATF Bondi Line": {
-   "large": 54
+   "large": 56
   },
   "IMOS-ATF CTBAR": {
-   "large": 48
+   "large": 53
   },
   "Sydney Harbour": {
    "large": 47
   },
-  "NSW DPI VR4G (Shark listening Stations)": {
-   "small": 5,
-   "large": 27,
-   "mid": 5
-  },
   "IMOS-ATF Seal Rocks Line": {
-   "large": 30
+   "large": 37
+  },
+  "Clarence River Array": {
+   "small": 14,
+   "large": 8,
+   "mid": 8
   },
   "Clarence River": {
-   "large": 10,
+   "large": 9,
    "small": 13,
    "mid": 6
   },
-  "OAR (Sydney)": {
-   "large": 28
+  "NSW DPI Fish Aggregating Device": {
+   "large": 26,
+   "small": 1,
+   "mid": 1
   }
  }
 }

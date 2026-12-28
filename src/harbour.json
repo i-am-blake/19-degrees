@@ -1,24 +1,24 @@
 {
  "first": "1994-10-03",
  "last": "2025-04-28",
- "animals": 97,
+ "animals": 98,
  "sharks": {
-  "months": 95,
-  "weeks_dirtier": 180,
-  "weeks_cleaner": 180,
-  "after_dirtier": 12.8,
-  "after_cleaner": 13.4,
+  "months": 97,
+  "weeks_dirtier": 182,
+  "weeks_cleaner": 182,
+  "after_dirtier": 13.4,
+  "after_cleaner": 14.0,
   "ratio": 0.96,
-  "p": 0.231
+  "p": 0.272
  },
  "hours": {
-  "months": 95,
-  "weeks_dirtier": 180,
-  "weeks_cleaner": 180,
-  "after_dirtier": 472.1,
-  "after_cleaner": 516.7,
+  "months": 97,
+  "weeks_dirtier": 182,
+  "weeks_cleaner": 182,
+  "after_dirtier": 473.0,
+  "after_cleaner": 517.6,
   "ratio": 0.91,
-  "p": 0.165
+  "p": 0.157
  },
  "hours_west": {
   "months": 43,
