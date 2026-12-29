@@ -428,6 +428,22 @@ def canalC35(D):
             f'the Logan and the Sunshine Coast rivers) picked up a tagged bull shark in {b["pct"]}% of the {b["months"]} months they were in the water, and stations in natural estuaries on the same coast '
             f'(the Clarence, Kalang-Bellinger, Shoalhaven and Wallis Lake) in {n["pct"]}% of {n["months"]} ({pf(c["p"])}). Which estuary counts as built-up was set by hand, and the months '
             f'a station was in the water are known only from stations that heard a tagged animal. ({A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}, CC BY 4.0.)')
+def droneC50(D):
+    d = D["drones"]; P = {p["key"]: p for p in d["periods"]}; s = d["summer_2024_25"]
+    per = lambda p: p["sharks"] / p["flights"] * 1000
+    hrs = lambda p: p["sharks"] / (p["hours"] if p.get("hours") else p["flights"] * p["mins_per_flight"] / 60) * 1000
+    a, b = P["2023-24"], P["2024-25"]; early = max(per(P["2017-21"]), per(a)); late = min(per(P[k]) for k in ("2024-25", "2025-26", "2026-07-08"))
+    lead = ("First look: more sharks per flight since 2024–25, but the figures are not like for like. " if late > 1.5 * early else
+            "First look: no clear change in sharks per flight, and the figures are not like for like. ")
+    rates = ", ".join(f'{per(p):.0f} in {p["long"]}' for p in d["periods"][1:-1])
+    return (lead + f'From published totals, drones off New South Wales saw about {per(P["2017-21"]):.0f} sharks per 1,000 flights in {P["2017-21"]["long"]}, {rates} and '
+            f'{per(d["periods"][-1]):.0f} in {d["periods"][-1]["long"]}. Between {a["label"]} and {b["label"]}, flights rose from about {a["flights"]:,} to about {b["flights"]:,} while sharks seen rose from '
+            f'{a["sharks"]:,} to {b["sharks"]:,}, so more flights alone do not explain that step. Per 1,000 flying hours, where hours or flight length were given: about {hrs(P["2017-21"]):.0f} in 2017–2021, '
+            f'{hrs(a):.0f} in {a["label"]}, {hrs(s):.0f} in the summer of 2024–25 and {hrs(P["2026-07-08"]):.0f} in July and August 2026. '
+            f'What these can\'t show: each total comes from an announcement with its own dates, beaches and counting rule ({a["label"]} is {a["sharks"]} sharks in one and '
+            f'{d["second_count_2023_24"]} sightings in another); the same shark can be counted more than once; and drones, cameras and spotting software have changed. '
+            f'Of {s["sharks"]} sharks seen in the summer of 2024–25, {s["unknown"]} were not identified to species. ('
+            + " · ".join(A(p["url"], p["src"]) for p in d["periods"]) + " · " + A(s["url"], s["src"]) + ".)")
 def ninoC49(D):
     e = D["enso"]; c = e["white_nsw"]; a, s, r, b, now = c["nino"], c["strong"], c["rest"], c["bull"]["nino"], c["now"]
     my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
@@ -500,7 +516,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
          "sstC45": (sstC45, ("freetests",)), "natC32": (natC32, ("freetests",)), "landC33": (landC33, ("freetests",)),
-         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",)), "ninoC49": (ninoC49, ("enso",))}
+         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",)), "ninoC49": (ninoC49, ("enso",)), "droneC50": (droneC50, ("drones",))}
 
 def hawaiiC6(D):
     h = D["hawaii"]
@@ -606,6 +622,7 @@ QUESTION = {
  "c42": "Is the whole ocean moving south, not just sharks?", "c43": "Do bull sharks stay in rivers through winter?",
  "c6": "How long after rain should you stay out?", "c28": "After rain, is it bull sharks or tiger sharks?",
  "c48": "Do sharks move before a storm arrives?", "c49": "Does El Niño bring more white shark bites off NSW?",
+ "c50": "Are drones seeing more sharks, or just flying more?",
  "c7": "Do strong-current years bring more bites?", "c26": "Can a climate outlook warn a season ahead?",
  "c32": "Is the longer season here to stay?", "c33": "Does what's upstream change what's at the river mouth?",
  "c8": "When are tiger sharks near turtle beaches?", "c17": "Should we watch where the baitfish go?",

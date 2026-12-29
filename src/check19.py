@@ -296,6 +296,21 @@ if "storm" in D:
         _ta = _st["cyclones"]["tags_all"]
         for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) cases, each one species at one area\), tagged sharks of all species were heard at (\d\.\d\d) times"):
             check("C48 cyclones", (int(m.group(1)), int(m.group(2)), m.group(3)), (_st["cyclones"]["km"], _ta["events"], f'{_ta["before"]["ratio"]:.2f}'))
+# C50: sharks per drone flight (first look). Rates are recomputed from drones.json as it sits in the page data.
+if "drones" in D:
+    _dp = {p["key"]: p for p in D["drones"]["periods"]}; _per = lambda p: f'{p["sharks"] / p["flights"] * 1000:.0f}'
+    for m in find("C50 per flight", r"saw about (\d+) sharks per 1,000 flights in research flights at 42 beaches from 2017 to 2021, (\d+) in 2023–24, (\d+) in 2024–25, (\d+) in 2025–26 and (\d+) in July and August 2026"):
+        check("C50 per flight", m.groups(), tuple(_per(_dp[k]) for k in ("2017-21", "2023-24", "2024-25", "2025-26", "2026-07-08")))
+    for m in find("C50 step", r"flights rose from about ([\d,]+) to about ([\d,]+) while sharks seen rose from ([\d,]+) to ([\d,]+)"):
+        check("C50 step", tuple(int(x.replace(",", "")) for x in m.groups()), (_dp["2023-24"]["flights"], _dp["2024-25"]["flights"], _dp["2023-24"]["sharks"], _dp["2024-25"]["sharks"]))
+    _s = D["drones"]["summer_2024_25"]; _h = lambda sh, hr: f"{sh / hr * 1000:.0f}"
+    for m in find("C50 per hour", r"about (\d+) in 2017–2021, (\d+) in 2023–24, (\d+) in the summer of 2024–25 and (\d+) in July and August 2026"):
+        check("C50 per hour", m.groups(), (_h(_dp["2017-21"]["sharks"], _dp["2017-21"]["flights"] * _dp["2017-21"]["mins_per_flight"] / 60), _h(_dp["2023-24"]["sharks"], _dp["2023-24"]["hours"]),
+                                           _h(_s["sharks"], _s["hours"]), _h(_dp["2026-07-08"]["sharks"], _dp["2026-07-08"]["hours"])))
+    for m in find("C50 summer species", r"Of (\d+) sharks seen in the summer of 2024–25, (\d+) were not identified to species"):
+        check("C50 summer species", (int(m.group(1)), int(m.group(2)), _s["bull"] + _s["white"] + _s["unknown"]), (_s["sharks"], _s["unknown"], _s["sharks"]))
+    for m in find("C50 research flights on the card", r"(\d+) sharks in ([\d,]+) flights, most of them whaler sharks"):
+        check("C50 research flights on the card", (int(m.group(1)), int(m.group(2).replace(",", ""))), (_dp["2017-21"]["sharks"], _dp["2017-21"]["flights"]))
 # C49: El Niño and NSW white shark bites (first look). The bite count is recounted from the database; the rest is held to the page data.
 _w = D.get("enso", {}).get("white_nsw")
 if _w:

@@ -1,0 +1,64 @@
+{
+ "_about": "Published totals of NSW shark-surveillance drone flights and sharks seen, each from the paper or announcement named. They are not like for like: dates, beaches and counting rules differ. Used by claim C50 (results19.py); add a period here when a new total is published.",
+ "periods": [
+  {
+   "key": "2017-21",
+   "label": "2017–2021",
+   "long": "research flights at 42 beaches from 2017 to 2021",
+   "flights": 36384,
+   "sharks": 281,
+   "mins_per_flight": 16.6,
+   "src": "Monteforte et al. 2022",
+   "url": "https://doi.org/10.3390/biology11101456"
+  },
+  {
+   "key": "2023-24",
+   "label": "2023–24",
+   "long": "2023–24",
+   "flights": 36000,
+   "sharks": 362,
+   "hours": 10000,
+   "src": "NSW Government, August 2024",
+   "url": "https://www.nsw.gov.au/media-releases/summer-shark-management-approach-for-central-coast"
+  },
+  {
+   "key": "2024-25",
+   "label": "2024–25",
+   "long": "2024–25",
+   "flights": 38000,
+   "sharks": 1019,
+   "src": "Surf Life Saving NSW figures reported by the Port Macquarie News, 2025",
+   "url": "https://www.portnews.com.au/story/9068268/surge-in-shark-sightings-across-nsw-what-drone-data-reveals/"
+  },
+  {
+   "key": "2025-26",
+   "label": "2025–26",
+   "long": "2025–26",
+   "flights": 100000,
+   "sharks": 2000,
+   "src": "Surf Life Saving NSW, August 2026",
+   "url": "https://www.surflifesaving.com.au/news/25000-flights-mark-first-month-of-enhanced-drone-shark-program/"
+  },
+  {
+   "key": "2026-07-08",
+   "label": "July and August 2026",
+   "long": "July and August 2026",
+   "flights": 49000,
+   "sharks": 1225,
+   "hours": 16150,
+   "src": "NSW Government, September 2026",
+   "url": "https://www.nsw.gov.au/ministerial-releases/new-shark-surveillance-drone-tech"
+  }
+ ],
+ "summer_2024_25": {
+  "flights": 18027,
+  "hours": 4897,
+  "sharks": 815,
+  "bull": 41,
+  "white": 45,
+  "unknown": 729,
+  "src": "NSW Government, December 2025",
+  "url": "https://www.nsw.gov.au/ministerial-releases/minns-government-announces-25-million-boost-to-summer-beach-safety-immediate-extra-shark-surveillance-drones"
+ },
+ "second_count_2023_24": 453
+}

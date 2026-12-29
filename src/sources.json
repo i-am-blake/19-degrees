@@ -448,6 +448,20 @@
      "from": "NOAA Fisheries",
      "used_for": "Questions: Cape Cod",
      "license": "Public domain (US Government work)"
+    },
+    {
+     "name": "Drone shark counts off NSW beaches, 2017–2021",
+     "url": "https://doi.org/10.3390/biology11101456",
+     "from": "Monteforte, Butcher, Morris and Kelaher 2022, Biology 11(10):1456",
+     "used_for": "Sharks seen per research flight, claim C50",
+     "license": "CC BY 4.0"
+    },
+    {
+     "name": "NSW drone flight and sighting totals, 2023–24 to 2026",
+     "url": "https://www.nsw.gov.au/ministerial-releases/new-shark-surveillance-drone-tech",
+     "from": "NSW Government media releases (August 2024, December 2025, September 2026) and Surf Life Saving NSW (August 2026; 2024–25 totals as reported by the Port Macquarie News). The totals this site uses, each with its link, are in src/drones.json",
+     "used_for": "Sharks seen per flight and per flying hour, claim C50",
+     "license": "No licence stated; only the published totals and rates derived by this site are shown, cited to each announcement"
     }
    ]
   },
