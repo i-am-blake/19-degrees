@@ -1,0 +1,49 @@
+name: Fetch beach attendance
+# For the People claims. Downloads Townsville City Council's open lifeguard counts of people at its patrolled beaches,
+# lagoons and water park (CC BY 4.0, from data.gov.au) and adds the file to the 'ocean-data' branch without touching
+# the other files there. One request a month. Run by hand with "staging" set, it saves to the separate
+# 'attendance-staging' branch instead, so the file can be looked at before the site uses it.
+on:
+  schedule:
+    - cron: "41 10 6 * *"   # 6th of each month, 10:41 UTC
+  workflow_dispatch:
+    inputs:
+      staging:
+        description: "Save to attendance-staging instead of ocean-data"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  attendance:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: Download
+        run: |
+          mkdir -p out
+          curl -sSfL --retry 2 -m 180 -A "19-degrees.org open-data fetch, once a month" -o out/townsville_beaches_lagoons.xlsx \
+            "https://data.gov.au/data/dataset/c5dfb6de-61e1-4dca-be17-b37e33b32397/resource/cbb655d4-84c9-453a-a50c-6ab26aaa174c/download/townsville-beaches-and-lagoons.xlsx"
+          printf "Townsville Beaches and Lagoons: counts of people using Townsville's patrolled beaches, lagoons and water park, from Townsville City Council Lifeguard Service patrol statistics, CC BY 4.0. Source: https://data.gov.au/data/dataset/townsville-beaches-and-lagoons Retrieved %s.\n" "$(date -u +%Y-%m-%d)" > out/README_attendance.txt
+          pip -q install openpyxl
+          python3 - <<'PY'
+          import openpyxl
+          wb = openpyxl.load_workbook("out/townsville_beaches_lagoons.xlsx", read_only=True, data_only=True)
+          for ws in wb.worksheets:
+              print("sheet:", ws.title, ws.max_row, "rows", ws.max_column, "columns")
+              for i, r in enumerate(ws.iter_rows(values_only=True)):
+                  if i < 6: print("  ", [str(c)[:22] for c in r[:14]])
+          PY
+          ls -l out
+      - name: Save
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if [ -n "${{ inputs.staging }}" ]; then
+            cd out && git init -q && git checkout -q -b attendance-staging && git add -A
+            git -c user.name="github-actions[bot]" -c user.email="41898900+github-actions[bot]@users.noreply.github.com" commit -qm "Beach attendance for review, $(date -u +%Y-%m-%d)"
+            git push -qf "$U" HEAD:attendance-staging
+          else
+            git clone -q --depth 1 --branch ocean-data "$U" br
+            cp out/* br/; cd br; git add -A
+            git -c user.name="github-actions[bot]" -c user.email="41898900+github-actions[bot]@users.noreply.github.com" commit -qm "Beach attendance, $(date -u +%Y-%m-%d)" || exit 0
+            git push -q "$U" HEAD:ocean-data
+          fi
