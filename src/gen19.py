@@ -279,7 +279,7 @@ for c in ordered:
             + f'  <div class="claimbody">{h5_to_h2(relink(c["body"]))}</div>\n'
             + trail(c)
             + '  <h2>Help test it</h2>\n  <p>Every claim says in advance what would support it and what would rule it out. Have data, a method or a result? '
-            + f'<a href="/#contact">Get in touch</a>; whoever tests a claim is credited here and on the <a href="/research#{c["id"]}">Research page</a>. How grades work: <a href="/research#h-agenda">the grade key</a>.</p>\n'
+            + f'<a href="/#contact">Get in touch</a>. Think the result is wrong? <a href="https://github.com/i-am-blake/19-degrees/issues/new?template=challenge-result.yml&amp;title=Challenge%3A+{c["label"]}" target="_blank" rel="noopener">Challenge it in public on GitHub</a>. Whoever tests or corrects a claim is credited here and on the <a href="/research#{c["id"]}">Research page</a>. How grades work: <a href="/research#h-agenda">the grade key</a>.</p>\n'
             + shell19.share_row(f'claims/{c["id"]}', f'Claim {c["label"]} on 19 Degrees, graded "{c["grade"]}": {c["title"]}', "Share this claim")
             + f'  <p class="foot" style="margin-top:28px">{nav}</p>\n')
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f'{c["label"]}: {c["title"]}', "dateModified": BUILT, "publisher": ORG,

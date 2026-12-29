@@ -246,7 +246,7 @@ about_body = FUND_CSS + f"""  <p class="lead">19 Degrees is an independent, open
   <h2>What it can and can't tell you</h2>
   <p>Most results here come from records of bites, catches and tagged sharks. They show when and where sharks and people have met, not the risk to one swimmer on one day. The site is general information, not safety advice, and it takes no side on nets, drumlines or other contested measures. See the <a href="/legal">terms</a>.</p>
   <h2>Corrections and challenges</h2>
-  <p>Think a result is wrong? Send the claim number and what you found through the <a href="{CONTACT}">contact form</a>. Corrections are credited by name, and every change to a result or a grade is recorded, with the reason, on the <a href="/changes">changes page</a>.</p>
+  <p>Think a result is wrong? <a href="https://github.com/i-am-blake/19-degrees/issues/new?template=challenge-result.yml" target="_blank" rel="noopener">Open a challenge on GitHub</a>, where anyone can read it and the reply, or send the claim number and what you found through the <a href="{CONTACT}">contact form</a>. Corrections are credited by name, and every change to a result or a grade is recorded, with the reason, on the <a href="/changes">changes page</a>.</p>
   <h2>Open by default</h2>
   <p>The <a href="/open-data">data</a>, the <a href="https://github.com/i-am-blake/19-degrees">code</a> and the <a href="/sources">sources</a> are public. Code is under Apache 2.0 and text and charts under CC BY 4.0; each source keeps its own license.</p>
 """

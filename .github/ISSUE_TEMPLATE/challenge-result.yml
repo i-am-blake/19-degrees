@@ -1,0 +1,47 @@
+name: Challenge a result
+description: Think a result, a grade or a method on 19 Degrees is wrong? Say which claim and what you found.
+title: "Challenge: "
+labels: ["challenge"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Challenges are welcome and are credited by name. Every change to a result or a grade is recorded, with the reason, on the [changes page](https://19-degrees.org/changes).
+
+        **Please don't post names, contact details or anything that could identify a person who was bitten.** For anything you'd rather not discuss in public, use the [contact form](https://19-degrees.org/#contact).
+  - type: input
+    id: claim
+    attributes:
+      label: Which claim?
+      description: The claim number, for example C16, or the page address.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you challenging?
+      options:
+        - The result (the numbers)
+        - The grade or label
+        - The method
+        - The data or a source
+        - The wording
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: What did you find?
+      description: What you think is wrong, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: Data and method
+      description: The data you used and how others can get it, and your steps or code. Links are fine.
+  - type: input
+    id: credit
+    attributes:
+      label: How should you be credited?
+      description: Your name and affiliation as you'd like them shown, or "no credit".

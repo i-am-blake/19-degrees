@@ -74,8 +74,10 @@ def write(doc, out):
         if keep == "research":  # each claim card's buttons: test it (contact form), or open the claim's own page (/claims/c16, built by gen19.py)
             def acts(m):
                 if "</article>" in m.group(1): sys.exit("claim card without a button: " + m.group(2))
+                waiting = re.search(r'data-status="(open|nt)"', m.group(1)[:120])
                 return (m.group(1) + '<div class="cacts">' + m.group(3)
-                        + f'<a class="ghbtn cfull" href="/claims/{m.group(2)}">View full summary</a></div>')
+                        + f'<a class="ghbtn cfull" href="/claims/{m.group(2)}">View full summary</a>'
+                        + f'<a class="cchal" href="https://github.com/i-am-blake/19-degrees/issues/new?template=challenge-result.yml&amp;title=Challenge%3A+{m.group(2).upper()}" target="_blank" rel="noopener">Challenge this {"claim" if waiting else "result"}</a></div>')
             d, k = re.subn(r'(<article class="claim" id="(c\d+)".*?)(<button type="button" class="ctabtn".*?</button>)', acts, d, flags=re.S)
             if k != len(re.findall(r'<article class="claim" id="c\d+"', d)): sys.exit("not every claim card got its buttons")
         if keep == "home":  # the most common questions people search, answered (answers19.py)
