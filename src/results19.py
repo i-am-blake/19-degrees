@@ -623,7 +623,7 @@ QUESTION = {
  "c6": "How long after rain should you stay out?", "c28": "After rain, is it bull sharks or tiger sharks?",
  "c48": "Do sharks move before a storm arrives?", "c49": "Does El Niño bring more white shark bites off NSW?",
  "c50": "Are drones seeing more sharks, or just flying more?",
- "c7": "Do strong-current years bring more bites?", "c26": "Can a climate outlook warn a season ahead?",
+ "c7": "Do strong-current years bring more bites?", "c26": "Do positive-dipole years bring more bites?",
  "c32": "Is the longer season here to stay?", "c33": "Does what's upstream change what's at the river mouth?",
  "c8": "When are tiger sharks near turtle beaches?", "c17": "Should we watch where the baitfish go?",
  "c18": "Are bites rising, or just crowds?", "c19": "Do heatwaves bring sharks and people together?",
@@ -647,3 +647,30 @@ def decisions(html):
         return a.replace("</h4>", f'</h4><span class="cfor"><b>Helps answer:</b> {html_escape(QUESTION[cid])}</span>', 1)
     return re.sub(r'<article class="claim" id="(c\d+)"[\s\S]*?</article>', one, html)
 from html import escape as html_escape
+
+# Larger studies: claims that test one question together. The cards stay in their groups; each one names its study,
+# and the Research page lists every study with its claims and their current grades.
+STUDIES = {"climate": dict(title="Can a climate outlook warn of a shark season ahead?", short="Climate outlook",
+    intro="El Niño, La Niña and the Indian Ocean Dipole can be forecast months ahead. If they moved bites or the warm season, shark advice could be set before summer. Four claims test that, two on each side of the country.",
+    claims=[("c49", "El Niño and white shark bites off New South Wales"), ("c7", "La Niña, the warm current and bull shark bites off Western Australia"),
+            ("c26", "The Indian Ocean Dipole and bites off Western Australia"), ("c32", "El Niño, La Niña and Sydney's extra warm months")])}
+def _and(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+def studies(html, D):
+    """Fill the studies panel, and add each study's name to its claims' cards (on the face and as the first row inside)."""
+    panel = ""
+    for sid, s in STUDIES.items():
+        ids = [c for c, _ in s["claims"]]; rows = ""
+        for cid, label in s["claims"]:
+            try: st, lab = G.grade(cid, D); chip = f'<span class="{G.css(st, lab)}">{G.show(lab)}</span>'
+            except (KeyError, TypeError): chip = ""
+            rows += f'<li><a href="#{cid}"><span class="cid">{cid.upper()}</span><span class="st-t">{html_escape(label)}</span>{chip}</a></li>'
+        panel += (f'<article class="study" id="study-{sid}"><div class="kicker">Study · {len(ids)} claims</div><h4>{html_escape(s["title"])}</h4>'
+                  f'<p>{html_escape(s["intro"])}</p><ul>{rows}</ul></article>')
+        for cid in ids:
+            others = _and([f'<a href="#{o}">{o.upper()}</a>' for o in ids if o != cid]); plain = _and([o.upper() for o in ids if o != cid])
+            def one(m, cid=cid, others=others, plain=plain, sid=sid, s=s):
+                a = m.group(0)
+                a = a.replace('</span><span class="cmore"', f'<br><b>Study:</b> {html_escape(s["short"])}, with {plain}</span><span class="cmore"', 1) if 'class="cfor"' in a else a
+                return a.replace('<dl class="cdl">', f'<dl class="cdl"><dt>Study</dt><dd><a href="#study-{sid}">{html_escape(s["title"])}</a> Tested together with {others}.</dd>', 1)
+            html = re.sub(rf'<article class="claim" id="{cid}"[\s\S]*?</article>', one, html, count=1)
+    return re.sub(r'(<div id="studies" class="studies">).*?(</div>)', lambda m: m.group(1) + panel + m.group(2), html, count=1, flags=re.S)

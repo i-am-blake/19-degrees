@@ -296,6 +296,15 @@ if "storm" in D:
         _ta = _st["cyclones"]["tags_all"]
         for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) cases, each one species at one area\), tagged sharks of all species were heard at (\d\.\d\d) times"):
             check("C48 cyclones", (int(m.group(1)), int(m.group(2)), m.group(3)), (_st["cyclones"]["km"], _ta["events"], f'{_ta["before"]["ratio"]:.2f}'))
+# Studies: the panel lists every member with its grade, and every member card names its study
+import results19 as _R19
+for _sid, _s in _R19.STUDIES.items():
+    _pm = re.search(rf'<article class="study" id="study-{_sid}">(.*?)</article>', page, re.S)
+    check(f"study {_sid}: panel on the page", bool(_pm), True)
+    for _cid, _ in _s["claims"]:
+        _cm = re.search(rf'<article class="claim" id="{_cid}"[\s\S]*?</article>', page)
+        check(f"study {_sid}: {_cid} is listed in the panel with its grade", bool(_pm and re.search(rf'href="#{_cid}">.*?class="cstat', _pm.group(1), re.S)), True)
+        check(f"study {_sid}: {_cid} names its study", bool(_cm and f'href="#study-{_sid}"' in _cm.group(0) and "<b>Study:</b>" in _cm.group(0)), True)
 # C50: sharks per drone flight (first look). Rates are recomputed from drones.json as it sits in the page data.
 if "drones" in D:
     _dp = {p["key"]: p for p in D["drones"]["periods"]}; _per = lambda p: f'{p["sharks"] / p["flights"] * 1000:.0f}'
