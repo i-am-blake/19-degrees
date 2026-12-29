@@ -71,6 +71,15 @@ dl{{display:grid;grid-template-columns:170px 1fr;gap:6px 14px}}dt{{font-weight:6
 </div></body></html>""")
 # data dictionary: one row per column in every CSV
 DICT = [
+ ("coast-month.csv","coast / state","Stretch of coast (17 in all, listed in src/regions.py) and its state or territory"),
+ ("coast-month.csv","year / month","Calendar year and month (1 to 12), from 1900"),
+ ("coast-month.csv","sea_temp_c","HadISST monthly sea surface temperature (°C) at the coast's offshore point; an open-sea average, not the water at the beach"),
+ ("coast-month.csv","sea_temp_rank_20y","Share of the same calendar month in the 20 years before that were cooler (0 to 1); blank without 20 earlier years"),
+ ("coast-month.csv","nino_index","El Niño index: Niño 3.4 sea temperature from HadISST, three-month running mean of the difference from the 1991–2020 average (°C); from 1950"),
+ ("coast-month.csv","dipole_index","Indian Ocean Dipole Mode Index (NOAA PSL, from HadISST)"),
+ ("coast-month.csv","bites_white / bites_bull / bites_tiger / bites_other","Unprovoked bites with a known month and place, by species (other = every other species and unidentified sharks); blank after the database's last month"),
+ ("coast-month.csv","tagged_bull_shark_days","Tagged bull sharks heard at listening stations on NSW coasts: one shark on one day counts once (IMOS Animal Tracking); blank where or when no stations reported"),
+ ("coast-month.csv","caught_bull / caught_tiger / caught_white","Sharks caught in Queensland's shark-control gear, program areas grouped by coast; blank outside the program"),
  ("bite-temperatures.csv","species","Shark species: bull, tiger or white"),
  ("bite-temperatures.csv","sea_temp_c","HadISST monthly sea surface temperature (°C) in the bite month for the 1° square nearest the bite; an open-sea monthly average, not the water at the beach that day"),
  ("bite-temperature-summary.csv","species","Shark species"),

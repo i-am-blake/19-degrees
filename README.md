@@ -105,7 +105,8 @@ Please also cite the data sources below.
 |---|---|
 | `index.html` | The page: story, students and schools, researchers, news and media |
 | `classroom*.html` | Printable classroom sheets with teacher notes, by age group |
-| `data/` | Every dataset behind the charts (CSV and JSON), a data dictionary and a starter Jupyter notebook |
+| `data/` | Every dataset behind the charts (CSV and JSON), a data dictionary and a starter Jupyter notebook. `coast-month.csv` sets every source side by side: one row for each stretch of coast and month since 1900 |
+| `fathom/` | The record for each of 17 stretches of coast, month by month, and what has been tested there |
 | `share/` | Share images and a LinkedIn carousel (PDF) |
 | `fonts/` | Self-hosted fonts (SIL Open Font License) |
 | `story.html`, `safety.html`, `research.html`, `schools.html`, `media.html` | The same page, opening on each tab (19-degrees.org/story and so on) |

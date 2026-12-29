@@ -103,7 +103,7 @@ def whaleC5(D):
             "none": "no clear link.", "other": "points the other way."}[G.V(up, w["p"])]
     return (f'Early result: {lead} Off NSW, {w["humpback_records"]:,} humpback whale records on ' + A("https://obis.org", "OBIS") + f' peak in {months}. '
             f'{w["white_in"]} of {w["white_n"]} NSW white shark bites since 1980 ({w["white_pct"]}%) came in those months, against {w["other_in"]} of {w["other_n"]} bull, tiger and whaler shark bites ({w["other_pct"]}%; {pf(w["p"])}). '
-            'Comparing species keeps the season\'s beach crowds out of it. Whale records also depend on when people look. These are bites from the whole NSW coast, not only the north coast, and white shark risk varies a lot from place to place along it, so a north-coast test is still needed. These are bites from the whole NSW coast, not only the north coast, and white shark risk varies a lot from place to place along it, so a north-coast test is still needed.')
+            'Comparing species keeps the season\'s beach crowds out of it. Whale records also depend on when people look. These are bites from the whole NSW coast, not only the north coast, and white shark risk varies a lot from place to place along it, so a north-coast test is still needed.')
 
 def whitecoolC5(D):
     w = D["whitecool"]
@@ -116,7 +116,7 @@ def whitecoolC5(D):
     k = f'({w["cooler"]["per_month"]:.3f} against {w["warmer"]["per_month"]:.3f} a month in warmer ones, compared within the same calendar month; {w["cool_ratio"]} times, {pf(w["cool_p"])})'
     s3 = (f"Cooler-than-usual months caught more {k}" if cool else f"Cooler-than-usual months caught fewer {k}" if warm
           else f"Nor did cooler-than-usual months catch more {k}" if not grew else f"Cooler-than-usual months didn't catch more {k}")
-    end = " White sharks pass on a fixed winter calendar that overlaps the whales'; neither the whales' numbers nor the cold drives it. Runs of baitfish such as sea mullet and Australian salmon fall in the same months and may set that calendar instead; this test can't tell them apart. Runs of baitfish such as sea mullet and Australian salmon fall in the same months and may set that calendar instead; this test can't tell them apart." if not grew and not cool else ""
+    end = " White sharks pass on a fixed winter calendar that overlaps the whales'; neither the whales' numbers nor the cold drives it. Runs of baitfish such as sea mullet and Australian salmon fall in the same months and may set that calendar instead; this test can't tell them apart." if not grew and not cool else ""
     return ('Early result, from the sharks\' side: ' + lead + ' Queensland\'s shark-control gear, Gold Coast to Bundaberg, '
             f'caught {w["total"]} white sharks from May to November between 1996 and 2025. '
             f'East Australian humpbacks grew roughly tenfold over those years, {s2}. {s3}.{end} ({QLD}; HadISST.)')
@@ -457,8 +457,7 @@ def iodC51(D):
             f'against about {a["pos_exp"]} expected from the same calendar months in the same decade ({pf(a["p"])}). '
             f'The pattern was first seen in bites before {t["split"]}: {vs(f)}. It showed again from {t["split"]} on, years that played no part in finding it: {vs(h)}. '
             + (f'But bites in the same state and month are often one event or one run: {_and(runs)}. ' if runs else "")
-            + f'Counting each state and month once, it is {vs(m["all"])}; before {t["split"]}, {vs(m["found"])}; since, {vs(m["held"])}. '
-            'No mechanism is known, and this was one of 72 comparisons of this kind run together, where a few would look this strong by luck. ')
+            + f'Counting each state and month once, it is {vs(m["all"])}; before {t["split"]}, {vs(m["found"])}; since, {vs(m["held"])}. ')
 
 def ninoC49(D):
     e = D["enso"]; c = e["white_nsw"]; a, s, r, b, now = c["nino"], c["strong"], c["rest"], c["bull"]["nino"], c["now"]
@@ -476,7 +475,7 @@ def ninoC49(D):
            f'With those two years left out, El Niño months have {vs(r["nino"])} and strong months {vs(r["strong"])}. '
            + ("Bull shark bites rise too: " if bull_up else "Bull shark bites show no such rise: ")
            + f'{b["obs"]} of {c["bull"]["n"]} off NSW in El Niño months against about {b["exp"]} expected ({pf(b["p"])}). '
-           'Bites that come in runs are not independent of each other, so these tests overstate how sure the result is. ')
+           )
     if now["months"]:
         k = now["observed"]
         txt += (f'The 2026–27 El Niño so far: its strong months from {my(now["months"][0])} to {my(now["months"][-1])} have {k} white shark bite{"" if k == 1 else "s"} off NSW, '

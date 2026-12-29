@@ -325,6 +325,13 @@ if "drones" in D:
         check("C50 summer species", (int(m.group(1)), int(m.group(2)), _s["bull"] + _s["white"] + _s["unknown"]), (_s["sharks"], _s["unknown"], _s["sharks"]))
     for m in find("C50 research flights on the card", r"(\d+) sharks in ([\d,]+) flights, most of them whaler sharks"):
         check("C50 research flights on the card", (int(m.group(1)), int(m.group(2).replace(",", ""))), (_dp["2017-21"]["sharks"], _dp["2017-21"]["flights"]))
+# No sentence is said twice inside one claim card (the same point in the result and in "Where this stands", or a pasted-twice line)
+for _m in re.finditer(r'<article class="claim" id="(c\d+)"[^>]*>(.*?)</article>', page, re.S):
+    _txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<svg.*?</svg>", " ", _m[2], flags=re.S))))
+    _ss = [re.sub(r"[^a-z0-9 ]", "", x.lower()).strip() for x in re.split(r"(?<=[.?!])\s+(?=[A-Z0-9“\"'(])", _txt) if len(x) >= 60 and not x.startswith("If there were no real effect")]
+    _dup = [k for k, n in collections.Counter(_ss).items() if n > 1]
+    check(f"{_m[1].upper()}: a sentence appears twice in the card ('{_dup[0][:70]}…')" if _dup else f"{_m[1].upper()}: no sentence repeated in the card", bool(_dup), False)
+
 # C51: the Indian Ocean Dipole and tiger shark bites (first look). The bite count is recounted from the database.
 _t = D.get("iod", {}).get("tiger_aus")
 if _t and len(sys.argv) > 2:

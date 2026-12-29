@@ -145,6 +145,9 @@ mkdir -p pub/launch pub/fonts
 for f in favicon.ico favicon.svg apple-touch-icon.png icon-32.png icon-192.png icon-512.png site.webmanifest LICENSE; do cp "$R/$f" pub/launch/; done
 cp launch/head.html pub/launch/head.html; cp -r "$R/fonts/." pub/fonts/
 python3 -I export19.py 19-degrees.html pub; python3 -I classroom19.py 19-degrees.html pub; python3 -I notebook19.py pub 19-degrees.html
+# The coast-by-month table (every source side by side) and the numbers the /fathom pages show
+python3 -I coastmonth19.py asid.csv sst ocean/iod_dmi_hadisst.txt imos ocean/scp-numbers-caught.xlsx pub/data \
+  || { warn "coast-by-month table skipped, keeping last week's"; cp "$R/data/coast-month.csv" pub/data/ 2>/dev/null || true; cp "$R/src/coastmonth.json" . 2>/dev/null || true; }
 python3 -I share19.py 19-degrees.html pub/share || { warn "share images skipped, keeping last week's"; rm -rf pub/share; cp -r "$R/share" pub/share; }
 # the LinkedIn carousel, from this week's numbers
 python3 -I carousel19.py 19-degrees.html pub/share || warn "LinkedIn carousel skipped, keeping last week's"
@@ -159,7 +162,7 @@ python3 -I check_site19.py site
 
 # 7. Copy back
 cp -r site/. "$R/"
-cp heat.json asid_version.txt "$R/src/"; [ -f storm.json ] && cp storm.json "$R/src/"; [ -f rain.json ] && cp rain.json "$R/src/"; [ -f imos.json ] && cp imos.json "$R/src/"; [ -f leeuwin.json ] && cp leeuwin.json "$R/src/"; [ -f california.json ] && cp california.json "$R/src/"; [ -f grades_history.json ] && cp grades_history.json "$R/src/"; for j in attention newclaims abspop fieldnotes lunar obis iod coastpop mhw beachwatch hawaii exposure beachday tides whales chlorophyll rivers harbour tigerqld tigerrain whitecool upwelling catchshare tagtemp size freetests; do [ -f $j.json ] && cp $j.json "$R/src/"; done
+cp heat.json asid_version.txt "$R/src/"; [ -f coastmonth.json ] && cp coastmonth.json "$R/src/"; [ -f storm.json ] && cp storm.json "$R/src/"; [ -f rain.json ] && cp rain.json "$R/src/"; [ -f imos.json ] && cp imos.json "$R/src/"; [ -f leeuwin.json ] && cp leeuwin.json "$R/src/"; [ -f california.json ] && cp california.json "$R/src/"; [ -f grades_history.json ] && cp grades_history.json "$R/src/"; for j in attention newclaims abspop fieldnotes lunar obis iod coastpop mhw beachwatch hawaii exposure beachday tides whales chlorophyll rivers harbour tigerqld tigerrain whitecool upwelling catchshare tagtemp size freetests; do [ -f $j.json ] && cp $j.json "$R/src/"; done
 # a dated snapshot of the claims and headline numbers, kept in src/history/ for the evidence history
 python3 -I snapshot19.py 19-degrees.html "$R/src/history" || warn "snapshot skipped"
 echo "built OK (new database version: $NEWDB)"

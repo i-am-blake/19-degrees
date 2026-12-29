@@ -80,6 +80,7 @@ FILE_NOTE = {
  "bull-bites-by-decade.csv": "Bull shark bites by decade for southern NSW and Western Australia, with Australia's population.",
  "bull-bites-enso.csv": "Bull shark bites in El Niño, La Niña and neutral months since 1950.",
  "zones-by-era.csv": "Where each species' bites fall along the east coast, by era, beside the half-year 19°C line.",
+ "coast-month.csv": "One row for every stretch of coast and month since 1900: sea temperature, El Niño and dipole indexes, bites by species, tagged bull shark days and Queensland catches, side by side.",
  "data-dictionary.csv": "What every column in every file means.",
  "19-degrees-data.json": "Everything the site's charts are drawn from, in one file.",
  "19-degrees-starter.ipynb": "A Python notebook that loads the files and redraws the headline results. Opens in Jupyter, VS Code or Google Colab.",
@@ -316,6 +317,8 @@ if QUESTIONS:
 # /season (season calendar and rain watch) and /incidents (context pages for news-reported incidents)
 import seasonrain19, incidents19
 WRITTEN += seasonrain19.build(write, page)
+import fathom19
+WRITTEN += fathom19.build(D, CLAIMS, write, page, esc, badge)
 WRITTEN += incidents19.build(D, write, page, esc)
 # /questions/ itself, and the answers to the questions people search (answers19.json), linking to the pages above when they're on
 import answers19

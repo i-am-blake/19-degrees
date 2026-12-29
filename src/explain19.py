@@ -1,7 +1,7 @@
 """Plain-language "Where this stands" summary for each claim card: what was tested, what came out, why it has its grade,
 what would change it, and how the grade has moved. Written from the same data and rules as the grade (grades19.py),
 so the words can't drift from the label. History lives in grades_history.json; build19.py adds an entry whenever a grade changes."""
-import json, math, os
+import json, math, os, re
 from statistics import NormalDist
 import grades19 as G
 
@@ -63,7 +63,7 @@ def e_c16(D):
     return t("Whether tagged bull sharks are leaving Sydney later each autumn.",
              f'The last detection each year moved about {c["slope"]} days later a year. ' + chance(c["p"]) +
              f' Check: at the {r["stations"]} listening stations that were in the water in most years, the shift almost disappears ({r["slope"]} days a year, {pv(r["p"])}).',
-             "The main test passed but the station check didn't: part of the shift may come from where receivers sat, not when sharks left. So \"Leans yes\", not \"Early yes\".",
+             "The main test passed but the station check didn't. So \"Leans yes\", not \"Early yes\".",
              "The full deployment history of every listening station, including those that heard nothing.")
 def e_c18(D):
     d = {x["decade"]: x for x in D["coastpop"]["decades"]}; a, z = d[1990], d[max(d)]
@@ -92,7 +92,7 @@ def e_c23(D):
     x = D["california"]["test"]
     return t("Whether California's white shark incidents have moved north as the coast warmed.",
              f'The middle latitude of incidents moved about {abs(x["shift_km"])} km south, from {x["pre_lat"]}°N in {x["pre"][0]}–{x["pre"][1]} to {x["post_lat"]}°N since 2014. ' + chance(x["p"]),
-             "A clear result in the opposite direction to the claim: \"Early no\". Why isn't settled: more young white sharks off Southern California, more people in the water there, or both.",
+             "A clear result in the opposite direction to the claim: \"Early no\".",
              "Tagging data on where young white sharks spend each year.")
 def e_c24(D):
     a = D["lunar"]["all"]; lo, hi = G.wilson(a["near"], a["n"])
@@ -168,13 +168,13 @@ def e_c46(D):
     c = D["newclaims"]["c46"]; a, r = c["all"], c["recent"]
     return t("Whether most animals caught in Queensland's shark-control gear are something other than tiger, bull or white sharks.",
              f'From {c["first"]} to {c["last"]}, {a["pct_other"]}% of animals caught were something else ({a["other"]:,} of {a["target"] + a["other"]:,}), and {r["pct_other"]}% in the last 10 years. ' + chance(a["p"]),
-             "Both periods are well over half, and the program records every animal it catches, so \"Early yes\". It counts what the gear catches, not whether it reduces bites, which is C20.",
+             "Both periods are well over half, and the program records every animal it catches, so \"Early yes\".",
              "A change in gear or practice that moves the share either way, or the same count from another program, such as NSW.")
 def e_c26(D):
     i = D["iod"]["all"]
     return t("Whether Western Australia's bites come more often when the Indian Ocean Dipole is positive.",
              f'{i["pos"]} bites came in positive-dipole months against about {i["pos_exp"]} expected for the same calendar months and decade. ' + chance(i["p"]),
-             "A first look found twice the expected number, but positive-dipole years and bites have both become more common since the 1990s. Comparing like with like removes the link: \"Unclear\".",
+             "A first look found twice the expected number. Comparing each bite with its own decade removes the link: \"Unclear\".",
              "More WA bites over the coming decade.")
 def e_c28(D):
     t_ = D["tigerrain"]["all"]["tiger"]; q = D["tigerqld"]["tiger"]
@@ -225,6 +225,7 @@ def update_history(H, D, today):
             h.append(dict(date=today, label=lab, why=reason(cid, D, st) if h else "First graded.")); changed = True
     return changed
 
+def _plain(s): return re.sub(r"\W+", " ", re.sub(r"<[^>]+>", "", s.replace("A first look describes the data; it doesn't test the claim.", ""))).lower().strip()
 def fmt_date(d):
     y, m, dd = d.split("-"); return f'{int(dd)} {"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[int(m) - 1]} {y}'
 def block(cid, D, H):
@@ -238,5 +239,7 @@ def block(cid, D, H):
         rows = [("Grade", G.show(lab)), ("Evidence", G.evidence(cid, D)), ("What was tested", e["tested"]), ("What came out", e["found"]), ("Why this grade", e["why"]), ("What would change it", e["next"])]
     hist = H.get(cid, [])
     if len(hist) > 1:
-        rows.append(("How it has changed", '<ul class="hist">' + "".join(f'<li><b>{fmt_date(x["date"])}: {G.show(x["label"])}.</b> {x["why"]}</li>' for x in hist) + "</ul>"))
+        cur = _plain(why if st == "look" else e["why"])  # a past reason that only repeats today's is left out: the row above already says it
+        said = lambda w: len(_plain(w)) > 30 and (_plain(w) in cur or cur in _plain(w))
+        rows.append(("How it has changed", '<ul class="hist">' + "".join(f'<li><b>{fmt_date(x["date"])}: {G.show(x["label"])}.</b>' + ("" if said(x["why"]) else " " + x["why"]) + "</li>" for x in hist) + "</ul>"))
     return "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
