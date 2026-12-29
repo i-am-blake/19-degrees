@@ -7,9 +7,12 @@ Usage:
 Data: CHIRPS v2.0 monthly precipitation, 0.05 deg, 1981 to now (Funk et al. 2015, Scientific Data; public domain, CC0),
 and MODIS Aqua Kd490 monthly water clarity, 2003-2022 (NASA Ocean Biology Processing Group), both via NOAA CoastWatch ERDDAP.
 The bite database gives month and year, not the day, so this is a monthly test: for each bite, the bite month's rain is ranked
-against the same calendar month in every other year (1982-2025) at the same 5 km cell. With no link, a quarter of bites would
-fall in the wettest quarter. White shark bites are the comparison group."""
+against the same calendar month in every other year (1982-2025) at the same 5 km cell. With no link, each bite has an exact
+chance of a month in the wettest quarter or tenth, set by how many other years are on record (ranknull.py): with 43 other
+years, a quarter and about 11%. White shark bites are the comparison group."""
 import csv, glob, json, math, os, sys, time, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ranknull
 E = "https://coastwatch.pfeg.noaa.gov/erddap/griddap/"
 def bites(asid, y0):
     for x in csv.DictReader(open(asid)):
@@ -43,11 +46,12 @@ def rank(s, y, m, years, need=8):
     if (y, m) not in s: return None
     clim = [s[(yy, m)] for yy in years if yy != y and (yy, m) in s]
     if len(clim) < need: return None
-    v = s[(y, m)]; return (sum(c < v for c in clim) + 0.5 * sum(c == v for c in clim)) / len(clim)
-def tail(n, k, p): return sum(math.comb(n, j) * p ** j * (1 - p) ** (n - j) for j in range(k, n + 1))
+    v = s[(y, m)]; return Rank((sum(c < v for c in clim) + 0.5 * sum(c == v for c in clim)) / len(clim), len(clim))
+class Rank(float):
+    """A rank that remembers how many other years it was ranked against, so the test can use the exact chance for each bite."""
+    def __new__(cls, v, L): r = super().__new__(cls, v); r.L = L; return r
 def summary(ps):
-    n = len(ps); q = sum(p >= 0.75 for p in ps); t = sum(p >= 0.9 for p in ps)
-    return {"n": n, "q": q, "q_pct": round(100 * q / n), "q_p": round(tail(n, q, 0.25), 3), "t": t, "t_pct": round(100 * t / n), "t_p": round(tail(n, t, 0.1), 3), "mean": round(sum(ps) / n, 2)}
+    out = ranknull.summary([(p, p.L) for p in ps]); out["mean"] = round(sum(ps) / len(ps), 2); return out
 mode, asid, cdir = sys.argv[1:4]; kdir = sys.argv[4] if len(sys.argv) > 4 else None
 if mode == "mouths":
     import random

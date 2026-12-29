@@ -69,7 +69,7 @@ def g_c5(D):
     h = D["whales"]; return V(h["white_pct"] > h["other_pct"], h["p"])
 def g_c6(D):
     b = D["rain"]["bull"]; r = D["rivers"]["bull"]
-    return down(V(b["q_pct"] > 25, b["q_p"]), r["pct"] > 25 and sig(r))
+    return down(V(b["q_pct"] > b.get("q_exp_pct", 25), b["q_p"]), r["pct"] > 25 and sig(r))
 def g_c16(D):
     c = D["imos"]["c16"]; r = c.get("long_run")
     return down(V(c["slope"] > 0, c["p"]), r is None or (r["slope"] > 0 and sig(r)))
@@ -81,9 +81,8 @@ def g_c18(D):
     b = D.get("abspop")  # second check with official counts for the coast itself: if it points the other way, the claim is unclear
     return "none" if v == "leans" and b and b["late"]["rate"] <= b["early"]["rate"] else v
 def g_c19(D):
-    h = D["heat"]; k = sum(h[s]["t"] for s in h); n = sum(h[s]["n"] for s in h)
-    a = D["mhw"]["all"]
-    return down(V(k / n > 0.10, binom2(k, n, 0.10)), a["pct"] > a["expected_pct"] and sig(a))
+    h = D["heat"]["all"]; a = D["mhw"]["all"]  # tested against each bite's exact chance (ranknull.py), not a flat tenth
+    return down(V(h["t_ratio"] > 1, h["t_p2"]), a["pct"] > a["expected_pct"] and sig(a))
 def g_c21(D):
     t = D["fieldnotes"]["time"]; b = t["bull"]; o = [t["white"], t["tiger"]]
     on, ok = sum(x["n"] for x in o), sum(x["night"] for x in o)
@@ -140,7 +139,7 @@ def g_c29(D):
     u = D["upwelling"]; return V(u["strongest_pct"] > 25, binom2(u["strongest_quarter"], u["n"], 0.25))
 
 FIXED = {"c4": "look", "c32": "look", "c7": "look", "c8": "nt", "c9": "look", "c20": "look", "c21": "look", "c22": "look",
-         **{c: "open" for c in ("c10", "c11", "c12", "c13", "c14", "c15", "c17", "c27", "c36", "c38", "c39", "c40", "c41")}, "c42": "look", "c48": "look", "c49": "look", "c50": "look"}
+         **{c: "open" for c in ("c10", "c11", "c12", "c13", "c14", "c15", "c17", "c27", "c36", "c38", "c39", "c40", "c41")}, "c42": "look", "c48": "look", "c49": "look", "c50": "look", "c51": "look"}
 TESTS = {"c1": g_c1, "c3": g_c3, "c5": g_c5, "c6": g_c6, "c16": g_c16, "c18": g_c18, "c19": g_c19,
          "c23": g_c23, "c24": g_c24, "c25": g_c25, "c26": g_c26, "c28": g_c28, "c29": g_c29, "c43": g_c43,
          "c44": g_c44, "c45": g_c45, "c30": g_c30, "c31": g_c31, "c47": g_c47, "c46": g_c46, "c33": g_c33, "c34": g_c34, "c35": g_c35}

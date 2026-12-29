@@ -4,9 +4,12 @@ Beachwatch (NSW Government, CC BY) tests beaches for enterococci, gut bacteria t
 overflow wash into the sea after rain: a direct sign that a runoff plume reached that beach.
 For each NSW bite since 1992 with a Beachwatch site within 5 km, the bite month's bacteria level there (geometric mean of
 that month's samples, averaged over the nearby sites) is ranked against the same calendar month in the 10 years either
-side at the same sites. With no link, ranks are spread evenly: a quarter fall in the dirtiest quarter. The bite database
-gives the month only, so this is a monthly test. One-sided binomial test against one quarter; mean rank also reported."""
-import csv, gzip, json, math, sys
+side at the same sites. With no link, ranks are spread evenly, so each bite has an exact chance of landing in the dirtiest
+quarter: a little over a quarter, depending on how many other years are on record (see ranknull.py). The bite database
+gives the month only, so this is a monthly test. Exact one-sided test against those chances; mean rank also reported."""
+import csv, gzip, json, math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ranknull import share, tail
 from collections import defaultdict
 
 ASID, BW, OUT = sys.argv[1:4]
@@ -46,12 +49,14 @@ for r in csv.DictReader(open(ASID, encoding="utf-8", errors="replace")):
     rank = (sum(o < x for o in others) + 0.5 * sum(o == x for o in others)) / len(others)
     sp = r["Shark.common.name"].strip().lower()
     for g in ("all", "bull shark" if "bull" in sp else "white shark" if "white" in sp else "other"):
-        res[g].append(rank)
+        res[g].append((rank, len(others)))
 
 out = {}
-for g, ranks in res.items():
+for g, pairs in res.items():
+    ranks = [r for r, _ in pairs]; ps = [share(L, 0.75) for _, L in pairs]
     n = len(ranks); k = sum(x >= 0.75 for x in ranks)
-    out[g.replace(" shark", "")] = dict(n=n, dirtiest_quarter=k, pct=round(100 * k / n), mean_rank=round(sum(ranks) / n, 2), p=binom_ge(k, n, 0.25))
+    out[g.replace(" shark", "")] = dict(n=n, dirtiest_quarter=k, pct=round(100 * k / n), expected=round(sum(ps), 1), expected_pct=round(100 * sum(ps) / n),
+                                        mean_rank=round(sum(ranks) / n, 2), p=round(tail(ps, k), 3))
 out["sites"] = len(sites)
 json.dump(out, open(OUT, "w"), indent=1)
 print("beachwatch", json.dumps(out))

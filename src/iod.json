@@ -53,5 +53,80 @@
   "neg_exp": 6.5,
   "ratio": 1.15,
   "p": 0.51
+ },
+ "tiger_aus": {
+  "split": 2015,
+  "first": 1950,
+  "qld": 46,
+  "all": {
+   "n": 63,
+   "pos": 12,
+   "pos_exp": 5.9,
+   "neg": 10,
+   "neg_exp": 10.9,
+   "ratio": 2.05,
+   "p": 0.007
+  },
+  "found": {
+   "n": 51,
+   "pos": 6,
+   "pos_exp": 2.3,
+   "neg": 10,
+   "neg_exp": 10.4,
+   "ratio": 2.61,
+   "p": 0.019
+  },
+  "held": {
+   "n": 12,
+   "pos": 6,
+   "pos_exp": 2.9,
+   "neg": 0,
+   "neg_exp": 0.7,
+   "ratio": 2.07,
+   "p": 0.045
+  },
+  "months": {
+   "all": {
+    "n": 56,
+    "pos": 9,
+    "pos_exp": 5.4,
+    "neg": 10,
+    "neg_exp": 9.2,
+    "ratio": 1.68,
+    "p": 0.082
+   },
+   "found": {
+    "n": 45,
+    "pos": 4,
+    "pos_exp": 2.1,
+    "neg": 10,
+    "neg_exp": 8.8,
+    "ratio": 1.9,
+    "p": 0.248
+   },
+   "held": {
+    "n": 11,
+    "pos": 5,
+    "pos_exp": 2.6,
+    "neg": 0,
+    "neg_exp": 0.5,
+    "ratio": 1.9,
+    "p": 0.139
+   }
+  },
+  "runs_pos": [
+   [
+    1983,
+    7,
+    "QLD",
+    3
+   ],
+   [
+    2018,
+    9,
+    "QLD",
+    2
+   ]
+  ]
  }
 }

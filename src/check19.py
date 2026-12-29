@@ -82,18 +82,23 @@ for m in find("C6 mouths others", r"But white \((\d+)%\) and tiger shark bites \
 
 # C19 warm spells
 def p(x): return f"{x:.3f}".rstrip("0").rstrip(".") if x >= 0.01 else f"{x:.3f}"
-for m in find("C19 white", r"White shark bites came in the warmest tenth of months (\d+)% of the time \((\d+) of (\d+)\)"):
-    check("C19 white", tuple(map(int, m.groups())), (hb["white"]["t_pct"], hb["white"]["t"], hb["white"]["n"]))
-for m in find("C19 tiger", r"tiger shark bites (\d+)% \((\d+) of (\d+), p = ([\d.]+)\)"):
-    check("C19 tiger", (int(m[1]), int(m[2]), int(m[3]), m[4]), (hb["tiger"]["t_pct"], hb["tiger"]["t"], hb["tiger"]["n"], f"{hb['tiger']['t_p']:.3f}"))
+def pvs(x): return "p < 0.001" if x < 0.001 else f"p = {x:.3f}" if x < 0.01 else f"p = {x:.2f}"
+half = lambda x: int(x + 0.5)
+for m in find("C19 chance", r"among the three warmest of those 21 years, which chance gives about (\d+)% of the time"):
+    check("C19 chance", int(m[1]), hb["all"]["t_exp_pct"])
+for m in find("C19 white", r"White shark bites came in such months (\d+)% of the time \((\d+) of (\d+), against (\d+) expected\), about ([\d.]+) times what chance gives \((p [=<] [\d.]+)\)"):
+    w = hb["white"]; check("C19 white", (int(m[1]), int(m[2]), int(m[3]), int(m[4]), m[5], m[6]), (w["t_pct"], w["t"], w["n"], half(w["t_exp"]), f"{w['t_ratio']:.1f}", pvs(w["t_p"])))
+for m in find("C19 tiger", r"Tiger shark bites came in them (\d+)% of the time \((\d+) of (\d+), against (\d+) expected\), (more than chance gives|which could still be chance) \((p [=<] [\d.]+)\)"):
+    g = hb["tiger"]; check("C19 tiger", (int(m[1]), int(m[2]), int(m[3]), int(m[4]), m[5], m[6]),
+                           (g["t_pct"], g["t"], g["n"], half(g["t_exp"]), "more than chance gives" if g["t_p"] < 0.05 else "which could still be chance", pvs(g["t_p"])))
 for m in find("C19 bull", r"Bull shark bites didn't stand out \((\d+)%, (\d+) of (\d+), p = ([\d.]+)\)"):
     check("C19 bull", (int(m[1]), int(m[2]), int(m[3]), float(m[4])), (hb["bull"]["t_pct"], hb["bull"]["t"], hb["bull"]["n"], round(hb["bull"]["t_p"], 2)))
 
 # Tiger sharks in the rain test (C6), when present
 if rn.get("tiger"):
     tg = rn["tiger"]
-    for m in find("C6 tiger", r"Tiger shark bites lean wetter too: (\d+) of (\d+) \((\d+)%\) came in the wettest quarter of months \(p = ([\d.]+)\), and (\d+) \((\d+)%\) in the wettest tenth \(p = ([\d.]+)\)"):
-        check("C6 tiger", (int(m[1]), int(m[2]), int(m[3]), m[4], int(m[5]), int(m[6]), m[7]), (tg["q"], tg["n"], tg["q_pct"], f"{tg['q_p']:.2f}", tg["t"], tg["t_pct"], f"{tg['t_p']:.3f}"))
+    for m in find("C6 tiger", r"Tiger shark bites lean wetter too: (\d+) of (\d+) \((\d+)%\) came in the wettest quarter of months \(p = ([\d.]+)\), and (\d+) \((\d+)%\) in the very wettest months, where chance gives about (\d+)% \(p = ([\d.]+)\)"):
+        check("C6 tiger", (int(m[1]), int(m[2]), int(m[3]), m[4], int(m[5]), int(m[6]), int(m[7]), m[8]), (tg["q"], tg["n"], tg["q_pct"], f"{tg['q_p']:.2f}", tg["t"], tg["t_pct"], tg["t_exp_pct"], f"{tg['t_p']:.3f}"))
 
 # Claims C26 (iod19.py) and C18 (coastpop19.py), when present
 if "iod" in D:
@@ -320,6 +325,28 @@ if "drones" in D:
         check("C50 summer species", (int(m.group(1)), int(m.group(2)), _s["bull"] + _s["white"] + _s["unknown"]), (_s["sharks"], _s["unknown"], _s["sharks"]))
     for m in find("C50 research flights on the card", r"(\d+) sharks in ([\d,]+) flights, most of them whaler sharks"):
         check("C50 research flights on the card", (int(m.group(1)), int(m.group(2).replace(",", ""))), (_dp["2017-21"]["sharks"], _dp["2017-21"]["flights"]))
+# C51: the Indian Ocean Dipole and tiger shark bites (first look). The bite count is recounted from the database.
+_t = D.get("iod", {}).get("tiger_aus")
+if _t and len(sys.argv) > 2:
+    _n51 = 0
+    for x in csv.DictReader(open(sys.argv[2], encoding="utf-8")):
+        if x["Provoked/unprovoked"].strip() != "unprovoked" or not x["Incident.month"].strip() or not x["Incident.year"].isdigit(): continue
+        _n51 += ("1950-01" <= f'{int(x["Incident.year"])}-{int(x["Incident.month"]):02d}' <= D["iod"]["last"] and "tiger" in x["Shark.common.name"].lower())
+    _q = lambda q: "p < 0.001" if q < 0.001 else f"p = {q:.3f}" if q < 0.01 else f"p = {q:.2f}"
+    _v = lambda x: (x["pos"], x["n"], x["pos_exp"], _q(x["p"]))
+    _g = lambda m, i: (int(m.group(i)), int(m.group(i + 1)), float(m.group(i + 2)), m.group(i + 3))
+    _vs = r"(\d+) of (\d+) against about ([\d.]+) expected \((p [=<] [\d.]+)\)"
+    for m in find("C51 all bites", r"Of (\d+) unprovoked tiger shark bites around Australia since (\d{4}), (\d+) of them off Queensland, (\d+) came in months when the Indian Ocean Dipole was positive \(index \+0\.4 or above\), against about ([\d.]+) expected from the same calendar months in the same decade \((p [=<] [\d.]+)\)"):
+        check("C51 all bites", (int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), float(m.group(5)), m.group(6)), (_n51, _t["first"], _t["qld"], _t["all"]["pos"], _t["all"]["pos_exp"], _q(_t["all"]["p"])))
+    for m in find("C51 before and since", r"first seen in bites before (\d{4}): " + _vs + r"\. It showed again from \d{4} on, years that played no part in finding it: " + _vs):
+        check("C51 before and since", (int(m.group(1)),) + _g(m, 2) + _g(m, 6), (_t["split"],) + _v(_t["found"]) + _v(_t["held"]))
+    for m in find("C51 counted once", r"Counting each state and month once, it is " + _vs + r"; before \d{4}, " + _vs + r"; since, " + _vs):
+        check("C51 counted once", _g(m, 1) + _g(m, 5) + _g(m, 9), _v(_t["months"]["all"]) + _v(_t["months"]["found"]) + _v(_t["months"]["held"]))
+    check("C51 periods add up", (_t["found"]["n"] + _t["held"]["n"], _t["months"]["found"]["n"] + _t["months"]["held"]["n"]), (_t["all"]["n"], _t["months"]["all"]["n"]))
+    _up = _t["all"]["p"] < .05 and _t["all"]["ratio"] > 1; _solid = _t["months"]["all"]["p"] < .05 and _t["months"]["all"]["ratio"] > 1
+    find("C51 headline matches the numbers", r"First look: more bites in positive-dipole months, counted either way\." if _up and _solid else
+         r"First look: more bites in positive-dipole months, but a few single events carry it\." if _up else r"First look: no clear link\. Of \d+ unprovoked tiger shark")
+
 # C49: El Niño and NSW white shark bites (first look). The bite count is recounted from the database; the rest is held to the page data.
 _w = D.get("enso", {}).get("white_nsw")
 if _w:

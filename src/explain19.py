@@ -54,7 +54,7 @@ def e_c5(D):
 def e_c6(D):
     b, r = D["rain"]["bull"], D["rivers"]["bull"]
     return t("Whether bull shark bites come after heavy rain, when rivers flush murky water to the beaches.",
-             f'Main test: {b["q"]} of {b["n"]} bull shark bites since {D["rain"]["y0"]} ({b["q_pct"]}%) came in the wettest quarter of months for the place and season, where chance gives 25%. ' + chance(b["q_p"]) +
+             f'Main test: {b["q"]} of {b["n"]} bull shark bites since {D["rain"]["y0"]} ({b["q_pct"]}%) came in the wettest quarter of months for the place and season, where chance gives {b.get("q_exp_pct", 25)}%. ' + chance(b["q_p"]) +
              f' Check: nearby river flow didn\'t agree ({r["high_quarter"]} of {r["n"]} bites in high-flow months, {r["pct"]}%).',
              "The main test passed, but a further check didn't agree, and the bite records give the month rather than the day, so it can't test \"3 days after rain\". Both hold it at \"Leans yes\".",
              "Bite dates to the day, so the test can look at the 3 days after rain the claim names.")
@@ -73,9 +73,11 @@ def e_c18(D):
              "People living on the coast stand in for people on the beach, which nobody counts, and minor bites are probably recorded more now. A stand-in can reach \"Leans yes\" at most.",
              "Beach attendance counts from Surf Life Saving, season by season.")
 def e_c19(D):
-    h = D["heat"]; k = sum(h[s]["t"] for s in h); n = sum(h[s]["n"] for s in h); a = D["mhw"]["all"]
+    H = D["heat"]; h = H["all"]; a = D["mhw"]["all"]
+    clear = [s for s in ("white", "tiger", "bull") if H[s]["t_ratio"] > 1 and H[s]["t_p"] < 0.05]; rest = [s for s in ("white", "tiger", "bull") if s not in clear]
+    who = (("clear for " + " and ".join(clear) + " sharks") if clear else "not clear for any one species") + ((", not for " + " or ".join(rest) + " sharks") if clear and rest else "")
     return t("Whether bites come more often in unusually warm months and marine heatwaves.",
-             f'Main test: {k} of {n} bites ({round(100 * k / n)}%) came in the warmest tenth of months for the place, where chance gives 10% (white and tiger sharks, not bull sharks). ' + chance(G.binom2(k, n, 0.1)) +
+             f'Main test: {h["t"]} of {h["n"]} bites ({h["t_pct"]}%) came in unusually warm months for the place, the three warmest of the 21 years around them, where chance gives {h["t_exp_pct"]}% ({who}). ' + chance(h["t_p2"]) +
              f' Check: by the day, {a["pct"]}% of bites came during a marine heatwave against {a["expected_pct"]}% expected ({pv(a["p"])}).',
              "The monthly test passed, but the sharper day-by-day check didn't clearly agree, so \"Leans yes\".",
              "Beach attendance by day, to separate more people in the water from more sharks.")
@@ -192,6 +194,7 @@ LOOK = {"c4": ("The claim is that the baitfish run has shifted later in autumn, 
         "c21": ("The result below rests on a handful of night-time bull shark bites, too few to test, and bites by hour are not catches by hour.", "Catch times from SMART drumlines, or a trial with lines set at dawn, dusk and overnight."),
         "c32": ("This checks one natural swing, El Niño and La Niña, against the extra warm months. Separating human emissions from all natural swings needs a climate attribution study.", "An attribution analysis comparing climate model runs with and without human emissions."),
         "c50": ("Each total comes from an announcement with its own dates, beaches and counting rule, so the rates can be set side by side but not compared as a test.", "Flight logs by beach and day (minutes flown, sharks seen, species, drone and camera), so the same beaches and months can be compared year to year."),
+        "c51": ("A few single events hold several of the bites in positive-dipole months, and counting each state and month once the link could be chance. It was also one of 72 comparisons run together, and no mechanism is known.", "The next ten months with a tiger shark bite, checked by the rule on this card; and monthly tiger shark catches in Queensland's shark-control gear, which don't depend on how many people are in the water."),
         "c49": ("One run of bites in 2015 and 2016 carries the result, and bites that come in runs are not independent, so a test on the whole record overstates it.", "The 2026–27 El Niño, checked by the rule on this card; and monthly white shark catches or tag detections, which don't depend on how many people are in the water."),
         "c7": ("Only 5 recent WA bites can be checked against the current's strength, too few for a test.", "More bites, or tag detections from WA's receivers."),
         "c9": ("The records show where the wounds were, not how long it took to stop the bleeding, so this can only describe the deaths.", "Coroner findings and ambulance timelines, through a university partner."),

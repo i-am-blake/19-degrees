@@ -40,10 +40,10 @@ def mhwC19(D):
 
 def bwC6(D):
     b, w = D["beachwatch"]["bull"], D["beachwatch"]["white"]
-    end = "Small numbers, so this is a lead, not a finding." if sig(b) and b["pct"] > 25 else "Small numbers, and no clear link so far."
+    end = "Small numbers, so this is a lead, not a finding." if sig(b) and b["pct"] > b["expected_pct"] else "Small numbers, and no clear link so far."
     return ('Early result, beach water quality: near beaches tested by ' + A("https://www.beachwatch.nsw.gov.au/", "Beachwatch")
             + ', which measures the gut bacteria that stormwater and sewage overflow wash in after rain, '
-            f'{b["dirtiest_quarter"]} of {b["n"]} NSW bull shark bites since 1992 came in months when that water was in its dirtiest quarter for the time of year (p = {b["p"]}), against {w["dirtiest_quarter"]} of {w["n"]} white shark bites. '
+            f'{b["dirtiest_quarter"]} of {b["n"]} NSW bull shark bites since 1992 came in months when that water was in its dirtiest quarter for the time of year, where chance gives about {b["expected"]:g} (p = {b["p"]}), against {w["dirtiest_quarter"]} of {w["n"]} white shark bites. '
             + end)
 
 def plumeC6(D):
@@ -444,6 +444,22 @@ def droneC50(D):
             f'{d["second_count_2023_24"]} sightings in another); the same shark can be counted more than once; and drones, cameras and spotting software have changed. '
             f'Of {s["sharks"]} sharks seen in the summer of 2024–25, {s["unknown"]} were not identified to species. ('
             + " · ".join(A(p["url"], p["src"]) for p in d["periods"]) + " · " + A(s["url"], s["src"]) + ".)")
+def iodC51(D):
+    t = D["iod"]["tiger_aus"]; a, f, h, m = t["all"], t["found"], t["held"], t["months"]
+    vs = lambda x: f'{x["pos"]} of {x["n"]} against about {x["pos_exp"]} expected ({pf(x["p"])})'
+    up = a["p"] < .05 and a["ratio"] > 1; solid = m["all"]["p"] < .05 and m["all"]["ratio"] > 1
+    lead = ("First look: more bites in positive-dipole months, counted either way. " if up and solid else
+            "First look: more bites in positive-dipole months, but a few single events carry it. " if up else "First look: no clear link. ")
+    place = {"QLD": "Queensland", "NSW": "New South Wales", "WA": "Western Australia", "NT": "the Northern Territory", "SA": "South Australia", "VIC": "Victoria", "TAS": "Tasmania"}
+    word = lambda n: NUMW.get(n, str(n)).lower()
+    runs = [f'{word(n)} came off {place.get(st, st)} in {MON[mo - 1]} {y}' for y, mo, st, n in t["runs_pos"]]
+    return (lead + f'Of {a["n"]} unprovoked tiger shark bites around Australia since {t["first"]}, {t["qld"]} of them off Queensland, {a["pos"]} came in months when the Indian Ocean Dipole was positive (index +0.4 or above), '
+            f'against about {a["pos_exp"]} expected from the same calendar months in the same decade ({pf(a["p"])}). '
+            f'The pattern was first seen in bites before {t["split"]}: {vs(f)}. It showed again from {t["split"]} on, years that played no part in finding it: {vs(h)}. '
+            + (f'But bites in the same state and month are often one event or one run: {_and(runs)}. ' if runs else "")
+            + f'Counting each state and month once, it is {vs(m["all"])}; before {t["split"]}, {vs(m["found"])}; since, {vs(m["held"])}. '
+            'No mechanism is known, and this was one of 72 comparisons of this kind run together, where a few would look this strong by luck. ')
+
 def ninoC49(D):
     e = D["enso"]; c = e["white_nsw"]; a, s, r, b, now = c["nino"], c["strong"], c["rest"], c["bull"]["nino"], c["now"]
     my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
@@ -516,7 +532,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
          "sstC45": (sstC45, ("freetests",)), "natC32": (natC32, ("freetests",)), "landC33": (landC33, ("freetests",)),
-         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",)), "ninoC49": (ninoC49, ("enso",)), "droneC50": (droneC50, ("drones",))}
+         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",)), "ninoC49": (ninoC49, ("enso",)), "droneC50": (droneC50, ("drones",)), "iodC51": (iodC51, ("iod",))}
 
 def hawaiiC6(D):
     h = D["hawaii"]
@@ -579,7 +595,7 @@ def what_we_know(D):
             ("c1", "Bull shark catch rates at Queensland's southern beaches show no clear rise."),
             ("c5", "White shark bites on the NSW north coast don't peak when humpbacks migrate past.")]),
         ("", "Bite records, stand-ins, models", "From bite records", [
-            ("c19", "More bites come in unusually warm months, though a day-by-day check did not clearly agree."),
+            ("c19", "White shark bites come more often in unusually warm months, though a day-by-day check did not clearly agree."),
             ("c24", "Bites don't cluster around the full or new moon."),
             ("c29", "Cold upwelling doesn't appear to bring more white shark incidents. People also avoid that water.")])]
     body = "".join(f'<section class="wk-col {c}"><span class="wk-k">{k}</span><h3>{h}</h3><ul>{"".join(row(*r) for r in rows)}</ul></section>' for c, k, h, rows in cols)
@@ -621,7 +637,7 @@ QUESTION = {
  "c23": "When and where do white sharks gather in California?", "c38": "More bull sharks, or the same sharks moving south?",
  "c42": "Is the whole ocean moving south, not just sharks?", "c43": "Do bull sharks stay in rivers through winter?",
  "c6": "How long after rain should you stay out?", "c28": "After rain, is it bull sharks or tiger sharks?",
- "c48": "Do sharks move before a storm arrives?", "c49": "Does El Niño bring more white shark bites off NSW?",
+ "c48": "Do sharks move before a storm arrives?", "c49": "Does El Niño bring more white shark bites off NSW?", "c51": "Does a positive dipole bring more tiger shark bites?",
  "c50": "Are drones seeing more sharks, or just flying more?",
  "c7": "Do strong-current years bring more bites?", "c26": "Do positive-dipole years bring more bites?",
  "c32": "Is the longer season here to stay?", "c33": "Does what's upstream change what's at the river mouth?",
@@ -651,9 +667,10 @@ from html import escape as html_escape
 # Larger studies: claims that test one question together. The cards stay in their groups; each one names its study,
 # and the Research page lists every study with its claims and their current grades.
 STUDIES = {"climate": dict(title="Can a climate outlook warn of a shark season ahead?", short="Climate outlook",
-    intro="El Niño, La Niña and the Indian Ocean Dipole can be forecast months ahead. If they moved bites or the warm season, shark advice could be set before summer. Four claims test that, two on each side of the country.",
+    intro="El Niño, La Niña and the Indian Ocean Dipole can be forecast months ahead. If they moved bites or the warm season, shark advice could be set before summer. Five claims test that: two on each side of the country, and one on tiger sharks around it.",
     claims=[("c49", "El Niño and white shark bites off New South Wales"), ("c7", "La Niña, the warm current and bull shark bites off Western Australia"),
-            ("c26", "The Indian Ocean Dipole and bites off Western Australia"), ("c32", "El Niño, La Niña and Sydney's extra warm months")])}
+            ("c26", "The Indian Ocean Dipole and bites off Western Australia"), ("c51", "The Indian Ocean Dipole and tiger shark bites around Australia"),
+            ("c32", "El Niño, La Niña and Sydney's extra warm months")])}
 def _and(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 def studies(html, D):
     """Fill the studies panel, and add each study's name to its claims' cards (on the face and as the first row inside)."""
