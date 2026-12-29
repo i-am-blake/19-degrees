@@ -256,7 +256,7 @@ SHORT = {
  "c43": "Small bull sharks wintering in rivers", "c44": "Survival after a shark bite in Australia",
  "c45": "Hawaii's tiger shark bite season", "c46": "What Queensland's shark-control gear catches",
  "c47": "The 19°C line on other coasts",
- "c48": "Do sharks move before a storm arrives?",
+ "c48": "Do sharks move before a storm arrives?", "c49": "El Niño and white shark bites off New South Wales",
 }
 for c in ordered:
     lede = re.search(r"<dt>What came out</dt><dd>(.*?)</dd>", c["body"], re.S)

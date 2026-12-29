@@ -335,6 +335,40 @@ if os.path.exists(enso_f):
         if n < 8: continue
         enso["species"].setdefault(nm, {})[c] = dict(n=n, nina=v["nina"], ratio=round((v["nina"] / months["nina"]) / max(1e-9, (n - v["nina"]) / (tot_m - months["nina"])), 2),
                                                       p=round(binom2(v["nina"], n, months["nina"] / tot_m), 3))
+    # Claim C49: NSW white shark bites in El Niño months, against the same calendar month in the same decade (as C26 does for the dipole).
+    # Exact two-sided test on the sum of unequal chances; a second pass leaves out 2015 and 2016, when a run of North Coast bites met a strong El Niño.
+    def pb2(ps, k):
+        dist = [1.0]
+        for q in ps:
+            nd = [0.0] * (len(dist) + 1)
+            for i, v in enumerate(dist): nd[i] += v * (1 - q); nd[i + 1] += v * q
+            dist = nd
+        return min(1.0, sum(v for v in dist if v <= dist[k] * (1 + 1e-9)))
+    sh49 = {}
+    for k, v in oni.items():
+        a = sh49.setdefault((int(k[:4]) // 10, int(k[5:])), [0, 0, 0]); a[0] += 1; a[1] += v >= .5; a[2] += v >= 1.5
+    nsw49 = collections.defaultdict(list); last_db = (0, 0)
+    for x in csv.DictReader(open(ASID, encoding="utf-8")):
+        try: y = int(float(x["Incident.year"])); mo = int(float(x["Incident.month"]))
+        except ValueError: continue
+        last_db = max(last_db, (y, mo))
+        if f"{y}-{mo:02d}" in oni and x["State"].strip().upper() == "NSW" and x["Provoked/unprovoked"].strip().lower() == "unprovoked":
+            nsw49[(x["Shark.common.name"] or "").strip().lower()].append((y, mo, float(x["Latitude"] or 0)))
+    def t49(bb, j):
+        ps = [sh49[(y // 10, mo)][j] / sh49[(y // 10, mo)][0] for y, mo, _ in bb]
+        obs = sum(oni[f"{y}-{mo:02d}"] >= (.5, 1.5)[j - 1] for y, mo, _ in bb); e = sum(ps)
+        return dict(obs=obs, exp=round(e, 1), ratio=round(obs / e, 2) if e else None, p=round(pb2(ps, obs), 4))
+    w49 = nsw49["white shark"]; run = [b for b in w49 if b[0] in (2015, 2016)]; rest = [b for b in w49 if b[0] not in (2015, 2016)]
+    ev49 = collections.Counter((y if mo >= 7 else y - 1) for y, mo, _ in w49 if oni[f"{y}-{mo:02d}"] >= 1.5)   # strong-month bites by El Niño (July to June)
+    n_ev = len({(int(k[:4]) if int(k[5:]) >= 7 else int(k[:4]) - 1) for k, v in oni.items() if v >= 1.5})
+    base49 = [sum(1 for y, mo, _ in w49 if 2016 <= y <= 2025 and mo == m) / 10 for m in range(1, 13)]
+    now49 = sorted(k for k, v in oni.items() if "2026-07" <= k <= "2027-06" and v >= 1.5 and (int(k[:4]), int(k[5:])) <= last_db)
+    if w49:
+        enso["white_nsw"] = dict(n=len(w49), nino=t49(w49, 1), strong=t49(w49, 2),
+            run=dict(n=len(run), north=sum(1 for b in run if -31.6 < b[2] < -28.1)), rest=dict(n=len(rest), nino=t49(rest, 1), strong=t49(rest, 2)),
+            strong_events=dict(with_bites=len(ev49), all=n_ev), bull=dict(n=len(nsw49["bull shark"]), nino=t49(nsw49["bull shark"], 1)),
+            now=dict(months=now49, expected=round(sum(base49[int(k[5:]) - 1] for k in now49), 1),
+                     observed=sum(1 for y, mo, _ in w49 if f"{y}-{mo:02d}" in now49), db_to=f"{last_db[0]}-{last_db[1]:02d}"))
     d["enso"] = enso
     print("enso", json.dumps(enso))
 print("bull_open", json.dumps(bull_open))

@@ -428,6 +428,30 @@ def canalC35(D):
             f'the Logan and the Sunshine Coast rivers) picked up a tagged bull shark in {b["pct"]}% of the {b["months"]} months they were in the water, and stations in natural estuaries on the same coast '
             f'(the Clarence, Kalang-Bellinger, Shoalhaven and Wallis Lake) in {n["pct"]}% of {n["months"]} ({pf(c["p"])}). Which estuary counts as built-up was set by hand, and the months '
             f'a station was in the water are known only from stations that heard a tagged animal. ({A("https://animaltracking.aodn.org.au/", "IMOS Animal Tracking")}, CC BY 4.0.)')
+def ninoC49(D):
+    e = D["enso"]; c = e["white_nsw"]; a, s, r, b, now = c["nino"], c["strong"], c["rest"], c["bull"]["nino"], c["now"]
+    my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
+    vs = lambda x: f'{x["obs"]} against about {x["exp"]} expected ({pf(x["p"])})'
+    num = lambda n: "seven" if n == 7 else NUMW.get(n, str(n)).lower()
+    up = a["p"] < .05 and a["ratio"] > 1; holds = r["nino"]["p"] < .05 and r["nino"]["ratio"] > 1
+    lead = ("First look: more bites in El Niño months, with or without 2015 and 2016. " if up and holds else
+            "First look: more bites in El Niño months, but one run of bites carries it. " if up else "First look: no clear link. ")
+    bull_up = b["p"] < .05 and b["ratio"] > 1
+    txt = (lead + f'Of {c["n"]} unprovoked white shark bites off New South Wales since {e["first"][:4]}, {a["obs"]} came in El Niño months (index +0.5 or above), '
+           f'against about {a["exp"]} expected from the same calendar months in the same decade ({pf(a["p"])}). In strong El Niño months (+1.5 or above) it was {vs(s)}, '
+           f'spread over {num(c["strong_events"]["with_bites"])} of the {num(c["strong_events"]["all"])} strong El Niños in the record. '
+           f'But {c["run"]["n"]} of the {c["n"]} bites came in 2015 and 2016, {c["run"]["north"]} of them on the North Coast, and those years take in the strong El Niño of 2015–16. '
+           f'With those two years left out, El Niño months have {vs(r["nino"])} and strong months {vs(r["strong"])}. '
+           + ("Bull shark bites rise too: " if bull_up else "Bull shark bites show no such rise: ")
+           + f'{b["obs"]} of {c["bull"]["n"]} off NSW in El Niño months against about {b["exp"]} expected ({pf(b["p"])}). '
+           'Bites that come in runs are not independent of each other, so these tests overstate how sure the result is. ')
+    if now["months"]:
+        k = now["observed"]
+        txt += (f'The 2026–27 El Niño so far: its strong months from {my(now["months"][0])} to {my(now["months"][-1])} have {k} white shark bite{"" if k == 1 else "s"} off NSW, '
+                f'against {now["expected"]} in the same months of an average year from 2016 to 2025 (database to {my(now["db_to"])}). ')
+    else:
+        txt += f'The 2026–27 El Niño is not in the test yet: the index used here runs to {my(e["last"])}. '
+    return txt + f'({ASIDL}, CC BY 4.0; El Niño index from HadISST.)'
 def stormC48(D):
     c = D["storm"]; k = c["catch"]; g = k["groups"]; tg = c["tags"]; b, ti = tg["bull"], tg["tiger"]; cy = c.get("cyclones") or {}
     my = lambda v: f"{MON[int(v[5:7]) - 1]} {v[:4]}"
@@ -476,7 +500,7 @@ PARAS = {"mhwC19": (mhwC19, ("mhw",)), "bwC6": (bwC6, ("beachwatch",)), "plumeC6
          "tagsC25": (tagsC25, ("tags_sa",)), "dailyC25": (dailyC25, ("daily",)), "tagtempC25": (tagtempC25, ("tagtemp",)), "sizeC43": (sizeC43, ("size",)),
          "survC44": (survC44, ("newclaims",)), "absC18": (absC18, ("abspop",)), "tigerC45": (tigerC45, ("newclaims",)), "gearC46": (gearC46, ("newclaims",)), "ensoC32": (ensoC32, ("newclaims",)),
          "sstC45": (sstC45, ("freetests",)), "natC32": (natC32, ("freetests",)), "landC33": (landC33, ("freetests",)),
-         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",))}
+         "rampC34": (rampC34, ("freetests",)), "canalC35": (canalC35, ("freetests",)), "reefC42": (reefC42, ("freetests",)), "stormC48": (stormC48, ("storm",)), "ninoC49": (ninoC49, ("enso",))}
 
 def hawaiiC6(D):
     h = D["hawaii"]
@@ -581,7 +605,7 @@ QUESTION = {
  "c23": "When and where do white sharks gather in California?", "c38": "More bull sharks, or the same sharks moving south?",
  "c42": "Is the whole ocean moving south, not just sharks?", "c43": "Do bull sharks stay in rivers through winter?",
  "c6": "How long after rain should you stay out?", "c28": "After rain, is it bull sharks or tiger sharks?",
- "c48": "Do sharks move before a storm arrives?",
+ "c48": "Do sharks move before a storm arrives?", "c49": "Does El Niño bring more white shark bites off NSW?",
  "c7": "Do strong-current years bring more bites?", "c26": "Can a climate outlook warn a season ahead?",
  "c32": "Is the longer season here to stay?", "c33": "Does what's upstream change what's at the river mouth?",
  "c8": "When are tiger sharks near turtle beaches?", "c17": "Should we watch where the baitfish go?",

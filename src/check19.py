@@ -296,6 +296,27 @@ if "storm" in D:
         _ta = _st["cyclones"]["tags_all"]
         for m in find("C48 cyclones", r"within (\d+) km of a listening area \((\d+) cases, each one species at one area\), tagged sharks of all species were heard at (\d\.\d\d) times"):
             check("C48 cyclones", (int(m.group(1)), int(m.group(2)), m.group(3)), (_st["cyclones"]["km"], _ta["events"], f'{_ta["before"]["ratio"]:.2f}'))
+# C49: El Niño and NSW white shark bites (first look). The bite count is recounted from the database; the rest is held to the page data.
+_w = D.get("enso", {}).get("white_nsw")
+if _w:
+    _e = D["enso"]; _n49 = 0
+    for x in csv.DictReader(open(sys.argv[2], encoding="utf-8")):
+        try: _k = f'{int(float(x["Incident.year"]))}-{int(float(x["Incident.month"])):02d}'
+        except ValueError: continue
+        _n49 += (_e["first"] <= _k <= _e["last"] and x["State"].strip().upper() == "NSW" and x["Provoked/unprovoked"].strip().lower() == "unprovoked"
+                 and (x["Shark.common.name"] or "").strip().lower() == "white shark")
+    _p = lambda q: "p < 0.001" if q < 0.001 else f"p = {q:.3f}" if q < 0.01 else f"p = {q:.2f}"
+    for m in find("C49 El Niño months", r"Of (\d+) unprovoked white shark bites off New South Wales since (\d{4}), (\d+) came in El Niño months \(index \+0\.5 or above\), against about ([\d.]+) expected from the same calendar months in the same decade \((p [=<] [\d.]+)\)"):
+        check("C49 El Niño months", (int(m.group(1)), m.group(2), int(m.group(3)), float(m.group(4)), m.group(5)), (_n49, _e["first"][:4], _w["nino"]["obs"], _w["nino"]["exp"], _p(_w["nino"]["p"])))
+    for m in find("C49 strong months", r"In strong El Niño months \(\+1\.5 or above\) it was (\d+) against about ([\d.]+) expected \((p [=<] [\d.]+)\)"):
+        check("C49 strong months", (int(m.group(1)), float(m.group(2)), m.group(3)), (_w["strong"]["obs"], _w["strong"]["exp"], _p(_w["strong"]["p"])))
+    for m in find("C49 without 2015-16", r"But (\d+) of the (\d+) bites came in 2015 and 2016, (\d+) of them on the North Coast.{0,80}? With those two years left out, El Niño months have (\d+) against about ([\d.]+) expected \((p [=<] [\d.]+)\) and strong months (\d+) against about ([\d.]+) expected \((p [=<] [\d.]+)\)"):
+        _r = _w["rest"]
+        check("C49 without 2015-16", (int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), float(m.group(5)), m.group(6), int(m.group(7)), float(m.group(8)), m.group(9)),
+              (_w["run"]["n"], _n49, _w["run"]["north"], _r["nino"]["obs"], _r["nino"]["exp"], _p(_r["nino"]["p"]), _r["strong"]["obs"], _r["strong"]["exp"], _p(_r["strong"]["p"])))
+        check("C49 years add up", _w["run"]["n"] + _r["n"], _n49)
+    _up = _w["nino"]["p"] < .05 and _w["nino"]["ratio"] > 1; _holds = _w["rest"]["nino"]["p"] < .05 and _w["rest"]["nino"]["ratio"] > 1
+    find("C49 headline matches the numbers", r"First look: more bites in El Niño months, with or without 2015 and 2016\." if _up and _holds else r"First look: more bites in El Niño months, but one run of bites carries it\." if _up else r"First look: no clear link\. Of \d+ unprovoked white shark")
 print(f"check19: {ok} checks passed, {len(bad)} problems")
 for x in bad: print("  -", x)
 sys.exit(1 if bad else 0)
