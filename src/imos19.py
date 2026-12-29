@@ -46,7 +46,8 @@ print("C16 leaving Sydney:", R["c16"])
 # C16 held to listening stations: a later "last detection" could just mean receivers stayed in the water longer. Each
 # station's deployments come from every species file on the imos-data branch (a station shows up once anything was heard).
 dcols = ["station_name", "receiver_deployment_datetime_UTC", "receiver_recovery_datetime_UTC", lat, lon]
-files = [f for f in os.listdir(imos_dir) if f.endswith(".csv.gz")]
+# Only the detection files carry receiver columns; other files on that branch (storm tags, cyclone tracks) are skipped.
+files = [f for f in sorted(os.listdir(imos_dir)) if f.endswith(".csv.gz") and set(dcols) <= set(pd.read_csv(os.path.join(imos_dir, f), nrows=0).columns)]
 dep = pd.concat([pd.read_csv(os.path.join(imos_dir, f), usecols=dcols, low_memory=False) for f in files]).drop_duplicates()
 dep = dep[(dep[lon] > 150) & (dep[lat] < -33.6) & (dep[lat] > -34.2)]
 dep["a"] = pd.to_datetime(dep.receiver_deployment_datetime_UTC).dt.tz_localize(None)
