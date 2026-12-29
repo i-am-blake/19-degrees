@@ -439,7 +439,7 @@ def ninoC49(D):
     bull_up = b["p"] < .05 and b["ratio"] > 1
     txt = (lead + f'Of {c["n"]} unprovoked white shark bites off New South Wales since {e["first"][:4]}, {a["obs"]} came in El Niño months (index +0.5 or above), '
            f'against about {a["exp"]} expected from the same calendar months in the same decade ({pf(a["p"])}). In strong El Niño months (+1.5 or above) it was {vs(s)}, '
-           f'spread over {num(c["strong_events"]["with_bites"])} of the {num(c["strong_events"]["all"])} strong El Niños in the record. '
+           f'spread over {num(c["strong_events"]["with_bites"])} of the {num(c["strong_events"]["all"])} El Niños that reached that strength in this index. '
            f'But {c["run"]["n"]} of the {c["n"]} bites came in 2015 and 2016, {c["run"]["north"]} of them on the North Coast, and those years take in the strong El Niño of 2015–16. '
            f'With those two years left out, El Niño months have {vs(r["nino"])} and strong months {vs(r["strong"])}. '
            + ("Bull shark bites rise too: " if bull_up else "Bull shark bites show no such rise: ")
