@@ -1,6 +1,6 @@
 """The coast-by-month table: one row for each stretch of coast and month since 1900, with every source side by side.
 Usage: python3 -I coastmonth19.py <asid.csv> <sst_dir> <iod_dmi_hadisst.txt> <imos_dir> <scp-numbers-caught.xlsx> <out data dir>
-Writes <out data dir>/coast-month.csv (the open table) and coastmonth.json beside this script (what the /fathom pages show).
+Writes <out data dir>/coast-month.csv (the open table) and coastmonth.json beside this script (a summary for each coast).
 
 Columns
   sea_temp_c            HadISST monthly sea surface temperature at the coast's offshore point (regions.py)
@@ -86,7 +86,7 @@ os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "coast-month.csv"), "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh); w.writerow(cols); w.writerows(rows)
 
-# What the /fathom pages show, for each coast
+# A summary for each coast
 ten = list(range(sea_to[0] - 10, sea_to[0])) if sea_to[1] < 12 else list(range(sea_to[0] - 9, sea_to[0] + 1))
 full = lambda last: last[0] if last[1] == 12 else last[0] - 1  # last complete year
 slug = lambda n: n.lower().replace("&", "and").replace(" ", "-")

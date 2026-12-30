@@ -317,8 +317,6 @@ if QUESTIONS:
 # /season (season calendar and rain watch) and /incidents (context pages for news-reported incidents)
 import seasonrain19, incidents19
 WRITTEN += seasonrain19.build(write, page)
-import fathom19
-WRITTEN += fathom19.build(D, CLAIMS, write, page, esc, badge)
 WRITTEN += incidents19.build(D, write, page, esc)
 # /questions/ itself, and the answers to the questions people search (answers19.json), linking to the pages above when they're on
 import answers19

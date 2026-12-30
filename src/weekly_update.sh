@@ -145,7 +145,7 @@ mkdir -p pub/launch pub/fonts
 for f in favicon.ico favicon.svg apple-touch-icon.png icon-32.png icon-192.png icon-512.png site.webmanifest LICENSE; do cp "$R/$f" pub/launch/; done
 cp launch/head.html pub/launch/head.html; cp -r "$R/fonts/." pub/fonts/
 python3 -I export19.py 19-degrees.html pub; python3 -I classroom19.py 19-degrees.html pub; python3 -I notebook19.py pub 19-degrees.html
-# The coast-by-month table (every source side by side) and the numbers the /fathom pages show
+# The coast-by-month table (every source side by side) and a summary for each coast
 python3 -I coastmonth19.py asid.csv sst ocean/iod_dmi_hadisst.txt imos ocean/scp-numbers-caught.xlsx pub/data \
   || { warn "coast-by-month table skipped, keeping last week's"; cp "$R/data/coast-month.csv" pub/data/ 2>/dev/null || true; cp "$R/src/coastmonth.json" . 2>/dev/null || true; }
 python3 -I share19.py 19-degrees.html pub/share || { warn "share images skipped, keeping last week's"; rm -rf pub/share; cp -r "$R/share" pub/share; }

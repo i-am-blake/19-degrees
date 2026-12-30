@@ -22,7 +22,7 @@ def build(write, page):
   <noscript><p class="note">This page needs JavaScript to show each beach.</p></noscript>
   <h2>How this is worked out</h2>
   <p>Sea: NOAA OISST v2.1 daily sea surface temperature, the 0.25° ocean cell nearest each beach, to __TO__. The season is the part of the year when the sea is 19°C or warmer, counted July to June. The start and end dates are ten-year averages, so any one year can run earlier or later. This is not a forecast. Rain: Bureau of Meteorology Water Data Online, daily totals to 9 am from gauges inside each river's catchment that reported in the last three days, averaged. Weeks over 100 mm: GHCN-Daily gauges in the same catchment, 2000 to 2025.</p>
-  <p>More: <a href="/fathom/">The record, coast by coast</a> · <a href="/questions/when-is-shark-season-in-sydney">When is shark season in Sydney?</a> · <a href="/questions/is-it-safe-to-swim-after-heavy-rain">Is it safe to swim after heavy rain?</a></p>
+  <p>More: <a href="/questions/when-is-shark-season-in-sydney">When is shark season in Sydney?</a> · <a href="/questions/is-it-safe-to-swim-after-heavy-rain">Is it safe to swim after heavy rain?</a></p>
   <p class="note">Context, not safety advice. Follow lifesavers, beach signs and local authorities. For current alerts in NSW, see <a href="https://www.sharksmart.nsw.gov.au/">SharkSmart</a>.</p>
   <script>
 (function(){const C=__J__;let R={};const $=i=>document.getElementById(i);
