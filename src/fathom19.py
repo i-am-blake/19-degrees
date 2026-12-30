@@ -11,8 +11,9 @@ ON_COAST = {"NSW North Coast": ["c5"], "Mid North Coast & Hunter": ["c18"], "Syd
             "Gold Coast": ["c1"], "Sunshine Coast & Moreton Bay": ["c1"], "Victoria": ["c3"]}
 ALL = ["c6", "c19", "c51", "c44"]
 CSS = """  <style>
-.fy td,.fy th{white-space:nowrap}.fy td.n{font-variant-numeric:tabular-nums;text-align:right}.fy th.n{text-align:right}
-.fy .bar{display:inline-block;height:10px;border-radius:0 4px 4px 0;background:var(--cold);vertical-align:middle;margin-right:8px;min-width:1px}
+.fy{min-width:540px}.fy th,.fy td{padding:8px}.fy td{white-space:nowrap}.fy td.n{font-variant-numeric:tabular-nums;text-align:right}.fy th.n{text-align:right}
+.fy .fb{display:inline-block;height:10px;border-radius:0 4px 4px 0;background:var(--cold);vertical-align:middle;margin-right:8px}
+.fnav a{display:inline-flex;align-items:center;min-height:24px}
 .fy td:last-child{color:inherit}.fy tr.tot td,.fy tr.tot th{border-top:2px solid var(--rule);font-weight:600}
 .fl{list-style:none;padding:0;margin:8px 0;display:grid;gap:10px}.fl li{display:grid;grid-template-columns:3.2em 1fr;gap:4px 10px;align-items:baseline;max-width:none}
 .fl .cstat{justify-self:start;grid-column:2}.fl a{font-weight:600}
@@ -38,7 +39,7 @@ def build(D, CLAIMS, write, page, esc, badge):
         pres = c["tags"] or c["catch"]; col = "Tagged bull sharks" if c["tags"] else "Caught in control gear" if c["catch"] else None
         usual = c["sea"]["usual"]; y0, y1 = c["sea"]["years"]
         head = "<tr><th scope=\"col\">Month</th><th scope=\"col\">Bites since " + str(since) + "</th><th scope=\"col\" class=\"n\">White</th><th scope=\"col\" class=\"n\">Bull</th><th scope=\"col\" class=\"n\">Tiger</th><th scope=\"col\" class=\"n\">Other</th><th scope=\"col\" class=\"n\">Usual sea</th>" + (f'<th scope="col" class="n">{col}</th>' if pres else "") + "</tr>"
-        rows = "".join(f'<tr><th scope="row">{MON[m]}</th><td><i class="bar" style="width:{70 * tot[m] / top:.0f}%"></i>{tot[m]}</td>' + "".join(f'<td class="n">{v}</td>' for v in by[m])
+        rows = "".join(f'<tr><th scope="row">{MON[m][:3]}</th><td><i class="fb" style="width:{round(90 * tot[m] / top)}px"></i>{tot[m]}</td>' + "".join(f'<td class="n">{v}</td>' for v in by[m])
                        + f'<td class="n">{usual[m]:.1f}°C</td>' + (f'<td class="n">{pres["share"][m]:.0f}%</td>' if pres else "") + "</tr>" for m in range(12))
         rows += f'<tr class="tot"><th scope="row">Year</th><td>{n}</td>' + "".join(f'<td class="n">{v}</td>' for v in sp) + '<td class="n"></td>' + ('<td class="n">100%</td>' if pres else "") + "</tr>"
         parts = [f"{num(v)} by {'a ' + k + ' shark' if v == 1 else k + ' sharks'}" for k, v in zip(("white", "bull", "tiger"), sp[:3]) if v]
@@ -86,7 +87,7 @@ def build(D, CLAIMS, write, page, esc, badge):
   <li>It counts recorded bites. More people in the water and better reporting raise the count over time.</li></ul>
   <p class="note">Context, not safety advice. Follow lifesavers, beach signs and local authorities.</p>
   <p>Data: every row behind this page is in <a href="/data/coast-month.csv">coast-month.csv</a> (<a href="/open-data">open data</a>). Sources: Australian Shark-Incident Database; Met Office HadISST{'; IMOS Animal Tracking' if c['tags'] else '; Queensland Shark Control Program' if c['catch'] else ''} (<a href="/sources">all sources</a>).</p>
-  <p><a href="/fathom/">All coasts</a>{' · <a href="/season">Season Watch</a>: the 19°C season and rain at a beach on this coast' if c['state'] == 'NSW' or c['name'] == 'Gold Coast' else ''}</p>
+  <p class="fnav"><a href="/fathom/">All coasts</a>{' · <a href="/season">Season Watch</a>: the 19°C season and rain at a beach on this coast' if c['state'] == 'NSW' or c['name'] == 'Gold Coast' else ''}</p>
 """
         return write(f"fathom/{c['slug']}", page(f"fathom/{c['slug']}", f"{c['name']}: the record by month", "Fathom", body, h1=f"{c['name']}, month by month",
                      desc=f"Shark bites recorded on the {c['name']} coast ({c['desc']}) by month and species since {since}, the usual sea temperature, and what 19 Degrees has tested there. The record, not a forecast.",
