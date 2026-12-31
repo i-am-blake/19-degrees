@@ -50,7 +50,7 @@ STEPS = {
  "SharkBanz bracelet": ("deter", "onoo"), "SharkBanz surf leash": ("deter", "onoo"), "SharkBanz Zeppelin": ("deter", "yooo"), "Chillax Wax": ("deter", "onoo"),
  "SharkStop": ("fabric", "yyo"), "ActionTX-S": ("fabric", "yyo"), "Aqua Armour": ("fabric", "yyo"), "Brewster": ("fabric", "yyo"),
  "Kevlar-lined neoprene": ("fabric", "yyo"), "SAMS patterned wetsuits": ("deter", "yooo"), "Counter-illumination lights": ("deter", "yyyo"),
- "OMNA marine tourniquet and tourniquet leash": ("bleed", "yoo"), "Community Shark Bite Kits": ("bleed", "ooo"),
+ "OMNA marine tourniquet and tourniquet leash": ("bleed", "yoo"), "Community Shark Bite Kits": ("bleed", "oyo"),
  "Exclusion Barrier": ("deter", "yooo"), "Sharksafe Barrier": ("deter", "yooo"), "Eco-friendly surf barriers (NSW north coast)": ("deter", "oooo"),
 }
 MARK = {"y": ("✓", "Worked"), "m": ("~", "Mixed"), "n": ("✗", "No effect"), "o": ("·", "Not tested")}
