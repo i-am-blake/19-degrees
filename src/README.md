@@ -144,10 +144,12 @@ python3 -I nets19.py asid.csv shark-gear-locations.xlsx scp-numbers-caught.xlsx
 
 ## First aid (claim C9)
 
-`firstaid19.py` sorts unprovoked fatal bites by where the wound was, from the database's injury records: limb only (where a tourniquet or firm pressure can reach), trunk or head, junctional (hip or shoulder), no body recovered, or not recorded.
+`firstaid19.py` sorts unprovoked fatal bites by where the wound was, from the database's injury records: limb only (where a tourniquet or firm pressure can reach), trunk or head, junctional (hip or shoulder), or not recorded.
+
+Since 2000 it counts only people who were recovered. The database lists a body part for some deaths where the person was not recovered or only remains were found, so `recovery_outcomes.json` records what happened after each unprovoked death since 2000 (recovered, remains only, not recovered, or open), with the coroner's finding, police statement or news report that says so. It has no names. A death the file does not cover yet is reported as "not yet checked" and left out of the count: add it, with its source, before quoting the result. Before 2000 the outcomes have not been checked, and those lines use the database's field alone.
 
 ```
-python3 -I firstaid19.py asid.csv
+python3 -I firstaid19.py asid.csv recovery_outcomes.json
 ```
 
 ## 2050 projections (claim C3)

@@ -67,6 +67,13 @@
      "from": "Pernambuco's shark-incident committee (CEMIT), via Diario de Pernambuco",
      "used_for": "Questions: Recife",
      "license": "Figures cited with credit"
+    },
+    {
+     "name": "Recovery outcomes for fatal incidents since 2000",
+     "url": "https://github.com/i-am-blake/19-degrees/blob/main/src/recovery_outcomes.json",
+     "from": "Compiled by 19 Degrees from coroners' findings and inquests, police statements and news reports, each named in the file",
+     "used_for": "Claim C9",
+     "license": "CC BY 4.0"
     }
    ]
   },

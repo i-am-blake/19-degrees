@@ -17,6 +17,7 @@ Credit: "19 Degrees", with a link to the page.
 3. Data keeps its own license
 - The coast-by-month table (data/coast-month.csv) sets these sources side by side: the Australian Shark-Incident Database, HadISST, NOAA's Oceanic Niño Index and Dipole Mode Index, IMOS Animal Tracking and Queensland Shark Control Program catches. Each column keeps its source's license and credit, listed below; the table as arranged is CC BY 4.0.
 - Australian Shark-Incident Database: CC BY 4.0. Cite: Meagher, P. (2026). Australian Shark Incident Database. Zenodo. https://zenodo.org/records/18752301 — and Riley et al. (2022), Scientific Data, for the database description.
+- Recovery outcomes for fatal incidents since 2000 (src/recovery_outcomes.json): compiled by 19 Degrees from coroners' findings and inquests, police statements and news reports, each named in the file. The compilation is CC BY 4.0; credit "19 Degrees".
 - HadISST sea surface temperature: © British Crown Copyright, Met Office, provided under the Open Government Licence. Cite Rayner et al. (2003), J. Geophys. Res. 108(D14), 4407, doi:10.1029/2002JD002670; acknowledge www.metoffice.gov.uk/hadobs.
 - CHIRPS rainfall: public domain (CC0). Cite Funk et al. (2015), The climate hazards infrared precipitation with stations, Scientific Data 2, 150066, doi:10.1038/sdata.2015.66.
 - NOAA GHCN rain gauge records: public domain (US Government work). Cite Menne, M.J. et al. (2012), Global Historical Climatology Network - Daily (GHCN-Daily), NOAA National Climatic Data Center, doi:10.7289/V5D21VHZ.

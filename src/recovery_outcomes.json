@@ -1,0 +1,413 @@
+{
+ "_about": "What happened after each unprovoked fatal shark bite in Australia since 2000: whether the person was recovered. Compiled for claim C9, because the Australian Shark-Incident Database's injury field lists a body part for some deaths where there was no body to examine. One entry per death, matched to the database by month, state and place. No names. Sources are coroners' findings and inquests, police statements and news reports; each entry names its own.",
+ "checked": "2026-12-31",
+ "outcomes": {
+  "recovered": "the person was brought out of the water, found, or died in hospital",
+  "remains only": "remains were found but no body",
+  "not recovered": "nothing was recovered but clothing or equipment",
+  "open": "reported as not found during the search; no later report or finding found"
+ },
+ "license": "CC BY 4.0 (this compilation). Credit: 19 Degrees.",
+ "incidents": [
+  {
+   "month": "2000-09",
+   "state": "SA",
+   "place": "Elliston",
+   "match": "elliston",
+   "outcome": "not recovered",
+   "source": "South Australian coroner's finding, 2001"
+  },
+  {
+   "month": "2000-09",
+   "state": "SA",
+   "place": "Cactus Beach",
+   "match": "cactus",
+   "outcome": "not recovered",
+   "source": "South Australian coroner's finding, 2001"
+  },
+  {
+   "month": "2000-11",
+   "state": "WA",
+   "place": "North Cottesloe",
+   "match": "north cottesloe",
+   "outcome": "recovered",
+   "source": "Augusta-Margaret River Times, 2022"
+  },
+  {
+   "month": "2002-12",
+   "state": "QLD",
+   "place": "Miami Lake, Gold Coast",
+   "match": "miami",
+   "outcome": "recovered",
+   "source": "ABC News, 8 Feb 2003"
+  },
+  {
+   "month": "2003-02",
+   "state": "QLD",
+   "place": "Burleigh Lake, Gold Coast",
+   "match": "burleigh",
+   "outcome": "recovered",
+   "source": "ABC News, 8 Feb 2003"
+  },
+  {
+   "month": "2004-07",
+   "state": "WA",
+   "place": "Gracetown",
+   "match": "gracetown",
+   "outcome": "recovered",
+   "source": "Reuters and Western Australia Police, 10 Jul 2004"
+  },
+  {
+   "month": "2004-12",
+   "state": "SA",
+   "place": "West Beach, Adelaide",
+   "match": "west beach",
+   "outcome": "open",
+   "source": "Reports of 16 and 17 Dec 2004 describe a search; no later report or finding found"
+  },
+  {
+   "month": "2005-03",
+   "state": "WA",
+   "place": "Abrolhos Islands",
+   "match": "abrolhos",
+   "outcome": "not recovered",
+   "source": "NBC News, 21 Mar 2005: search called off"
+  },
+  {
+   "month": "2005-08",
+   "state": "SA",
+   "place": "Glenelg, Adelaide",
+   "match": "glenelg",
+   "outcome": "not recovered",
+   "source": "South Australian coroner's inquest, 2008"
+  },
+  {
+   "month": "2006-01",
+   "state": "QLD",
+   "place": "Amity Point",
+   "match": "amity",
+   "outcome": "recovered",
+   "source": "BBC News, 8 Jan 2006: died in hospital"
+  },
+  {
+   "month": "2008-04",
+   "state": "NSW",
+   "place": "Lighthouse Beach, Ballina",
+   "match": "lighthouse",
+   "outcome": "recovered",
+   "source": "NZ Herald, 9 Apr 2008"
+  },
+  {
+   "month": "2010-08",
+   "state": "WA",
+   "place": "Gracetown",
+   "match": "south point",
+   "outcome": "recovered",
+   "source": "ABC News, 17 Aug 2010"
+  },
+  {
+   "month": "2011-08",
+   "state": "QLD",
+   "place": "Palm Island",
+   "match": "palm island",
+   "outcome": "recovered",
+   "source": "Seven News, 30 Aug 2011"
+  },
+  {
+   "month": "2011-09",
+   "state": "WA",
+   "place": "Bunker Bay",
+   "match": "bunker bay",
+   "outcome": "recovered",
+   "source": "News report on the bravery awards to the two surfers who brought him ashore"
+  },
+  {
+   "month": "2011-10",
+   "state": "WA",
+   "place": "Rottnest Island",
+   "match": "rottnest",
+   "outcome": "recovered",
+   "source": "AFP, 23 Oct 2011"
+  },
+  {
+   "month": "2011-10",
+   "state": "WA",
+   "place": "Cottesloe",
+   "match": "cottesloe",
+   "outcome": "not recovered",
+   "source": "Western Australian coroner's inquest, 2012"
+  },
+  {
+   "month": "2012-03",
+   "state": "WA",
+   "place": "Stratham Beach",
+   "match": "stratham",
+   "outcome": "recovered",
+   "source": "AAP and Western Australia Police, 31 Mar 2012"
+  },
+  {
+   "month": "2012-07",
+   "state": "WA",
+   "place": "Wedge Island",
+   "match": "wedge",
+   "outcome": "not recovered",
+   "source": "Western Australian coroner's finding"
+  },
+  {
+   "month": "2013-11",
+   "state": "NSW",
+   "place": "Campbells Beach, Coffs Harbour",
+   "match": "campbells",
+   "outcome": "recovered",
+   "source": "NSW Police and NSW Ambulance, 30 Nov 2013"
+  },
+  {
+   "month": "2013-11",
+   "state": "WA",
+   "place": "Gracetown",
+   "match": "umbies",
+   "outcome": "recovered",
+   "source": "Western Australia Police, 23 Nov 2013"
+  },
+  {
+   "month": "2014-04",
+   "state": "NSW",
+   "place": "Tathra",
+   "match": "tathra",
+   "outcome": "remains only",
+   "source": "NSW Police, 4 Apr 2014"
+  },
+  {
+   "month": "2014-09",
+   "state": "NSW",
+   "place": "Clarkes Beach, Byron Bay",
+   "match": "clarkes",
+   "outcome": "recovered",
+   "source": "BBC News, 9 Sep 2014"
+  },
+  {
+   "month": "2015-02",
+   "state": "NSW",
+   "place": "Shelly Beach, Ballina",
+   "match": "shelly",
+   "outcome": "recovered",
+   "source": "NSW Police, 9 Feb 2015"
+  },
+  {
+   "month": "2016-05",
+   "state": "WA",
+   "place": "Falcon, Mandurah",
+   "match": "gearies",
+   "outcome": "recovered",
+   "source": "Australian Geographic timeline: died in hospital"
+  },
+  {
+   "month": "2016-06",
+   "state": "WA",
+   "place": "Mindarie",
+   "match": "mindarie",
+   "outcome": "recovered",
+   "source": "Western Australia Police, 5 Jun 2016"
+  },
+  {
+   "month": "2017-04",
+   "state": "WA",
+   "place": "Wylie Bay, Esperance",
+   "match": "wylie",
+   "outcome": "recovered",
+   "source": "Australian Geographic timeline: died in hospital"
+  },
+  {
+   "month": "2018-11",
+   "state": "QLD",
+   "place": "Cid Harbour, Whitsundays",
+   "match": "cid harbour",
+   "outcome": "recovered",
+   "source": "ABC News, 6 Nov 2018: died in hospital"
+  },
+  {
+   "month": "2020-01",
+   "state": "WA",
+   "place": "Cull Island, Esperance",
+   "match": "cull",
+   "outcome": "not recovered",
+   "source": "Western Australian coroner's inquest, Nov 2020"
+  },
+  {
+   "month": "2020-04",
+   "state": "QLD",
+   "place": "North West Island",
+   "match": "north west island",
+   "outcome": "recovered",
+   "source": "AAP, 7 Apr 2020: died in hospital"
+  },
+  {
+   "month": "2020-06",
+   "state": "NSW",
+   "place": "Kingscliff",
+   "match": "kingscliff",
+   "outcome": "recovered",
+   "source": "NSW Police, 7 Jun 2020"
+  },
+  {
+   "month": "2020-07",
+   "state": "NSW",
+   "place": "Wooli",
+   "match": "wooli",
+   "outcome": "recovered",
+   "source": "International Shark Attack File note, Jul 2020"
+  },
+  {
+   "month": "2020-09",
+   "state": "QLD",
+   "place": "Greenmount, Gold Coast",
+   "match": "greenmount",
+   "outcome": "recovered",
+   "source": "AP, 8 Sep 2020"
+  },
+  {
+   "month": "2020-10",
+   "state": "WA",
+   "place": "Wylie Bay, Esperance",
+   "match": "wylie",
+   "outcome": "not recovered",
+   "source": "International Shark Attack File note, Oct 2020: search ended after three days"
+  },
+  {
+   "month": "2020-11",
+   "state": "WA",
+   "place": "Cable Beach, Broome",
+   "match": "cable beach",
+   "outcome": "recovered",
+   "source": "AP, 22 Nov 2020"
+  },
+  {
+   "month": "2021-01",
+   "state": "SA",
+   "place": "Port MacDonnell",
+   "match": "port macdonnell",
+   "outcome": "remains only",
+   "source": "ABC News and AAP, 26 Jan 2021"
+  },
+  {
+   "month": "2021-05",
+   "state": "NSW",
+   "place": "Tuncurry",
+   "match": "tuncurry",
+   "outcome": "recovered",
+   "source": "NSW Police, 18 May 2021"
+  },
+  {
+   "month": "2021-09",
+   "state": "NSW",
+   "place": "Emerald Beach",
+   "match": "emerald",
+   "outcome": "recovered",
+   "source": "ABC News, 5 Sep 2021"
+  },
+  {
+   "month": "2021-11",
+   "state": "WA",
+   "place": "Port Beach, North Fremantle",
+   "match": "port beach",
+   "outcome": "not recovered",
+   "source": "Western Australia Police, 7 Nov 2021: search called off"
+  },
+  {
+   "month": "2022-02",
+   "state": "NSW",
+   "place": "Little Bay, Sydney",
+   "match": "little bay",
+   "outcome": "remains only",
+   "source": "NSW Police, 16 Feb 2022"
+  },
+  {
+   "month": "2023-02",
+   "state": "WA",
+   "place": "Swan River, Perth",
+   "match": "swan river",
+   "outcome": "recovered",
+   "source": "Western Australia Police, 4 Feb 2023"
+  },
+  {
+   "month": "2023-05",
+   "state": "SA",
+   "place": "Walkers Rocks",
+   "match": "walkers",
+   "outcome": "not recovered",
+   "source": "AAP, Oct 2023; AFP, Dec 2023"
+  },
+  {
+   "month": "2023-10",
+   "state": "SA",
+   "place": "Granites Beach, Streaky Bay",
+   "match": "granites",
+   "outcome": "not recovered",
+   "source": "AAP, Oct 2023; InDaily, Jan 2025"
+  },
+  {
+   "month": "2023-12",
+   "state": "SA",
+   "place": "Ethel Beach",
+   "match": "ethel",
+   "outcome": "recovered",
+   "source": "South Australia Police, 28 Dec 2023"
+  },
+  {
+   "month": "2025-01",
+   "state": "SA",
+   "place": "Granites Beach, Streaky Bay",
+   "match": "granites",
+   "outcome": "not recovered",
+   "source": "AAP, 5 Jan 2025: search ended"
+  },
+  {
+   "month": "2025-02",
+   "state": "QLD",
+   "place": "Woorim Beach, Bribie Island",
+   "match": "bribie",
+   "outcome": "recovered",
+   "source": "AAP, May 2026, recounting Feb 2025"
+  },
+  {
+   "month": "2025-03",
+   "state": "WA",
+   "place": "Wharton Beach, Esperance",
+   "match": "wharton",
+   "outcome": "not recovered",
+   "source": "Western Australian coroner's inquest, 2025"
+  },
+  {
+   "month": "2025-09",
+   "state": "NSW",
+   "place": "Long Reef, Sydney",
+   "match": "long reef",
+   "outcome": "recovered",
+   "source": "Reuters, 6 Sep 2025"
+  },
+  {
+   "month": "2025-11",
+   "state": "NSW",
+   "place": "Kylies Beach, Crowdy Bay",
+   "match": "kylies",
+   "outcome": "recovered",
+   "source": "NSW Police, 27 Nov 2025"
+  },
+  {
+   "month": "2026-01",
+   "state": "NSW",
+   "place": "Nielsen Park, Sydney Harbour",
+   "match": "nielson",
+   "outcome": "recovered",
+   "source": "NSW Police and NSW Ambulance, 18 Jan 2026: died in hospital"
+  },
+  {
+   "month": "2026-09",
+   "state": "WA",
+   "place": "Sorrento Beach, Perth",
+   "match": "sorrento",
+   "outcome": "open",
+   "source": "AP and AAP, 18 to 21 Sep 2026 describe a search; no later report found"
+  }
+ ]
+}
