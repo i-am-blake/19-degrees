@@ -24,7 +24,7 @@ SAY = {
             "was damaged less than standard neoprene when bitten by live sharks in a trial, but hasn't been shown to reduce injuries in real bites",
             "has been shown to reduce injuries in real bites"),
  "bleed": ("worked in a controlled test, but hasn't been studied in real rescues",
-           "has been used in real rescues, but no study has yet measured whether it improves survival",
+           "has been used in at least one real rescue, but no study has yet measured whether it improves survival",
            "has been shown to improve survival in a study of real use"),
 }
 GROUPS = [  # (heading on the Safety page, address, ladder, page title, lead)
@@ -54,6 +54,7 @@ STEPS = {
  "Exclusion Barrier": ("deter", "yooo"), "Sharksafe Barrier": ("deter", "yooo"), "Eco-friendly surf barriers (NSW north coast)": ("deter", "oooo"),
 }
 MARK = {"y": ("✓", "Worked"), "m": ("~", "Mixed"), "n": ("✗", "No effect"), "o": ("·", "Not tested")}
+YES = {("bleed", 1): "Used"}    # on a step that records use, not a test, a tick reads as "used"
 # the grade, in the Safety page key's words
 GKEY = {"Supported": "tests found it works", "Leans yes": "small or single effect", "Unclear": "tests disagree",
         "First look": "indirect or unreviewed tests", "Ruled out": "tests found no effect", "Not yet tested": "no completed trial"}
@@ -100,7 +101,7 @@ def products(T):
 SHORT = {"deter": ("Behavior", "Bait-taking", "Bites on decoys", "People, real use"),
          "fabric": ("Material tests", "Live sharks", "Real bites"), "bleed": ("Controlled test", "Real rescues", "Survival")}
 def ladder_html(kind, steps):
-    lis = "".join(f'<li class="{c}" title="{LADDER[kind][i]}"><b aria-hidden="true">{MARK[c][0]}</b>{SHORT[kind][i]}<span class="sr">: {MARK[c][1]}</span></li>' for i, c in enumerate(steps))
+    lis = "".join(f'<li class="{c}" title="{LADDER[kind][i]}"><b aria-hidden="true">{MARK[c][0]}</b>{SHORT[kind][i]}<span class="sr">: {YES.get((kind, i), MARK[c][1]) if c == "y" else MARK[c][1]}</span></li>' for i, c in enumerate(steps))
     return f'<ol class="rr{" three" if len(steps) == 3 else ""}" aria-label="Evidence ladder">{lis}</ol>'
 def key_html():
     return ('<div class="rkey">' + "".join(f'<span><b>{m}</b>{t}</span>' for m, t in MARK.values()) + '</div>'
