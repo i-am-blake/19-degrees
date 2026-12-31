@@ -118,7 +118,7 @@ The analysis scripts are in `src/`. See [`src/README.md`](src/README.md) to rebu
 
 ## Data sources
 
-- **Shark bites:** [Australian Shark-Incident Database](https://zenodo.org/records/18752301) (Taronga Conservation Society Australia and Flinders University), CC BY 4.0
+- **Shark bites:** [Australian Shark-Incident Database](https://zenodo.org/records/18752301) (Taronga Conservation Society Australia and Flinders University), CC BY 4.0. A position the database has wrong is corrected in `src/position_fixes.json` with its reason (one so far), and `src/asid_to_csv.py` flags any incident whose position falls outside its recorded state
 - **Sea temperature, 1900 to now:** [HadISST](https://www.metoffice.gov.uk/hadobs/hadisst/) (UK Met Office), Open Government Licence, accessed through NOAA ERDDAP
 - **El Niño and La Niña:** Niño 3.4 index, calculated from HadISST
 - **Today's sea temperature:** Open-Meteo Marine

@@ -1,0 +1,12 @@
+{
+  "1220": {
+    "lat": -35.0316,
+    "lon": 138.5164,
+    "was": [-35.0316, 152.9774],
+    "state": "SA",
+    "place": "Seacliff Beach",
+    "year": 2022,
+    "month": 10,
+    "note": "The database records this incident at Seacliff Beach, South Australia, but gives it a longitude in the Tasman Sea (152.9774 E), about 1,300 km to the east. It is placed 100 m off Seacliff Beach at the database's latitude."
+  }
+}
